@@ -1,0 +1,107 @@
+{
+  "test": {
+    "records": 9,
+    "patients": 9,
+    "beats": 19592,
+    "support": {
+      "N": 17019,
+      "S": 1568,
+      "V": 994,
+      "F": 11,
+      "Q": 0
+    },
+    "class_records": {
+      "N": 9,
+      "S": 5,
+      "V": 7,
+      "F": 2,
+      "Q": 0
+    },
+    "class_patients": {
+      "N": 9,
+      "S": 5,
+      "V": 7,
+      "F": 2,
+      "Q": 0
+    },
+    "excluded_annotations": {
+      "~": 126,
+      "+": 110,
+      "[": 6,
+      "!": 472,
+      "]": 6,
+      "|": 4,
+      "\"": 4,
+      "x": 133
+    },
+    "boundary_or_warmup_excluded": 22
+  },
+  "validation": {
+    "records": 10,
+    "patients": 9,
+    "beats": 22218,
+    "support": {
+      "N": 19808,
+      "S": 605,
+      "V": 1784,
+      "F": 19,
+      "Q": 2
+    },
+    "class_records": {
+      "N": 10,
+      "S": 8,
+      "V": 10,
+      "F": 6,
+      "Q": 1
+    },
+    "class_patients": {
+      "N": 9,
+      "S": 7,
+      "V": 9,
+      "F": 5,
+      "Q": 1
+    },
+    "excluded_annotations": {
+      "+": 286,
+      "x": 50,
+      "~": 137,
+      "|": 23,
+      "\"": 428
+    },
+    "boundary_or_warmup_excluded": 29
+  },
+  "train": {
+    "records": 25,
+    "patients": 25,
+    "beats": 58790,
+    "support": {
+      "N": 53176,
+      "S": 608,
+      "V": 4222,
+      "F": 771,
+      "Q": 13
+    },
+    "class_records": {
+      "N": 25,
+      "S": 19,
+      "V": 16,
+      "F": 9,
+      "Q": 4
+    },
+    "class_patients": {
+      "N": 25,
+      "S": 19,
+      "V": 16,
+      "F": 9,
+      "Q": 4
+    },
+    "excluded_annotations": {
+      "+": 777,
+      "~": 310,
+      "|": 104,
+      "x": 10,
+      "\"": 5
+    },
+    "boundary_or_warmup_excluded": 82
+  }
+}

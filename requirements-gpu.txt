@@ -1,0 +1,12 @@
+# Optional GPU environment (.venv-gpu) used for the phase-3 CNN runs. Same versions as requirements.txt except torch.
+# torch 2.12.0+cu130 is not on PyPI; install from the PyTorch index:
+#   .\.venv-gpu\Scripts\python.exe -m pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cu130
+# (verified wheel sha256 6e728c5fdeffa19b3fa6a759ff585147851772789f3dc84dec5f8cbde0f7a5b0)
+numpy==2.4.3
+scipy==1.17.1
+pandas==3.0.3
+scikit-learn==1.8.0
+joblib==1.5.3
+matplotlib==3.10.8
+wfdb==4.3.1
+pytest==9.0.2

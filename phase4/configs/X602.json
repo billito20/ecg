@@ -1,0 +1,19 @@
+{
+  "cycle": 4,
+  "parent": "X601",
+  "hypothesis": "Class-specific decision strategy on top of X601: S-score multiplier chosen per fold on the OTHER four folds (max supported macro F1 with N->S rate +<= 0.005). Tests whether the remaining S misses are a calibration/threshold problem rather than a representation problem.",
+  "model": {
+    "type": "ensemble",
+    "decision": "cv_s_scale",
+    "members": [
+      {
+        "experiment": "E201",
+        "weight": 0.5
+      },
+      {
+        "experiment": "L201",
+        "weight": 0.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "fs": 360,
+  "lead": "MLII",
+  "excluded_paced": ["102", "104", "107", "217"],
+  "pre_samples": 90,
+  "post_samples": 126,
+  "warmup_samples": 720,
+  "filter_hz": [0.5, 40.0],
+  "filter_order": 3,
+  "batch_size": 256,
+  "epochs": 16,
+  "patience": 4,
+  "learning_rate": 0.001,
+  "threads": 4,
+  "selection_metric": "validation_macro_f1_all_five_classes",
+  "peak_tolerance_samples": 54
+}

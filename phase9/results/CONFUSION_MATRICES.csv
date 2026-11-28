@@ -1,0 +1,117 @@
+"PRIMARY A: selected 20, ECG1, detected beats, raw FB-RR"
+reference \ output,N,S,V,F,Q,missed/abstained
+N,35882,1577,581,2126,1,20
+S,1618,3857,1377,157,0,6
+V,534,578,4417,224,0,39
+F,0,0,0,0,0,0
+Q,7,11,4,0,0,5
+false detections (no reference beat),129
+
+"B oracle: selected 20, ECG1, reference beats"
+reference \ output,N,S,V,F,Q,missed/abstained
+N,35127,1899,947,2214,0,0
+S,1297,3828,1828,62,0,0
+V,405,538,4664,185,0,0
+F,0,0,0,0,0,0
+Q,8,10,9,0,0,0
+false detections (no reference beat),0
+
+"A + Phase-8 policies (F/Q uncertain, quality unreliable)"
+reference \ output,N,S,V,F,Q,missed/abstained
+N,35882,1577,581,0,0,2147
+S,1618,3857,1377,0,0,163
+V,534,578,4410,0,0,270
+F,0,0,0,0,0,0
+Q,7,11,4,0,0,5
+false detections (no reference beat),129
+
+A on ECG2
+reference \ output,N,S,V,F,Q,missed/abstained
+N,34934,2710,645,1784,0,114
+S,1279,4002,1632,52,0,50
+V,283,574,4208,206,0,521
+F,0,0,0,0,0,0
+Q,5,7,9,0,0,6
+false detections (no reference beat),84
+
+B oracle on ECG2
+reference \ output,N,S,V,F,Q,missed/abstained
+N,35138,2093,876,2079,1,0
+S,1280,3396,2284,55,0,0
+V,241,484,4868,199,0,0
+F,0,0,0,0,0,0
+Q,5,5,16,1,0,0
+false detections (no reference beat),0
+
+A with baseline wander (BW)
+reference \ output,N,S,V,F,Q,missed/abstained
+N,34198,1707,825,3430,0,27
+S,1569,3572,1720,148,0,6
+V,553,552,4442,201,0,44
+F,0,0,0,0,0,0
+Q,7,8,6,1,0,5
+false detections (no reference beat),139
+
+A with EMG 6 dB
+reference \ output,N,S,V,F,Q,missed/abstained
+N,30835,366,1868,7108,0,10
+S,852,917,5136,100,0,10
+V,341,385,4703,328,0,35
+F,0,0,0,0,0,0
+Q,2,4,13,2,0,6
+false detections (no reference beat),162
+
+B oracle with BW
+reference \ output,N,S,V,F,Q,missed/abstained
+N,34844,1849,1073,2421,0,0
+S,1191,3669,2095,60,0,0
+V,420,534,4664,174,0,0
+F,0,0,0,0,0,0
+Q,8,9,10,0,0,0
+false detections (no reference beat),0
+
+B oracle with EMG
+reference \ output,N,S,V,F,Q,missed/abstained
+N,30929,406,1733,7119,0,0
+S,805,1028,5098,84,0,0
+V,337,466,4633,356,0,0
+F,0,0,0,0,0,0
+Q,4,5,17,1,0,0
+false detections (no reference beat),0
+
+A on all 65 eligible records
+reference \ output,N,S,V,F,Q,missed/abstained
+N,120098,7389,1848,4448,2,98
+S,1902,5977,1620,196,0,13
+V,583,810,6335,339,0,132
+F,20,0,1,1,0,0
+Q,10,26,17,1,0,10
+false detections (no reference beat),312
+
+B oracle on all 65 eligible records
+reference \ output,N,S,V,F,Q,missed/abstained
+N,116650,6362,3258,7613,0,0
+S,1548,5589,2427,144,0,0
+V,446,769,6681,303,0,0
+F,13,1,8,0,0,0
+Q,12,16,33,3,0,0
+false detections (no reference beat),0
+
+A on S-noB selection (sensitivity)
+reference \ output,N,S,V,F,Q,missed/abstained
+N,34706,1612,621,1910,1,20
+S,2848,3817,1339,161,0,25
+V,513,468,5107,250,0,64
+F,0,0,0,0,0,0
+Q,8,10,7,0,0,7
+false detections (no reference beat),169
+
+A on all 78 records (incl. excluded)
+reference \ output,N,S,V,F,Q,missed/abstained
+N,146699,8334,1966,5015,7,103
+S,3355,6875,1715,210,0,32
+V,617,955,7767,426,1,169
+F,21,0,1,1,0,0
+Q,14,27,22,1,0,15
+false detections (no reference beat),379
+

@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "strategy": "Inter-patient DS1/DS2 division of de Chazal et al. (2004), corrected for the 201/202 subject leak, with a patient-level validation subset carved from the development side.",
+  "ds1": ["101", "106", "108", "109", "112", "114", "115", "116", "118", "119", "122", "124", "201", "203", "205", "207", "208", "209", "215", "220", "223", "230"],
+  "ds2": ["100", "103", "105", "111", "113", "117", "121", "123", "200", "202", "210", "212", "213", "214", "219", "221", "222", "228", "231", "232", "233", "234"],
+  "leak_correction": {"move_to_development": ["202"], "reason": "202 (DS2) and 201 (DS1) are the same subject; 202 is moved to the development side so the held-out test set shares no subject with training/validation."},
+  "validation": {
+    "n_patients": 5,
+    "selection": "Exhaustive deterministic search over all 5-patient subsets of the development patients. Uses development-side annotation counts only (never test). Constraints: each of S, V, F present in validation; training keeps >= min_train_fraction of every one of N, S, V, F. Objective: minimise sum over N,S,V,F of |validation share of class - target_fraction|. Ties broken by sorted patient IDs.",
+    "target_fraction": 0.2,
+    "min_train_fraction": 0.6,
+    "classes_considered": ["N", "S", "V", "F"]
+  }
+}

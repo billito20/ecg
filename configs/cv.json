@@ -1,0 +1,26 @@
+{
+  "purpose": "Development-only analysis (train + validation subjects). The held-out test set is NOT used: it was already evaluated once, so it cannot be used to choose among these variants.",
+  "k_folds": 5,
+  "fold_assignment": "Deterministic greedy: subjects sorted by descending S+V+F beat count (ties by ID) are assigned to the fold with the fewest subjects, then the smallest summed class share; at most ceil(22/5) subjects per fold.",
+  "logreg_C": 0.1,
+  "cnn_fixed_epochs": 12,
+  "cnn_epochs_note": "No inner early stopping (that would need nested validation). 12 fixed epochs chosen a priori near the best epoch (13) of the main validation run. Per-epoch held-out macro F1 is recorded for information only.",
+  "cnn_threads": 6,
+  "permutation_seed": 0,
+  "experiments": {
+    "lr_waveform+rr":        {"model": "logreg", "mode": "waveform+rr"},
+    "lr_waveform":           {"model": "logreg", "mode": "waveform"},
+    "lr_rr":                 {"model": "logreg", "mode": "rr"},
+    "lr_waveform+rr_Fw3":    {"model": "logreg", "mode": "waveform+rr", "f_weight": 3.0},
+    "lr_waveform+rr_Fw1":    {"model": "logreg", "mode": "waveform+rr", "f_weight": 1.0},
+    "lr_waveform+rr_FwN":    {"model": "logreg", "mode": "waveform+rr", "f_weight": "N"},
+    "cnn_waveform+rr":       {"model": "cnn", "mode": "waveform+rr"},
+    "cnn_waveform":          {"model": "cnn", "mode": "waveform"},
+    "cnn_rr":                {"model": "cnn", "mode": "rr"},
+    "cnn_waveform+rr_noamp": {"model": "cnn", "mode": "waveform+rr_no_amplitude"},
+    "cnn_waveform+rr_Fw3":   {"model": "cnn", "mode": "waveform+rr", "f_weight": 3.0},
+    "cnn_waveform+rr_Fw1":   {"model": "cnn", "mode": "waveform+rr", "f_weight": 1.0},
+    "cnn_waveform+rr_seed1": {"model": "cnn", "mode": "waveform+rr", "seed": 1},
+    "cnn_waveform+rr_seed2": {"model": "cnn", "mode": "waveform+rr", "seed": 2}
+  }
+}

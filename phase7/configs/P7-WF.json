@@ -1,0 +1,21 @@
+{
+  "cycle": 3,
+  "parent": "P6-T2",
+  "hypothesis": "Amendment 2, B: waveform-only CNN (z-scored beat + 2 amplitude features; no RR timing, no template).",
+  "inputs": {
+    "channels": [
+      "beat"
+    ],
+    "side_blocks": [
+      "amplitude"
+    ]
+  },
+  "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

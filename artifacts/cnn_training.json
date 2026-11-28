@@ -1,0 +1,22 @@
+{
+  "device": "cpu",
+  "cuda_available": false,
+  "parameters": 15037,
+  "class_counts_train": [
+    53176,
+    608,
+    4222,
+    771,
+    13
+  ],
+  "loss_class_weights": [
+    1.0514627635500176,
+    9.833314748718685,
+    3.7315787873671855,
+    8.732217431504814,
+    67.2481054923311
+  ],
+  "best_epoch": 12,
+  "seed": 42,
+  "epochs_run": 16
+}

@@ -1,0 +1,159 @@
+{
+  "model": "cnn",
+  "input_mode": "waveform+rr",
+  "best_epoch": 13,
+  "parameters": 46933,
+  "metrics": {
+    "n_beats": 10753,
+    "classes": [
+      "N",
+      "S",
+      "V",
+      "F",
+      "Q"
+    ],
+    "classes_present": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "classes_missing": [
+      "Q"
+    ],
+    "insufficient_support_classes": [
+      "F"
+    ],
+    "macro_f1": 0.4161395567807732,
+    "macro_f1_all_classes_zero_filled": 0.33291164542461854,
+    "balanced_accuracy": 0.5557778236783918,
+    "accuracy": 0.77494652655073,
+    "supported_classes": [
+      "N",
+      "S",
+      "V"
+    ],
+    "macro_f1_supported_classes": 0.5489373327322465,
+    "balanced_accuracy_supported_classes": 0.6335102165174256,
+    "per_class": {
+      "N": {
+        "support": 9710,
+        "predicted": 7597,
+        "precision": 0.9927603001184678,
+        "recall": 0.7767250257466529,
+        "f1": 0.8715548621944879,
+        "notes": []
+      },
+      "S": {
+        "support": 198,
+        "predicted": 205,
+        "precision": 0.2097560975609756,
+        "recall": 0.21717171717171718,
+        "f1": 0.21339950372208435,
+        "notes": []
+      },
+      "V": {
+        "support": 814,
+        "predicted": 1813,
+        "precision": 0.40706012134583563,
+        "recall": 0.9066339066339066,
+        "f1": 0.5618576322801675,
+        "notes": []
+      },
+      "F": {
+        "support": 31,
+        "predicted": 1096,
+        "precision": 0.009124087591240875,
+        "recall": 0.3225806451612903,
+        "f1": 0.017746228926353146,
+        "notes": [
+          "insufficient support (<50): estimate unreliable"
+        ]
+      },
+      "Q": {
+        "support": 0,
+        "predicted": 42,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "notes": [
+          "no reference beats: recall and F1 undefined"
+        ]
+      }
+    },
+    "confusion_matrix": [
+      [
+        7542,
+        133,
+        948,
+        1047,
+        40
+      ],
+      [
+        38,
+        43,
+        115,
+        1,
+        1
+      ],
+      [
+        8,
+        29,
+        738,
+        38,
+        1
+      ],
+      [
+        9,
+        0,
+        12,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_matrix_row_normalized": [
+      [
+        0.7767250257466529,
+        0.013697219361483007,
+        0.0976313079299691,
+        0.107826982492276,
+        0.004119464469618949
+      ],
+      [
+        0.1919191919191919,
+        0.21717171717171718,
+        0.5808080808080808,
+        0.005050505050505051,
+        0.005050505050505051
+      ],
+      [
+        0.009828009828009828,
+        0.03562653562653563,
+        0.9066339066339066,
+        0.04668304668304668,
+        0.0012285012285012285
+      ],
+      [
+        0.2903225806451613,
+        0.0,
+        0.3870967741935484,
+        0.3225806451612903,
+        0.0
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  }
+}

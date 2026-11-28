@@ -1,0 +1,18 @@
+{
+  "cycle": 7,
+  "parent": "E602",
+  "hypothesis": "Final pre-specified combination: fixed 50/50 average of the two relative-only models (CNN E602 and logistic regression L602). Tests whether the CNN and linear model err on different beats once both are patient-relative. Weights fixed a priori.",
+  "model": {
+    "type": "ensemble",
+    "members": [
+      {
+        "experiment": "E602",
+        "weight": 0.5
+      },
+      {
+        "experiment": "L602",
+        "weight": 0.5
+      }
+    ]
+  }
+}

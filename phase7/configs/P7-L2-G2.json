@@ -1,0 +1,46 @@
+{
+  "cycle": 1,
+  "parent": "P6-T2",
+  "hypothesis": "Inference-only robustness data: amplitude 2 x MLII; scored with the saved P6-T2 / P6-T2R fold models, never trained.",
+  "data": {
+    "transform": {
+      "gain": 2.0
+    }
+  },
+  "template_v3": {
+    "history_beats": 20,
+    "correlation_threshold": 0.95,
+    "rr_gate_current": [
+      0.88,
+      1.15
+    ],
+    "rr_gate_previous": [
+      0.85,
+      1.2
+    ],
+    "bootstrap_candidates": 8,
+    "bootstrap_min": 5,
+    "reset_after_rejections": 50,
+    "stale_limit": 30,
+    "min_consistency": 0.9,
+    "quarantine": {
+      "post_gate": [
+        0.85,
+        1.2
+      ],
+      "next_corr": 0.9
+    }
+  },
+  "inputs": {
+    "channels": [
+      "diff_v3"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v3",
+      "rr_v2"
+    ]
+  },
+  "seeds": []
+}

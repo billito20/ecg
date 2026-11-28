@@ -1,0 +1,55 @@
+id,value,seed_group,seeds,baseline,definition,source
+R0_selection_supported_macro_f1,0.4785 ± 0.0101,selection,42/1/2,-,"mean ± SD over seeds of pooled out-of-fold supported macro F1 (N,S,V,F)",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_selection_S_recall,0.5451,selection,42/1/2,-,seed mean of pooled S_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_selection_V_recall,0.8247,selection,42/1/2,-,seed mean of pooled V_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_selection_N_to_S_rate,0.0456,selection,42/1/2,-,seed mean of pooled N_to_S_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_selection_N_to_V_rate,0.0367,selection,42/1/2,-,seed mean of pooled N_to_V_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_selection_S_precision,0.1767,selection,42/1/2,-,seed mean of pooled S_precision,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_selection_supported_macro_f1,0.4959 ± 0.0026,selection,42/1/2,P6-R0 (matching seeds),"mean ± SD over seeds of pooled out-of-fold supported macro F1 (N,S,V,F)",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_selection_S_recall,0.5645,selection,42/1/2,P6-R0 (matching seeds),seed mean of pooled S_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_selection_V_recall,0.8744,selection,42/1/2,P6-R0 (matching seeds),seed mean of pooled V_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_selection_N_to_S_rate,0.0396,selection,42/1/2,P6-R0 (matching seeds),seed mean of pooled N_to_S_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_selection_N_to_V_rate,0.0381,selection,42/1/2,P6-R0 (matching seeds),seed mean of pooled N_to_V_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_selection_S_precision,0.2053,selection,42/1/2,P6-R0 (matching seeds),seed mean of pooled S_precision,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_selection_paired_delta_pooled,+0.0174,selection,42/1/2,P6-R0 (matching seeds),"seed mean of [pooled supported macro F1(T2, s) - (R0, s)]",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_selection_paired_delta_foldmean,+0.0204 (5/5 folds),selection,42/1/2,P6-R0 (matching seeds),G3 statistic: mean over folds of the seed-averaged per-fold supported macro F1 difference,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_confirmation_supported_macro_f1,0.4851 ± 0.0061,confirmation,3/4/5,-,"mean ± SD over seeds of pooled out-of-fold supported macro F1 (N,S,V,F)",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_confirmation_S_recall,0.5114,confirmation,3/4/5,-,seed mean of pooled S_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_confirmation_V_recall,0.8036,confirmation,3/4/5,-,seed mean of pooled V_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_confirmation_N_to_S_rate,0.0329,confirmation,3/4/5,-,seed mean of pooled N_to_S_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_confirmation_N_to_V_rate,0.0370,confirmation,3/4/5,-,seed mean of pooled N_to_V_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_confirmation_S_precision,0.2004,confirmation,3/4/5,-,seed mean of pooled S_precision,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_confirmation_supported_macro_f1,0.4899 ± 0.0075,confirmation,3/4/5,P6-R0 (matching seeds),"mean ± SD over seeds of pooled out-of-fold supported macro F1 (N,S,V,F)",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_confirmation_S_recall,0.5284,confirmation,3/4/5,P6-R0 (matching seeds),seed mean of pooled S_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_confirmation_V_recall,0.8516,confirmation,3/4/5,P6-R0 (matching seeds),seed mean of pooled V_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_confirmation_N_to_S_rate,0.0318,confirmation,3/4/5,P6-R0 (matching seeds),seed mean of pooled N_to_S_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_confirmation_N_to_V_rate,0.0438,confirmation,3/4/5,P6-R0 (matching seeds),seed mean of pooled N_to_V_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_confirmation_S_precision,0.2177,confirmation,3/4/5,P6-R0 (matching seeds),seed mean of pooled S_precision,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_confirmation_paired_delta_pooled,+0.0048,confirmation,3/4/5,P6-R0 (matching seeds),"seed mean of [pooled supported macro F1(T2, s) - (R0, s)]",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_confirmation_paired_delta_foldmean,+0.0076 (4/5 folds),confirmation,3/4/5,P6-R0 (matching seeds),G3 statistic: mean over folds of the seed-averaged per-fold supported macro F1 difference,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_pooled_supported_macro_f1,0.4818 ± 0.0083,pooled,42/1/2/3/4/5,-,"mean ± SD over seeds of pooled out-of-fold supported macro F1 (N,S,V,F)",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_pooled_S_recall,0.5282,pooled,42/1/2/3/4/5,-,seed mean of pooled S_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_pooled_V_recall,0.8142,pooled,42/1/2/3/4/5,-,seed mean of pooled V_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_pooled_N_to_S_rate,0.0392,pooled,42/1/2/3/4/5,-,seed mean of pooled N_to_S_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_pooled_N_to_V_rate,0.0368,pooled,42/1/2/3/4/5,-,seed mean of pooled N_to_V_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+R0_pooled_S_precision,0.1886,pooled,42/1/2/3/4/5,-,seed mean of pooled S_precision,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_pooled_supported_macro_f1,0.4929 ± 0.0060,pooled,42/1/2/3/4/5,P6-R0 (matching seeds),"mean ± SD over seeds of pooled out-of-fold supported macro F1 (N,S,V,F)",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_pooled_S_recall,0.5464,pooled,42/1/2/3/4/5,P6-R0 (matching seeds),seed mean of pooled S_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_pooled_V_recall,0.8630,pooled,42/1/2/3/4/5,P6-R0 (matching seeds),seed mean of pooled V_recall,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_pooled_N_to_S_rate,0.0357,pooled,42/1/2/3/4/5,P6-R0 (matching seeds),seed mean of pooled N_to_S_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_pooled_N_to_V_rate,0.0409,pooled,42/1/2/3/4/5,P6-R0 (matching seeds),seed mean of pooled N_to_V_rate,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_pooled_S_precision,0.2115,pooled,42/1/2/3/4/5,P6-R0 (matching seeds),seed mean of pooled S_precision,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_pooled_paired_delta_pooled,+0.0111,pooled,42/1/2/3/4/5,P6-R0 (matching seeds),"seed mean of [pooled supported macro F1(T2, s) - (R0, s)]",phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_pooled_paired_delta_foldmean,+0.0140 (4/5 folds),pooled,42/1/2/3/4/5,P6-R0 (matching seeds),G3 statistic: mean over folds of the seed-averaged per-fold supported macro F1 difference,phase6/runs/*/oof_s*.npz via scripts/phase6_1_audit.py
+T2_bootstrap_3-4-5,"+0.0048 [-0.0100, +0.0209]",confirmation,3/4/5,P6-R0,"paired patient-cluster bootstrap, 95 % percentile interval, B=20000, seed 20261118",scripts/phase6_1_audit.py
+T2_bootstrap_42-1-2,"+0.0174 [-0.0011, +0.0370]",selection,42/1/2,P6-R0,"paired patient-cluster bootstrap, 95 % percentile interval, B=20000, seed 20261118",scripts/phase6_1_audit.py
+T2_bootstrap_42-1-2-3-4-5,"+0.0111 [-0.0052, +0.0284]",pooled,42/1/2/3/4/5,P6-R0,"paired patient-cluster bootstrap, 95 % percentile interval, B=20000, seed 20261118",scripts/phase6_1_audit.py
+T2_permutation_3-4-5,p = 0.5425,confirmation,3/4/5,P6-R0,"exact paired patient-level permutation test (2^22 swaps), two-sided",scripts/phase6_1_audit.py
+T2_permutation_42-1-2,p = 0.1548,selection,42/1/2,P6-R0,"exact paired patient-level permutation test (2^22 swaps), two-sided",scripts/phase6_1_audit.py
+T2_permutation_42-1-2-3-4-5,p = 0.2541,pooled,42/1/2/3/4/5,P6-R0,"exact paired patient-level permutation test (2^22 swaps), two-sided",scripts/phase6_1_audit.py
+template_v2_V_share,0.393 %,data-level,data-level,-,admitted V beats / all admitted template beats (all annotated beats of the 23 records),phase6/data/7cf4b3cadb53/template_audit.json
+template_v2_coverage,92.26 %,data-level,data-level,-,beats with a valid template at prediction time / all annotated beats,phase6/data/7cf4b3cadb53/template_audit.json
+template_v2_recovery,4 beats,data-level,data-level,-,median over the 23 records of each record's median invalid-stretch length after the first valid beat,phase6/data/7cf4b3cadb53/template_audit.json
+template_quarantine_V_share,0.138 %,data-level,data-level,-,admitted V beats / all admitted template beats (all annotated beats of the 23 records),phase6/data/c182a65af0b3/template_audit.json
+template_quarantine_coverage,87.65 %,data-level,data-level,-,beats with a valid template at prediction time / all annotated beats,phase6/data/c182a65af0b3/template_audit.json
+template_quarantine_recovery,8.5 beats,data-level,data-level,-,median over the 23 records of each record's median invalid-stretch length after the first valid beat,phase6/data/c182a65af0b3/template_audit.json

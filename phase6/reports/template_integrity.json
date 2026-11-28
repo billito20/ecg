@@ -1,0 +1,699 @@
+{
+  "A_v2 (E602)": {
+    "admitted_beats": 36900,
+    "abnormal_share": 0.008373983739837398,
+    "share_by_class": {
+      "N": 0.9916260162601626,
+      "S": 0.003983739837398374,
+      "V": 0.003929539295392954,
+      "F": 0.00046070460704607046,
+      "Q": 0.0
+    },
+    "admitted_by_class": {
+      "N": 36591,
+      "S": 147,
+      "V": 145,
+      "F": 17,
+      "Q": 0
+    },
+    "valid_coverage": 0.9226254303290253,
+    "records_never_valid": [],
+    "median_first_valid_beat": 10.0,
+    "invalid_stretches_after_start_total": 72,
+    "median_recovery_beats": 4.0,
+    "max_recovery_beats": 349,
+    "per_record": {
+      "208": {
+        "admitted": 458,
+        "V": 62,
+        "S": 0,
+        "F": 7,
+        "abnormal_share": 0.15065502183406113,
+        "valid_share": 0.7106598984771574
+      },
+      "207": {
+        "admitted": 1487,
+        "V": 48,
+        "S": 61,
+        "F": 0,
+        "abnormal_share": 0.07330195023537324,
+        "valid_share": 0.8655913978494624
+      },
+      "223": {
+        "admitted": 1691,
+        "V": 24,
+        "S": 10,
+        "F": 9,
+        "abnormal_share": 0.0254287403903016,
+        "valid_share": 0.8472168905950096
+      },
+      "106": {
+        "admitted": 809,
+        "V": 11,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.013597033374536464,
+        "valid_share": 0.6151948692649235
+      },
+      "209": {
+        "admitted": 2211,
+        "V": 0,
+        "S": 53,
+        "F": 0,
+        "abnormal_share": 0.02397105382180009,
+        "valid_share": 0.9793677204658902
+      },
+      "119": {
+        "admitted": 806,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.9823855057876195
+      },
+      "203": {
+        "admitted": 251,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.6651006711409396
+      },
+      "201": {
+        "admitted": 572,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.8930208863983699
+      },
+      "202": {
+        "admitted": 1284,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.9934456928838952
+      }
+    }
+  },
+  "B_strict": {
+    "admitted_beats": 32582,
+    "abnormal_share": 0.0073046467374624025,
+    "share_by_class": {
+      "N": 0.9926953532625375,
+      "S": 0.0035602479896875575,
+      "V": 0.0034988644036584617,
+      "F": 0.0002455343441163833,
+      "Q": 0.0
+    },
+    "admitted_by_class": {
+      "N": 32344,
+      "S": 116,
+      "V": 114,
+      "F": 8,
+      "Q": 0
+    },
+    "valid_coverage": 0.8675997516789886,
+    "records_never_valid": [],
+    "median_first_valid_beat": 10.0,
+    "invalid_stretches_after_start_total": 145,
+    "median_recovery_beats": 22.0,
+    "max_recovery_beats": 349,
+    "per_record": {
+      "208": {
+        "admitted": 251,
+        "V": 47,
+        "S": 0,
+        "F": 5,
+        "abnormal_share": 0.20717131474103587,
+        "valid_share": 0.5323181049069374
+      },
+      "207": {
+        "admitted": 1451,
+        "V": 40,
+        "S": 60,
+        "F": 0,
+        "abnormal_share": 0.06891798759476224,
+        "valid_share": 0.8650537634408603
+      },
+      "223": {
+        "admitted": 1529,
+        "V": 17,
+        "S": 5,
+        "F": 3,
+        "abnormal_share": 0.016350555918901243,
+        "valid_share": 0.8395393474088292
+      },
+      "106": {
+        "admitted": 485,
+        "V": 10,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.020618556701030927,
+        "valid_share": 0.5273803650715343
+      },
+      "209": {
+        "admitted": 1723,
+        "V": 0,
+        "S": 36,
+        "F": 0,
+        "abnormal_share": 0.02089378990133488,
+        "valid_share": 0.9391014975041597
+      },
+      "119": {
+        "admitted": 658,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.8862606945143432
+      },
+      "203": {
+        "admitted": 138,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.32281879194630875
+      },
+      "201": {
+        "admitted": 240,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.6892511462047886
+      },
+      "202": {
+        "admitted": 1008,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.8295880149812734
+      }
+    },
+    "mechanism_counters": {
+      "resets": 98,
+      "drift_events": 0,
+      "quarantine_rejected": 0,
+      "strict_rejected": 4257,
+      "clusters_created": 0
+    }
+  },
+  "C_quarantine": {
+    "admitted_beats": 34720,
+    "abnormal_share": 0.005529953917050691,
+    "share_by_class": {
+      "N": 0.9944700460829493,
+      "S": 0.003859447004608295,
+      "V": 0.0013824884792626728,
+      "F": 0.0002880184331797235,
+      "Q": 0.0
+    },
+    "admitted_by_class": {
+      "N": 34528,
+      "S": 134,
+      "V": 48,
+      "F": 10,
+      "Q": 0
+    },
+    "valid_coverage": 0.8764602968564817,
+    "records_never_valid": [],
+    "median_first_valid_beat": 11.0,
+    "invalid_stretches_after_start_total": 86,
+    "median_recovery_beats": 8.5,
+    "max_recovery_beats": 471,
+    "per_record": {
+      "208": {
+        "admitted": 227,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.5045685279187817
+      },
+      "207": {
+        "admitted": 1455,
+        "V": 44,
+        "S": 59,
+        "F": 0,
+        "abnormal_share": 0.07079037800687285,
+        "valid_share": 0.8580645161290322
+      },
+      "223": {
+        "admitted": 1612,
+        "V": 4,
+        "S": 9,
+        "F": 9,
+        "abnormal_share": 0.013647642679900745,
+        "valid_share": 0.8234165067178503
+      },
+      "106": {
+        "admitted": 767,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.5604341391218549
+      },
+      "209": {
+        "admitted": 2030,
+        "V": 0,
+        "S": 47,
+        "F": 0,
+        "abnormal_share": 0.02315270935960591,
+        "valid_share": 0.9720465890183029
+      },
+      "119": {
+        "admitted": 658,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.8963261197785607
+      },
+      "203": {
+        "admitted": 97,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.29630872483221476
+      },
+      "201": {
+        "admitted": 301,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.7677024961793174
+      },
+      "202": {
+        "admitted": 1139,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.9658239700374532
+      }
+    },
+    "mechanism_counters": {
+      "resets": 48,
+      "drift_events": 0,
+      "quarantine_rejected": 2331,
+      "strict_rejected": 0,
+      "clusters_created": 0
+    }
+  },
+  "D_multi_cluster": {
+    "admitted_beats": 26079,
+    "abnormal_share": 0.0067487250278001456,
+    "share_by_class": {
+      "N": 0.9932512749721999,
+      "S": 0.006365274742129683,
+      "V": 0.00011503508570113885,
+      "F": 0.00026841519996932396,
+      "Q": 0.0
+    },
+    "admitted_by_class": {
+      "N": 25903,
+      "S": 166,
+      "V": 3,
+      "F": 7,
+      "Q": 0
+    },
+    "valid_coverage": 0.8332674906409315,
+    "records_never_valid": [],
+    "median_first_valid_beat": 10.0,
+    "invalid_stretches_after_start_total": 132,
+    "median_recovery_beats": 16.5,
+    "max_recovery_beats": 1051,
+    "per_record": {
+      "208": {
+        "admitted": 457,
+        "V": 2,
+        "S": 0,
+        "F": 6,
+        "abnormal_share": 0.0175054704595186,
+        "valid_share": 0.711336717428088
+      },
+      "207": {
+        "admitted": 1196,
+        "V": 0,
+        "S": 82,
+        "F": 0,
+        "abnormal_share": 0.06856187290969899,
+        "valid_share": 0.7043010752688172
+      },
+      "223": {
+        "admitted": 1516,
+        "V": 1,
+        "S": 7,
+        "F": 1,
+        "abnormal_share": 0.005936675461741424,
+        "valid_share": 0.7846449136276391
+      },
+      "106": {
+        "admitted": 547,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.5693142575234337
+      },
+      "209": {
+        "admitted": 1342,
+        "V": 0,
+        "S": 56,
+        "F": 0,
+        "abnormal_share": 0.041728763040238454,
+        "valid_share": 0.9587354409317803
+      },
+      "119": {
+        "admitted": 802,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.980875691997987
+      },
+      "203": {
+        "admitted": 46,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.16845637583892617
+      },
+      "201": {
+        "admitted": 492,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.7936831380539989
+      },
+      "202": {
+        "admitted": 1056,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.6821161048689138
+      }
+    },
+    "mechanism_counters": {
+      "resets": 0,
+      "drift_events": 0,
+      "quarantine_rejected": 0,
+      "strict_rejected": 0,
+      "clusters_created": 1430
+    }
+  },
+  "E_confidence (v2 template)": {
+    "admitted_beats": 36900,
+    "abnormal_share": 0.008373983739837398,
+    "share_by_class": {
+      "N": 0.9916260162601626,
+      "S": 0.003983739837398374,
+      "V": 0.003929539295392954,
+      "F": 0.00046070460704607046,
+      "Q": 0.0
+    },
+    "admitted_by_class": {
+      "N": 36591,
+      "S": 147,
+      "V": 145,
+      "F": 17,
+      "Q": 0
+    },
+    "valid_coverage": 0.9226254303290253,
+    "records_never_valid": [],
+    "median_first_valid_beat": 10.0,
+    "invalid_stretches_after_start_total": 72,
+    "median_recovery_beats": 4.0,
+    "max_recovery_beats": 349,
+    "per_record": {
+      "208": {
+        "admitted": 458,
+        "V": 62,
+        "S": 0,
+        "F": 7,
+        "abnormal_share": 0.15065502183406113,
+        "valid_share": 0.7106598984771574
+      },
+      "207": {
+        "admitted": 1487,
+        "V": 48,
+        "S": 61,
+        "F": 0,
+        "abnormal_share": 0.07330195023537324,
+        "valid_share": 0.8655913978494624
+      },
+      "223": {
+        "admitted": 1691,
+        "V": 24,
+        "S": 10,
+        "F": 9,
+        "abnormal_share": 0.0254287403903016,
+        "valid_share": 0.8472168905950096
+      },
+      "106": {
+        "admitted": 809,
+        "V": 11,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.013597033374536464,
+        "valid_share": 0.6151948692649235
+      },
+      "209": {
+        "admitted": 2211,
+        "V": 0,
+        "S": 53,
+        "F": 0,
+        "abnormal_share": 0.02397105382180009,
+        "valid_share": 0.9793677204658902
+      },
+      "119": {
+        "admitted": 806,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.9823855057876195
+      },
+      "203": {
+        "admitted": 251,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.6651006711409396
+      },
+      "201": {
+        "admitted": 572,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.8930208863983699
+      },
+      "202": {
+        "admitted": 1284,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.9934456928838952
+      }
+    },
+    "mechanism_counters": {
+      "resets": 46,
+      "drift_events": 0,
+      "quarantine_rejected": 0,
+      "strict_rejected": 0,
+      "clusters_created": 0
+    }
+  },
+  "F_rollback": {
+    "admitted_beats": 36900,
+    "abnormal_share": 0.008373983739837398,
+    "share_by_class": {
+      "N": 0.9916260162601626,
+      "S": 0.003983739837398374,
+      "V": 0.003929539295392954,
+      "F": 0.00046070460704607046,
+      "Q": 0.0
+    },
+    "admitted_by_class": {
+      "N": 36591,
+      "S": 147,
+      "V": 145,
+      "F": 17,
+      "Q": 0
+    },
+    "valid_coverage": 0.9226254303290253,
+    "records_never_valid": [],
+    "median_first_valid_beat": 10.0,
+    "invalid_stretches_after_start_total": 72,
+    "median_recovery_beats": 4.0,
+    "max_recovery_beats": 349,
+    "per_record": {
+      "208": {
+        "admitted": 458,
+        "V": 62,
+        "S": 0,
+        "F": 7,
+        "abnormal_share": 0.15065502183406113,
+        "valid_share": 0.7106598984771574
+      },
+      "207": {
+        "admitted": 1487,
+        "V": 48,
+        "S": 61,
+        "F": 0,
+        "abnormal_share": 0.07330195023537324,
+        "valid_share": 0.8655913978494624
+      },
+      "223": {
+        "admitted": 1691,
+        "V": 24,
+        "S": 10,
+        "F": 9,
+        "abnormal_share": 0.0254287403903016,
+        "valid_share": 0.8472168905950096
+      },
+      "106": {
+        "admitted": 809,
+        "V": 11,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.013597033374536464,
+        "valid_share": 0.6151948692649235
+      },
+      "209": {
+        "admitted": 2211,
+        "V": 0,
+        "S": 53,
+        "F": 0,
+        "abnormal_share": 0.02397105382180009,
+        "valid_share": 0.9793677204658902
+      },
+      "119": {
+        "admitted": 806,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.9823855057876195
+      },
+      "203": {
+        "admitted": 251,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.6651006711409396
+      },
+      "201": {
+        "admitted": 572,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.8930208863983699
+      },
+      "202": {
+        "admitted": 1284,
+        "V": 0,
+        "S": 0,
+        "F": 0,
+        "abnormal_share": 0.0,
+        "valid_share": 0.9934456928838952
+      }
+    },
+    "mechanism_counters": {
+      "resets": 46,
+      "drift_events": 0,
+      "quarantine_rejected": 0,
+      "strict_rejected": 0,
+      "clusters_created": 0
+    }
+  },
+  "mechanism_v2_contamination": {
+    "admitted N": {
+      "beats": 36585,
+      "median_pre_rr_over_base": 1.0,
+      "median_prev_rr_over_base": 1.0,
+      "median_corr_with_template": 0.9938045740127563,
+      "median_qrs_width_ms": 33.333333333333336,
+      "by_record": {
+        "101": 1799,
+        "106": 798,
+        "108": 888,
+        "109": 2414,
+        "112": 2502,
+        "114": 1717,
+        "115": 1628,
+        "116": 2033,
+        "118": 1968,
+        "119": 805,
+        "122": 2461,
+        "124": 1481,
+        "201": 572,
+        "202": 1284,
+        "203": 251,
+        "205": 2490,
+        "207": 1378,
+        "208": 389,
+        "209": 2157,
+        "215": 2836,
+        "220": 1874,
+        "223": 1647,
+        "230": 1213
+      }
+    },
+    "admitted V": {
+      "beats": 145,
+      "median_pre_rr_over_base": 0.9441340565681458,
+      "median_prev_rr_over_base": 1.0,
+      "median_corr_with_template": 0.9942616820335388,
+      "median_qrs_width_ms": 77.77777777777777,
+      "by_record": {
+        "106": 11,
+        "207": 48,
+        "208": 62,
+        "223": 24
+      }
+    },
+    "rejected V": {
+      "beats": 3662,
+      "median_pre_rr_over_base": 0.740991473197937,
+      "median_prev_rr_over_base": 1.0317487716674805,
+      "median_corr_with_template": 0.491948664188385,
+      "median_qrs_width_ms": 69.44444444444444,
+      "by_record": {
+        "106": 509,
+        "108": 17,
+        "109": 38,
+        "114": 43,
+        "116": 109,
+        "118": 16,
+        "119": 444,
+        "124": 47,
+        "201": 198,
+        "202": 19,
+        "203": 444,
+        "205": 71,
+        "207": 162,
+        "208": 930,
+        "209": 1,
+        "215": 164,
+        "223": 449,
+        "230": 1
+      }
+    }
+  }
+}

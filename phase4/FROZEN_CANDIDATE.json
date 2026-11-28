@@ -1,0 +1,125 @@
+{
+  "candidate_id": "E602",
+  "candidate_config": {
+    "_note": "Defaults merged under every Phase-4 experiment config. Changing this file changes every experiment: do not edit after results exist; add a new experiment instead.",
+    "data": {
+      "filter": "causal",
+      "pre_samples": 90,
+      "post_samples": 126,
+      "use_post_rr": false,
+      "delay_compensation_samples": 2
+    },
+    "template_v1": {
+      "history_beats": 20,
+      "min_beats_for_template": 3,
+      "correlation_threshold": 0.9,
+      "rr_gate": [
+        0.85,
+        1.2
+      ],
+      "reset_after_rejections": 50
+    },
+    "template_v2": {
+      "history_beats": 20,
+      "correlation_threshold": 0.95,
+      "rr_gate_current": [
+        0.88,
+        1.15
+      ],
+      "rr_gate_previous": [
+        0.85,
+        1.2
+      ],
+      "bootstrap_candidates": 8,
+      "bootstrap_min": 5,
+      "reset_after_rejections": 50,
+      "stale_limit": 30,
+      "min_consistency": 0.9
+    },
+    "rr_v2": {
+      "base_beats": 32,
+      "min_beats": 4,
+      "irregularity_beats": 16,
+      "premature_ratio": 0.85,
+      "mad_floor_s": 0.02,
+      "default_rr_s": 0.8
+    },
+    "inputs": {
+      "channels": [
+        "diff_v2"
+      ],
+      "side_blocks": [
+        "timing_v1",
+        "amplitude",
+        "pr_v2",
+        "rr_v2"
+      ],
+      "legacy_phase3": false
+    },
+    "model": {
+      "type": "cnn",
+      "arch": "compact",
+      "C": 0.1,
+      "morphology_points": 32
+    },
+    "training": {
+      "epochs": 12,
+      "device": "cuda",
+      "threads": 6,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 256,
+      "class_weight_cap": 10.0,
+      "focal_gamma": 0.0,
+      "patient_balance_alpha": 0,
+      "f_weight": null
+    },
+    "seeds": [
+      42,
+      1,
+      2
+    ],
+    "cycle": 5,
+    "parent": "E201",
+    "hypothesis": "Purely relative waveform: the CNN sees only beat - template_v2 (no absolute morphology). Tests whether absolute morphology is what ties the model to training patients; risk: V/F detection needs absolute shape.",
+    "id": "E602",
+    "flags": {
+      "causal_inputs": true,
+      "future_information": false,
+      "rr_history": true,
+      "morphology_history": true
+    }
+  },
+  "members": [
+    {
+      "seed": 42,
+      "weights": "phase4/final/E602/s42.pt",
+      "meta": "phase4/final/E602/s42.json"
+    },
+    {
+      "seed": 1,
+      "weights": "phase4/final/E602/s1.pt",
+      "meta": "phase4/final/E602/s1.json"
+    },
+    {
+      "seed": 2,
+      "weights": "phase4/final/E602/s2.pt",
+      "meta": "phase4/final/E602/s2.json"
+    }
+  ],
+  "decision_rule": "argmax of the mean of the seed members' softmax scores",
+  "checksums": {
+    "phase4/final/E602/s42.pt": "10541767428ba3a87cde7403f74b96a6db8e57a0753eed06661740497a16d03c",
+    "phase4/final/E602/s42.json": "3374a6cf9da061728a4c080fd751f39f2e02c9f12565aa231525f269f38100c6",
+    "phase4/final/E602/s1.pt": "63e8abe264604dde4993ce7b4673a06140434f1b286ff9e50072920d67390b4a",
+    "phase4/final/E602/s1.json": "73dc7891c50bef89c37c4fa2b79a32e0fa80c395ec0c5538f5de8cb0360e48ad",
+    "phase4/final/E602/s2.pt": "0a7ff8d05e16789cd6af20d486c20095fcde743cde68bf936581c81d13ff399d",
+    "phase4/final/E602/s2.json": "48609e5d943ac52db08fb694a386b9af9f8ab95414f54281c7d07d8bfebcce0a",
+    "scripts/phase4_external_eval.py": "65ebeaf3753372a0b95202b0113db8a1ec16693a9d975b0e45b8c9f29f50d1e9",
+    "configs/external/incart.json": "d5dea5fa383bb468720821ff6dfb7e9487fa4b6a3bfc8ed4c9089d4d1782ab96",
+    "configs/labels.json": "e0e613f58b67fca717520e1385e974ec43a22d20c44a530066c6c55b08f2ec71",
+    "configs/preprocess.json": "da6c184531132356709d0bdcd6a1e955aafd024e5ac3a9428ba0d894ffae10b3"
+  },
+  "protocol_sha256": "363be860f0e70fbfe016f395300bec025734cf1c51f73892fd14d53473a876c3",
+  "frozen_by": "scripts/phase4_freeze.py"
+}

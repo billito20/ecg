@@ -1,0 +1,227 @@
+{
+  "experiment": "P6-T2",
+  "seed": 2,
+  "config": {
+    "_note": "Defaults merged under every Phase-4 experiment config. Changing this file changes every experiment: do not edit after results exist; add a new experiment instead.",
+    "data": {
+      "filter": "causal",
+      "pre_samples": 90,
+      "post_samples": 126,
+      "use_post_rr": false,
+      "delay_compensation_samples": 2
+    },
+    "template_v1": {
+      "history_beats": 20,
+      "min_beats_for_template": 3,
+      "correlation_threshold": 0.9,
+      "rr_gate": [
+        0.85,
+        1.2
+      ],
+      "reset_after_rejections": 50
+    },
+    "template_v2": {
+      "history_beats": 20,
+      "correlation_threshold": 0.95,
+      "rr_gate_current": [
+        0.88,
+        1.15
+      ],
+      "rr_gate_previous": [
+        0.85,
+        1.2
+      ],
+      "bootstrap_candidates": 8,
+      "bootstrap_min": 5,
+      "reset_after_rejections": 50,
+      "stale_limit": 30,
+      "min_consistency": 0.9
+    },
+    "rr_v2": {
+      "base_beats": 32,
+      "min_beats": 4,
+      "irregularity_beats": 16,
+      "premature_ratio": 0.85,
+      "mad_floor_s": 0.02,
+      "default_rr_s": 0.8
+    },
+    "inputs": {
+      "channels": [
+        "diff_v3"
+      ],
+      "side_blocks": [
+        "timing_v1",
+        "amplitude",
+        "pr_v3",
+        "rr_v2"
+      ],
+      "legacy_phase3": false
+    },
+    "model": {
+      "type": "cnn",
+      "arch": "compact",
+      "C": 0.1,
+      "morphology_points": 32
+    },
+    "training": {
+      "epochs": 12,
+      "device": "cuda",
+      "threads": 6,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 256,
+      "class_weight_cap": 10.0,
+      "focal_gamma": 0.0,
+      "patient_balance_alpha": 0,
+      "f_weight": null
+    },
+    "seeds": [
+      42,
+      1,
+      2
+    ],
+    "cycle": 1,
+    "parent": "P6-R0",
+    "hypothesis": "C quarantine: a candidate is admitted only after the next beat shows no compensatory pause (next interval 0.85-1.2 x baseline) and similar morphology (corr >= 0.9); premature V followed by a pause can no longer enter the template.",
+    "template_v3": {
+      "history_beats": 20,
+      "correlation_threshold": 0.95,
+      "rr_gate_current": [
+        0.88,
+        1.15
+      ],
+      "rr_gate_previous": [
+        0.85,
+        1.2
+      ],
+      "bootstrap_candidates": 8,
+      "bootstrap_min": 5,
+      "reset_after_rejections": 50,
+      "stale_limit": 30,
+      "min_consistency": 0.9,
+      "quarantine": {
+        "post_gate": [
+          0.85,
+          1.2
+        ],
+        "next_corr": 0.9
+      }
+    },
+    "id": "P6-T2",
+    "flags": {
+      "causal_inputs": true,
+      "future_information": false,
+      "rr_history": true,
+      "morphology_history": false
+    }
+  },
+  "architecture": {
+    "channels": [
+      16,
+      32,
+      64
+    ],
+    "kernel_sizes": [
+      7,
+      5,
+      5
+    ],
+    "dropout": 0.3,
+    "hidden": 64,
+    "use_side_features": true,
+    "pooled_length": 8,
+    "use_waveform": true
+  },
+  "input_names": [
+    "pre_rr",
+    "local_rr",
+    "avg_rr",
+    "pre_over_local",
+    "pre_over_avg",
+    "peak_to_peak_mv",
+    "center_amplitude_mv",
+    "v3_pr_corr",
+    "v3_pr_rms_diff",
+    "v3_pr_qrs_max_abs_diff",
+    "v3_pr_p_region_abs_diff",
+    "v3_pr_t_region_abs_diff",
+    "v3_pr_ptp_ratio",
+    "v3_pr_qrs_width_ratio",
+    "v3_pr_template_ready",
+    "v3_pr2_history_fill",
+    "v3_pr2_consistency",
+    "v3_pr2_staleness",
+    "v3_pr2_rr_over_template_rr",
+    "rr2_pre_over_base",
+    "rr2_prev_over_base",
+    "rr2_prev2_over_base",
+    "rr2_pre_over_prev",
+    "rr2_z",
+    "rr2_irregularity",
+    "rr2_base_s",
+    "rr2_premature_run",
+    "rr2_ready"
+  ],
+  "side_mean": [
+    0.7811522483825684,
+    0.7812474370002747,
+    0.7851773500442505,
+    0.9997164011001587,
+    0.997094988822937,
+    2.119147777557373,
+    1.30532968044281,
+    0.9439858198165894,
+    0.1894657164812088,
+    0.6305826306343079,
+    0.0989680364727974,
+    0.14129799604415894,
+    1.0090388059616089,
+    1.0637959241867065,
+    0.8768428564071655,
+    0.8695421814918518,
+    0.8964820504188538,
+    0.05470414459705353,
+    1.0016273260116577,
+    1.012878656387329,
+    1.0115840435028076,
+    1.0119752883911133,
+    1.0354032516479492,
+    0.0414581373333931,
+    0.1043829470872879,
+    0.7743246555328369,
+    0.11867597699165344,
+    0.9982677698135376
+  ],
+  "side_std": [
+    0.48900577425956726,
+    0.22861556708812714,
+    0.17279157042503357,
+    0.15780672430992126,
+    0.34970709681510925,
+    0.7452651858329773,
+    0.807796061038971,
+    0.20232611894607544,
+    0.2743132710456848,
+    0.9575883150100708,
+    0.12383569777011871,
+    0.20923857390880585,
+    0.1307368129491806,
+    0.4135279655456543,
+    0.32860615849494934,
+    0.3157820701599121,
+    0.29386255145072937,
+    0.1512012779712677,
+    0.45720335841178894,
+    0.48523834347724915,
+    0.47732776403427124,
+    0.47957277297973633,
+    0.4559688866138458,
+    1.7655048370361328,
+    0.17757534980773926,
+    0.17565976083278656,
+    0.4794246554374695,
+    0.04157985746860504
+  ],
+  "device": "cuda",
+  "trained_on": "all 22 MIT-BIH development patients (train + validation partitions)"
+}

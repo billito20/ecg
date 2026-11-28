@@ -1,0 +1,27 @@
+{
+  "cycle": 3,
+  "parent": "E201",
+  "hypothesis": "Residual multi-scale CNN (kernels 3/7/15, width 32, 3 blocks; similar parameter count) represents morphology at several time scales better than the compact CNN; must improve patient-independent results to justify itself.",
+  "inputs": {
+    "channels": [
+      "beat",
+      "template_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  },
+  "model": {
+    "arch": "resms",
+    "resms": {
+      "width": 32,
+      "blocks": 3,
+      "dropout": 0.3,
+      "hidden": 64,
+      "pooled_length": 8
+    }
+  }
+}

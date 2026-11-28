@@ -1,0 +1,3 @@
+Template,Valid beats,Invalid stretches,Stretch length beats: median / mean / p90 / max,Stretch seconds: median / p90,First valid template (median)
+v2 (E602),92.3 %,72,25.5 / 52 / 129 / 349,19.5 / 111,"9 beats, 8.1 s (max 92 s)"
+quarantine (P6-T2),87.7 %,85,26 / 72 / 184 / 471,19.9 / 143,"10 beats, 9.0 s (max 97 s)"

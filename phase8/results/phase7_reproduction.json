@@ -1,0 +1,29 @@
+{
+ "reproduced_from_oof": {
+  "confirmation": {
+   "macro_f1_supported": 0.5089,
+   "macro_f1_NSV": 0.6665,
+   "S_precision": 0.2298,
+   "S_recall": 0.5404,
+   "V_precision": 0.6311,
+   "V_recall": 0.8589,
+   "N_to_S_rate": 0.032,
+   "N_to_V_rate": 0.0308,
+   "N_to_F_rate": 0.0206
+  },
+  "selection": {
+   "macro_f1_supported": 0.5106,
+   "macro_f1_NSV": 0.6651,
+   "S_precision": 0.2079,
+   "S_recall": 0.5848,
+   "V_precision": 0.6575,
+   "V_recall": 0.8456,
+   "N_to_S_rate": 0.0398,
+   "N_to_V_rate": 0.0268,
+   "N_to_F_rate": 0.0196
+  }
+ },
+ "package_checksums_ok": true,
+ "reload_verification_passed": true,
+ "packaged_mode": "gain"
+}

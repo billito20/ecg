@@ -1,0 +1,34 @@
+{
+  "cycle": 1,
+  "parent": "P6-R0",
+  "hypothesis": "E confidence weighting: the difference channel is multiplied by template confidence (fill x consistency x (1 - staleness)) and confidence is a side feature, so a weak template has proportionally less influence (template algorithm = v2).",
+  "template_v3": {
+    "history_beats": 20,
+    "correlation_threshold": 0.95,
+    "rr_gate_current": [
+      0.88,
+      1.15
+    ],
+    "rr_gate_previous": [
+      0.85,
+      1.2
+    ],
+    "bootstrap_candidates": 8,
+    "bootstrap_min": 5,
+    "reset_after_rejections": 50,
+    "stale_limit": 30,
+    "min_consistency": 0.9
+  },
+  "inputs": {
+    "channels": [
+      "diff_v3_conf"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2",
+      "tpl_conf"
+    ]
+  }
+}

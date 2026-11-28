@@ -1,0 +1,20 @@
+{
+  "cycle": 6,
+  "parent": "L201",
+  "hypothesis": "Logistic-regression counterpart of the relative-only idea: drop absolute morphology/amplitude features, keep RR timing, template-v2 comparison features and the 16-point beat-minus-template difference.",
+  "model": {
+    "type": "logreg",
+    "relative_only": true
+  },
+  "inputs": {
+    "channels": [
+      "beat",
+      "template_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "pr_v2",
+      "rr_v2"
+    ]
+  }
+}

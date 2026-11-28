@@ -1,0 +1,7 @@
+{
+  "cycle": 0,
+  "hypothesis": "Reference: logistic regression, causal inputs without template (= phase-3 lr_causal).",
+  "model": {
+    "type": "logreg"
+  }
+}

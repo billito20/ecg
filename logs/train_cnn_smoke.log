@@ -1,0 +1,4 @@
+device=cpu, parameters=46933, train beats=3000, validation beats=2000, class weights={'N': 0.221, 'S': 11.111, 'V': 2.927, 'F': 24.0, 'Q': 100.0}
+epoch  1 train_loss 1.3246 val_loss 1.4270 val_macroF1 0.1888 val_balAcc 0.3439 train_macroF1 0.2768 (18.2 s)
+epoch  2 train_loss 0.9706 val_loss 1.1928 val_macroF1 0.2812 val_balAcc 0.3834 train_macroF1 0.4591 (1.1 s)
+Best epoch 2: macro F1 (present classes N,S,V,F) = 0.2812; balanced accuracy = 0.3834; accuracy = 0.6120; 5-class zero-filled macro F1 = 0.2250. Saved model to E:\ecg\models\cnn_smoke

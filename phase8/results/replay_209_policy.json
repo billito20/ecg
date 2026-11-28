@@ -1,0 +1,25 @@
+{
+ "source": "209",
+ "seconds": 120.0,
+ "chunk_s": 1.0,
+ "beats_emitted": 185,
+ "streaming_equals_offline": "185/185",
+ "beats_only_in_one_run": 0,
+ "output_latency_s": {
+  "median": 0.8638888888888889,
+  "p95": 1.2933333333333332,
+  "max": 1.5277777777777777,
+  "note": "from the R peak to the end of the packet that completed it; >= 0.35 s window + packet length"
+ },
+ "labels": {
+  "N": 179,
+  "S": 6,
+  "V": 0,
+  "uncertain": 0,
+  "unreliable": 0
+ },
+ "rr_fallback_beats": 11,
+ "compute_s_per_packet_max": 3.069961200000762,
+ "compute_note": "each packet re-runs the pipeline on the whole buffer (simple, provably causal); a production implementation would update incrementally. Desktop CPU, not ESP32.",
+ "disclaimer": "final models were trained on all development patients: labels here are not a performance estimate"
+}

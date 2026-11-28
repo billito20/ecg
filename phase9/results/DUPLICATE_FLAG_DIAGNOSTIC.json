@@ -1,0 +1,182 @@
+[
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "801",
+  "b": "857",
+  "longest_run_intervals": 29,
+  "mean_abs_diff_ms": 2.7777777777777577,
+  "rr_sd_in_run_ms": 5.0010641694278055,
+  "median_rr_ms": 738.8888888888889
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "801",
+  "b": "862",
+  "longest_run_intervals": 25,
+  "mean_abs_diff_ms": 3.000000000000009,
+  "rr_sd_in_run_ms": 6.417568479197184,
+  "median_rr_ms": 775.0
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "801",
+  "b": "874",
+  "longest_run_intervals": 27,
+  "mean_abs_diff_ms": 2.469135802469147,
+  "rr_sd_in_run_ms": 8.189197013223213,
+  "median_rr_ms": 750.0
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "806",
+  "b": "856",
+  "longest_run_intervals": 22,
+  "mean_abs_diff_ms": 3.5353535353535377,
+  "rr_sd_in_run_ms": 3.9627158652715235,
+  "median_rr_ms": 597.2222222222222
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "809",
+  "b": "888",
+  "longest_run_intervals": 22,
+  "mean_abs_diff_ms": 2.6515151515151483,
+  "rr_sd_in_run_ms": 4.731059089695774,
+  "median_rr_ms": 719.4444444444445
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "823",
+  "b": "843",
+  "longest_run_intervals": 22,
+  "mean_abs_diff_ms": 2.651515151515174,
+  "rr_sd_in_run_ms": 5.316541230158415,
+  "median_rr_ms": 647.2222222222222
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "823",
+  "b": "851",
+  "longest_run_intervals": 22,
+  "mean_abs_diff_ms": 2.3989898989899014,
+  "rr_sd_in_run_ms": 5.6126542350739435,
+  "median_rr_ms": 688.8888888888889
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "823",
+  "b": "856",
+  "longest_run_intervals": 24,
+  "mean_abs_diff_ms": 3.587962962962957,
+  "rr_sd_in_run_ms": 5.337894702592693,
+  "median_rr_ms": 656.9444444444445
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "825",
+  "b": "843",
+  "longest_run_intervals": 34,
+  "mean_abs_diff_ms": 3.2679738562091565,
+  "rr_sd_in_run_ms": 3.7803056540063165,
+  "median_rr_ms": 650.0
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "825",
+  "b": "856",
+  "longest_run_intervals": 40,
+  "mean_abs_diff_ms": 3.1944444444444344,
+  "rr_sd_in_run_ms": 4.389855730355304,
+  "median_rr_ms": 643.0555555555555
+ },
+ {
+  "flag": "possible same subject (corr 0.9985/0.9995)",
+  "a": "829",
+  "b": "877",
+  "longest_run_intervals": 6,
+  "mean_abs_diff_ms": 3.240740740740781,
+  "rr_sd_in_run_ms": 11.893733869134392,
+  "median_rr_ms": 920.8333333333334
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "843",
+  "b": "856",
+  "longest_run_intervals": 22,
+  "mean_abs_diff_ms": 3.1565656565656726,
+  "rr_sd_in_run_ms": 4.118562229873771,
+  "median_rr_ms": 650.0
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "848",
+  "b": "865",
+  "longest_run_intervals": 22,
+  "mean_abs_diff_ms": 3.5353535353535324,
+  "rr_sd_in_run_ms": 4.784670535731421,
+  "median_rr_ms": 458.3333333333333
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "856",
+  "b": "884",
+  "longest_run_intervals": 22,
+  "mean_abs_diff_ms": 3.409090909090909,
+  "rr_sd_in_run_ms": 2.826140061313058,
+  "median_rr_ms": 588.8888888888889
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "856",
+  "b": "887",
+  "longest_run_intervals": 21,
+  "mean_abs_diff_ms": 2.2486772486772355,
+  "rr_sd_in_run_ms": 5.577557841880408,
+  "median_rr_ms": 608.3333333333334
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "857",
+  "b": "862",
+  "longest_run_intervals": 21,
+  "mean_abs_diff_ms": 3.0423280423280383,
+  "rr_sd_in_run_ms": 6.6111105817988465,
+  "median_rr_ms": 719.4444444444445
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "857",
+  "b": "888",
+  "longest_run_intervals": 20,
+  "mean_abs_diff_ms": 2.2222222222222285,
+  "rr_sd_in_run_ms": 4.639803635691708,
+  "median_rr_ms": 720.8333333333333
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "858",
+  "b": "874",
+  "longest_run_intervals": 25,
+  "mean_abs_diff_ms": 2.1111111111110996,
+  "rr_sd_in_run_ms": 4.340449996583239,
+  "median_rr_ms": 833.3333333333334
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "874",
+  "b": "875",
+  "longest_run_intervals": 26,
+  "mean_abs_diff_ms": 2.6709401709401672,
+  "rr_sd_in_run_ms": 5.178043083783166,
+  "median_rr_ms": 886.1111111111111
+ },
+ {
+  "flag": "overlapping RR excerpt",
+  "a": "875",
+  "b": "890",
+  "longest_run_intervals": 21,
+  "mean_abs_diff_ms": 3.3068783068782968,
+  "rr_sd_in_run_ms": 4.547649057584935,
+  "median_rr_ms": 886.1111111111111
+ }
+]

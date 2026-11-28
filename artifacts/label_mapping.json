@@ -1,0 +1,62 @@
+{
+  "classes": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "groups": {
+    "N": [
+      "N",
+      "L",
+      "R",
+      "e",
+      "j"
+    ],
+    "S": [
+      "A",
+      "a",
+      "J",
+      "S"
+    ],
+    "V": [
+      "V",
+      "E"
+    ],
+    "F": [
+      "F"
+    ],
+    "Q": [
+      "/",
+      "f",
+      "Q"
+    ]
+  },
+  "explicit_non_beats": [
+    "+",
+    "~",
+    "|",
+    "!",
+    "[",
+    "]",
+    "x",
+    "\"",
+    "^",
+    "=",
+    "p",
+    "t",
+    "u",
+    "s",
+    "T",
+    "*",
+    "D",
+    "(",
+    ")",
+    "@",
+    "`"
+  ],
+  "unmapped_policy": "Any symbol absent from groups is excluded and counted; never silently assigned to Q.",
+  "source": "de Chazal et al., IEEE TBME 51(7), 2004, Table I. DOI 10.1109/TBME.2004.827359",
+  "scope": "MIT-BIH beat symbols; not a claim of complete EC57 conformance."
+}

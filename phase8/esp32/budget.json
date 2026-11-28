@@ -1,0 +1,35 @@
+{
+ "t2_s42": {
+  "stored_float32_values": 48029,
+  "bytes": 192116
+ },
+ "rr_s42": {
+  "stored_float32_values": 1313,
+  "bytes": 5252
+ },
+ "t2_s1": {
+  "stored_float32_values": 48029,
+  "bytes": 192116
+ },
+ "rr_s1": {
+  "stored_float32_values": 1313,
+  "bytes": 5252
+ },
+ "t2_s2": {
+  "stored_float32_values": 48029,
+  "bytes": 192116
+ },
+ "rr_s2": {
+  "stored_float32_values": 1313,
+  "bytes": 5252
+ },
+ "summary": {
+  "t2_member_flash_kib": 187.6,
+  "rr_member_flash_kib": 5.1,
+  "six_member_flash_kib": 578.2,
+  "t2_activation_ram_kib": 27.0,
+  "mac_per_beat_t2_member": 888512,
+  "mac_per_beat_rr_member": 1216,
+  "note": "float32 weights can live in flash (const); activations need ~28 KiB RAM; no ESP32 measurement was made"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "device": "auto",
+  "threads": 8,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "max_epochs": 40,
+  "patience": 8,
+  "class_weight": "balanced_capped",
+  "max_class_weight": 10.0,
+  "architecture": {"channels": [16, 32, 64], "kernel_sizes": [7, 5, 5], "dropout": 0.3, "hidden": 64, "use_side_features": true},
+  "augmentation": {"noise_std": 0.05, "baseline_drift": 0.1, "probability": 0.5,
+                   "note": "Applied to training batches only, on the z-scored beat: additive Gaussian noise and a random linear baseline drift."},
+  "smoke": {"max_train_beats": 3000, "max_val_beats": 2000, "max_epochs": 2}
+}

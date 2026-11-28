@@ -1,0 +1,91 @@
+{
+  "fold": 3,
+  "spec": {
+    "mode": "waveform+rr",
+    "patient_relative": false,
+    "variant": "causal",
+    "model": "cnn",
+    "seed": 1
+  },
+  "preprocess": {
+    "fs": 360,
+    "lead": "MLII",
+    "filter": {
+      "type": "butterworth_bandpass",
+      "low_hz": 0.5,
+      "high_hz": 40.0,
+      "order": 2,
+      "zero_phase": false,
+      "note": "Applied to the whole record with scipy.signal.sosfiltfilt (non-causal, offline). Fixed design, nothing learned from data.",
+      "delay_compensation_samples": 2
+    },
+    "window": {
+      "pre_samples": 90,
+      "post_samples": 126,
+      "note": "Window = [beat-90, beat+166) samples = [-250 ms, +461 ms), 256 samples at 360 Hz, centred on the reference annotation sample."
+    },
+    "normalization": "Per-beat z-score of the filtered window (mean/std of that window only, std floor 1e-3 mV, clipped to [-10, 10]). Parameter-free, so no leakage.",
+    "rr": {
+      "local_beats": 10,
+      "average_seconds": 300,
+      "use_post_rr": false,
+      "note": "pre_rr, post_rr, local_rr (mean of last 10 pre-RR incl. current), avg_rr (mean pre-RR within preceding 300 s). post_rr needs the NEXT beat: decision latency = max(post_rr, window post 461 ms)."
+    },
+    "invalid_samples": "Non-finite samples are linearly interpolated before filtering; any beat whose window touches an originally non-finite sample is excluded and counted.",
+    "boundary": "Beats whose window crosses the record start/end, or without a previous AND next beat (RR undefined), are excluded and counted."
+  },
+  "input_names": [
+    "pre_rr",
+    "local_rr",
+    "avg_rr",
+    "pre_over_local",
+    "pre_over_avg",
+    "peak_to_peak_mv",
+    "center_amplitude_mv"
+  ],
+  "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "patient_relative": false,
+  "architecture": {
+    "channels": [
+      16,
+      32,
+      64
+    ],
+    "kernel_sizes": [
+      7,
+      5,
+      5
+    ],
+    "dropout": 0.3,
+    "hidden": 64,
+    "use_side_features": true,
+    "pooled_length": 8,
+    "use_waveform": true
+  },
+  "side_mean": [
+    0.7560151219367981,
+    0.7560529112815857,
+    0.7592014074325562,
+    0.9998348355293274,
+    0.9977862238883972,
+    2.1447219848632812,
+    1.3959852457046509
+  ],
+  "side_std": [
+    0.2087937742471695,
+    0.17532727122306824,
+    0.1694318652153015,
+    0.1486714482307434,
+    0.17497853934764862,
+    0.7460788488388062,
+    0.6712045073509216
+  ]
+}

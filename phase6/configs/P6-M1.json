@@ -1,0 +1,17 @@
+{
+  "cycle": 1,
+  "parent": "P6-R0",
+  "hypothesis": "Phase-5 H2: a small absolute-morphology pathway (10 QRS/T summary statistics of the z-scored beat, not the full waveform) restores V beats that are non-premature and template-like, without losing the relative-only benefit.",
+  "inputs": {
+    "channels": [
+      "diff_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2",
+      "abs_qrs"
+    ]
+  }
+}

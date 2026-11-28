@@ -1,0 +1,22 @@
+{
+  "cycle": 6,
+  "parent": "E201",
+  "hypothesis": "Robustness: E201 repeated with the same new seeds (3, 4, 5) so that E602 vs E201 can be compared paired on fresh seeds.",
+  "inputs": {
+    "channels": [
+      "beat",
+      "template_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  },
+  "seeds": [
+    3,
+    4,
+    5
+  ]
+}

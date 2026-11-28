@@ -1,0 +1,58 @@
+{
+  "cycle": 4,
+  "parent": "P6-T2",
+  "hypothesis": "Phase 8 round C4 (pre-registered; triggered by the noise stress: EMG lowers macro F1 N,S,V 0.667 -> 0.582 even with expert beats): P6-T2 retrained on development signals with BW + MAINS + EMG noise in alternating 60-s blocks becomes more robust to noise without losing clean performance.",
+  "data": {
+    "noise_mix": {
+      "kinds": [
+        "BW",
+        "MAINS",
+        "EMG"
+      ],
+      "block_s": 60
+    }
+  },
+  "template_v3": {
+    "history_beats": 20,
+    "correlation_threshold": 0.95,
+    "rr_gate_current": [
+      0.88,
+      1.15
+    ],
+    "rr_gate_previous": [
+      0.85,
+      1.2
+    ],
+    "bootstrap_candidates": 8,
+    "bootstrap_min": 5,
+    "reset_after_rejections": 50,
+    "stale_limit": 30,
+    "min_consistency": 0.9,
+    "quarantine": {
+      "post_gate": [
+        0.85,
+        1.2
+      ],
+      "next_corr": 0.9
+    }
+  },
+  "inputs": {
+    "channels": [
+      "diff_v3"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v3",
+      "rr_v2"
+    ]
+  },
+  "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

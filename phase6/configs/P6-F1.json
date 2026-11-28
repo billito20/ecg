@@ -1,0 +1,21 @@
+{
+  "cycle": 1,
+  "parent": "P6-R0",
+  "hypothesis": "F: no patient may carry more than 50% of the F training weight in a fold (patient 208 otherwise ~90%), so the model must learn F from several patients; tests whether F detection generalises beyond 208.",
+  "inputs": {
+    "channels": [
+      "diff_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  },
+  "training": {
+    "class_patient_cap": {
+      "F": 0.5
+    }
+  }
+}

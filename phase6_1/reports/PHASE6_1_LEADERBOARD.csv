@@ -1,0 +1,16 @@
+experiment,change_vs_E602,seed_group,seeds,supported_macro_f1,supported_macro_f1_sd,S_recall,V_recall,reference,decision,paired_delta_pooled,paired_delta_foldmean_G3,folds_better,patient_bootstrap_ci95,permutation_p_exact,holm_p_selection_family,failed_gates
+P6-R0,none (E602 reproduction; reference),selection (model selection),42/1/2,0.478481,0.010075,0.54509,0.824709,-,reference,,,,,,,
+P6-T1,strict template admission,selection (model selection),42/1/2,0.478397,0.004918,0.55344,0.843271,P6-R0,rejected (Phase 6): G3 and G6 (N->V) failed,-8.4e-05,-0.003065,2,"[-0.0188, +0.0200]",0.993743,1.0,G3 G6
+P6-T2,quarantine template admission,selection (model selection),42/1/2,0.495918,0.002596,0.564462,0.874354,P6-R0,promoted in Phase 6 (all gates on selection seeds),0.017437,0.020393,5,"[-0.0011, +0.0370]",0.15482,0.928923,none
+P6-T3,multiple morphology clusters,selection (model selection),42/1/2,0.491876,0.007648,0.634603,0.80422,P6-R0,rejected: G3 and G6 (V recall) failed; S-recovery flag,0.013395,0.007345,3,"[-0.0168, +0.0410]",0.382624,1.0,G3 G6
+P6-T5,confidence-weighted template,selection (model selection),42/1/2,0.4901,0.012806,0.545758,0.821732,P6-R0,rejected: G3 failed,0.011619,0.007736,3,"[-0.0067, +0.0291]",0.354501,1.0,G3
+P6-M1,absolute QRS summary features,selection (model selection),42/1/2,0.491538,0.006474,0.525718,0.865336,P6-R0,"rejected: G3, G5 (S recall) and G8 (patient 207 S) failed",0.013057,0.008513,4,"[-0.0286, +0.0455]",0.5385,1.0,G3 G5 G8
+P6-F1,F weight cap 50 %/patient,selection (model selection),42/1/2,0.492789,0.016325,0.565464,0.824271,P6-R0,passed all gates; not selected; no fresh seeds run,0.014308,0.011669,5,"[+0.0001, +0.0308]",0.073843,0.590748,none
+P6-C1,quarantine + F weight cap,selection (model selection),42/1/2,0.490759,0.002365,0.584168,0.85588,P6-R0,"passed all gates vs R0; vs P6-T2 failed G3, G4, G6 -> rejected",0.012278,0.011703,4,"[-0.0083, +0.0350]",0.327796,1.0,none
+P6-R0R,none (E602 reproduction; reference),confirmation (headline),3/4/5,0.485102,0.0061,0.511356,0.803607,-,reference,,,,,,,
+P6-T2R,quarantine template admission,confirmation (headline),3/4/5,0.489897,0.00751,0.52839,0.851589,P6-R0R,confirmation-seed gates: FAIL G3 G6,0.004795,0.007621,4,"[-0.0100, +0.0209]",0.542484,,G3 G6
+P6-C1R,quarantine + F weight cap,confirmation (headline),3/4/5,0.494229,0.008849,0.540748,0.825234,P6-R0R,confirmation-seed gates: FAIL G3 G6,0.009126,0.009234,2,"[-0.0125, +0.0329]",0.484974,,G3 G6
+P6-R0+P6-R0R,none (E602 reproduction; reference),pooled (exploratory),42/1/2/3/4/5,0.481792,0.008285,0.528223,0.814158,-,reference,,,,,,,
+P6-T2+P6-T2R,quarantine template admission,pooled (exploratory),42/1/2/3/4/5,0.492908,0.006011,0.546426,0.862972,P6-R0+P6-R0R,six-seed gates (post-hoc pooling): all pass,0.011116,0.014007,4,"[-0.0052, +0.0284]",0.254123,,none
+P6-C1+P6-C1R,quarantine + F weight cap,pooled (exploratory),42/1/2/3/4/5,0.492494,0.006097,0.562458,0.840557,P6-R0+P6-R0R,six-seed gates (post-hoc pooling): FAIL G3 G6,0.010702,0.010469,3,,,,G3 G6
+P6-T4,drift rollback,none,,,,,,,null: rollback never triggered (inputs identical to E602); not trained,,,,,,,

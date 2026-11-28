@@ -1,0 +1,7 @@
+{
+  "cycle": 1,
+  "parent": "P6-T2",
+  "hypothesis": "Template-free fallback: z-scored beat + causal RR timing + amplitude + rr_v2 (identical inputs to Phase-4 E101; no morphology template, RR history retained). Seeds 42/1/2 must reproduce E101; 3/4/5 are new. Used as the fallback of the validity switch P7-SW.",
+  "inputs": {"channels": ["beat"], "side_blocks": ["timing_v1", "amplitude", "rr_v2"]},
+  "seeds": [42, 1, 2, 3, 4, 5]
+}

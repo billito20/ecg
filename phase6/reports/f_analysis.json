@@ -1,0 +1,215 @@
+{
+  "f_per_fold": [
+    {
+      "fold": 1,
+      "held_out": [
+        "subject_114",
+        "subject_118",
+        "subject_208",
+        "subject_230"
+      ],
+      "train_F_beats": 39,
+      "train_F_patients": 8,
+      "largest_train_patient_share": 0.358974358974359,
+      "held_out_F_beats": 376
+    },
+    {
+      "fold": 2,
+      "held_out": [
+        "subject_109",
+        "subject_115",
+        "subject_116",
+        "subject_215",
+        "subject_223"
+      ],
+      "train_F_beats": 398,
+      "train_F_patients": 7,
+      "largest_train_patient_share": 0.9346733668341709,
+      "held_out_F_beats": 17
+    },
+    {
+      "fold": 3,
+      "held_out": [
+        "subject_106",
+        "subject_108",
+        "subject_122",
+        "subject_207",
+        "subject_220"
+      ],
+      "train_F_beats": 413,
+      "train_F_patients": 9,
+      "largest_train_patient_share": 0.9007263922518159,
+      "held_out_F_beats": 2
+    },
+    {
+      "fold": 4,
+      "held_out": [
+        "subject_112",
+        "subject_124",
+        "subject_203",
+        "subject_209"
+      ],
+      "train_F_beats": 409,
+      "train_F_patients": 8,
+      "largest_train_patient_share": 0.9095354523227384,
+      "held_out_F_beats": 6
+    },
+    {
+      "fold": 5,
+      "held_out": [
+        "subject_101",
+        "subject_119",
+        "subject_201_202",
+        "subject_205"
+      ],
+      "train_F_beats": 401,
+      "train_F_patients": 8,
+      "largest_train_patient_share": 0.9276807980049875,
+      "held_out_F_beats": 14
+    }
+  ],
+  "f_template_similarity": {
+    "subject_124": {
+      "F_beats": 5,
+      "mean_corr_to_other_patients_F": 0.831573486328125,
+      "corr_to_own_N": 0.8178374171257019,
+      "corr_to_own_V": -0.33295848965644836,
+      "mean_corr_to_other_patients_V": 0.38274226231234415,
+      "mean_corr_to_other_patients_N": 0.781704877104078
+    },
+    "subject_205": {
+      "F_beats": 11,
+      "mean_corr_to_other_patients_F": 0.9030133287111918,
+      "corr_to_own_N": 0.9273328185081482,
+      "corr_to_own_V": -0.7553539276123047,
+      "mean_corr_to_other_patients_V": 0.3439799760069166,
+      "mean_corr_to_other_patients_N": 0.7418395422753834
+    },
+    "subject_208": {
+      "F_beats": 372,
+      "mean_corr_to_other_patients_F": 0.8947295149167379,
+      "corr_to_own_N": 0.767055332660675,
+      "corr_to_own_V": 0.7035638093948364,
+      "mean_corr_to_other_patients_V": 0.298780803169523,
+      "mean_corr_to_other_patients_N": 0.726107425632931
+    },
+    "subject_223": {
+      "F_beats": 14,
+      "mean_corr_to_other_patients_F": 0.8792434930801392,
+      "corr_to_own_N": 0.9699826240539551,
+      "corr_to_own_V": 0.5739582180976868,
+      "mean_corr_to_other_patients_V": 0.25093553454748224,
+      "mean_corr_to_other_patients_N": 0.6620571286905379
+    }
+  },
+  "e602_true_F_predicted_as_sum3seeds": {
+    "V": 1018,
+    "N": 111,
+    "S": 40,
+    "F": 73,
+    "Q": 3
+  },
+  "e602_false_F_sources_top_sum3seeds": [
+    [
+      "N:subject_203",
+      1082
+    ],
+    [
+      "N:subject_109",
+      530
+    ],
+    [
+      "N:subject_116",
+      417
+    ],
+    [
+      "V:subject_215",
+      312
+    ],
+    [
+      "N:subject_208",
+      271
+    ],
+    [
+      "N:subject_106",
+      250
+    ],
+    [
+      "V:subject_223",
+      201
+    ],
+    [
+      "N:subject_223",
+      194
+    ],
+    [
+      "N:subject_209",
+      150
+    ],
+    [
+      "S:subject_209",
+      74
+    ]
+  ],
+  "f_vs_rest_classifier": {
+    "roc_auc": 0.75903829375495,
+    "average_precision": 0.08045492220648522,
+    "prevalence (chance AP)": 0.007813823878292632,
+    "per_fold": [
+      {
+        "fold": 1,
+        "held_out_F": 376,
+        "threshold_from_training_folds": 0.9844006267040063,
+        "recall": 0.324468085106383,
+        "precision": 0.21217391304347827,
+        "predicted_F": 575,
+        "average_precision": 0.1627172360900307
+      },
+      {
+        "fold": 2,
+        "held_out_F": 17,
+        "threshold_from_training_folds": 0.9986045682566475,
+        "recall": 0.0,
+        "precision": 0.0,
+        "predicted_F": 6,
+        "average_precision": 0.04266210881852172
+      },
+      {
+        "fold": 3,
+        "held_out_F": 2,
+        "threshold_from_training_folds": 0.9991904306315661,
+        "recall": 0.0,
+        "precision": 0.0,
+        "predicted_F": 21,
+        "average_precision": 0.0011308977099103727
+      },
+      {
+        "fold": 4,
+        "held_out_F": 6,
+        "threshold_from_training_folds": 0.9992944090921559,
+        "recall": 0.0,
+        "precision": 0.0,
+        "predicted_F": 114,
+        "average_precision": 0.001094012923708964
+      },
+      {
+        "fold": 5,
+        "held_out_F": 14,
+        "threshold_from_training_folds": 0.9990844600028174,
+        "recall": 0.0,
+        "precision": 0.0,
+        "predicted_F": 35,
+        "average_precision": 0.05269832237645924
+      }
+    ],
+    "pooled_at_training_fold_thresholds": {
+      "precision": 0.16245006657789615,
+      "recall_208": 0.31989247311827956,
+      "recall_other_patients": 0.06976744186046512,
+      "predicted_F": 751
+    },
+    "best_precision_at_recall_ge_0.3": 0.12223291626564003,
+    "best_precision_at_recall_ge_0.5": 0.06998654104979811,
+    "meets_preregistered_learnability": false
+  }
+}

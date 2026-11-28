@@ -1,0 +1,5 @@
+Features: 52; training class weights (capped at 10.0): {'N': 0.222, 'S': 10.0, 'V': 2.83, 'F': 10.0, 'Q': 10.0}
+C=0.01: macro F1 (present classes N,S,V,F) = 0.3289; balanced accuracy = 0.3689; accuracy = 0.7363; 5-class zero-filled macro F1 = 0.2632 (1.46 s, 74 iterations)
+C=0.1: macro F1 (present classes N,S,V,F) = 0.3499; balanced accuracy = 0.3514; accuracy = 0.7314; 5-class zero-filled macro F1 = 0.2799 (2.29 s, 112 iterations)
+C=1.0: macro F1 (present classes N,S,V,F) = 0.3463; balanced accuracy = 0.3486; accuracy = 0.7268; 5-class zero-filled macro F1 = 0.2770 (3.57 s, 180 iterations)
+Best C=0.1. Saved model to E:\ecg\models\baseline

@@ -1,0 +1,80 @@
+{
+ "phase": 9,
+ "date": "2026-11-18",
+ "python": "3.13.12",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "packages": {
+  "numpy": "2.4.3",
+  "scipy": "1.17.1",
+  "wfdb": "4.3.1",
+  "torch": "2.12.0"
+ },
+ "model_package": {
+  "manifest": "phase7/final/FB-RR/manifest.json",
+  "sha256_before": {
+   "phase6/final/P6-T2/s42.pt": "564b1528eb6954ea6a50dfb15970deae403e4ac1b958561ffd863b14d4a655cd",
+   "phase6/final/P6-T2/s42.json": "bc848480a8ef6cb3c8530852d0e3f65119e8097b5b2bdb6f27f0d15f5585bb8c",
+   "phase6/final/P6-T2/s1.pt": "eb6baa32137b3278b13549c482ca4d29a4308072671954b6771487f330f2e6c7",
+   "phase6/final/P6-T2/s1.json": "162bc4942c3fbcb1e864e0563e95668b9e03d6085cf78878273191ae11aadaa3",
+   "phase6/final/P6-T2/s2.pt": "43256b01dbc26cd01f4616b300c366b968b214099a767d6fefbbf1b4914be1b5",
+   "phase6/final/P6-T2/s2.json": "6db1d4ac4026345b6b8aad9756279d20d9277a52671bd5285977c92238ce0407",
+   "phase7/final/FB-RR/rr_s42.pt": "6657d789b00946092901e6d59304bd06d140461cbf83561f9977221dc3986b00",
+   "phase7/final/FB-RR/rr_s42.json": "c8be6121b7910aad1aae7f07315ce8d5093a12acc2889f82c2bc51a761e708bb",
+   "phase7/final/FB-RR/rr_s1.pt": "8f07eb867796c782a21be641685ee6d5b4356b05c2567d1048e968c057898e83",
+   "phase7/final/FB-RR/rr_s1.json": "dc8c10d4568d7f335de2e1bda08b51fe0f903133e0a87bcaf3320d28da53944b",
+   "phase7/final/FB-RR/rr_s2.pt": "a0b3c664bddfc77270a35b3ffe3ea317f7d03bdc8f7f4354ea0863edc5cda2b2",
+   "phase7/final/FB-RR/rr_s2.json": "8ac032f14ff65e18596e429b84c0f5ea3abc99022f9d09a9a7e362ba7ce6cc1c",
+   "phase7/final/FB-RR/manifest.json": "57e4afc894a411cb20f9a9587ce2313cda1736c0e247410f4994cd9d18192eaf"
+  },
+  "unchanged": true
+ },
+ "random_seeds": {
+  "bootstrap": 20261118,
+  "noise": "9000 + rank index of the selected record",
+  "cverify_beat_sample": 0
+ },
+ "raw_outputs": {
+  "count": 196,
+  "sha256_of_sorted_hashes": "b2785c42e74affad267c9a90e06c307c876a4334eded2df3a3274f42551f21d0"
+ },
+ "files_sha256": {
+  "configs/svdb.json": "23dd08d9ad75db5f760c9c4d090d13c68430cd7e44677690a526de4e96df5506",
+  "PREREGISTRATION.md": "7d9b28141df12245c75beb28799d7a7d6d6bc3b2e77d5cbfc42123d1769b994d",
+  "results/ANNOTATION_DISTRIBUTION.csv": "342e05ccefc89b94cc8c3f96a627c5a116ae3250aa44e31aac761c82f8e5036e",
+  "results/BEAT_PREDICTIONS_PRIMARY.csv": "e3b120df85b36f59fa899ef2d7913ab0505ef5c4ecc69e99442b467ad7a3b987",
+  "results/CONFUSION_MATRICES.csv": "0f8ef09ee1ded9e8fcb998f3f2ff5dafe16508f4ff5cce199e4cea80af4063c2",
+  "results/devcontrol_128hz.npz": "e197c5493fb79d35da59934c695f5f29bf50015b126ac13419131bc731e07715",
+  "results/DOWNLOAD_CHECKSUMS.json": "67d38113b4e80161e319e4fff4dbdd32ecc3776ba55330a5ef36b55f80d5c3b6",
+  "results/DUPLICATE_FLAG_DIAGNOSTIC.json": "6b91476882218382e2c2655dca1e88655266c3c72ea54972a93d3d55645eaf61",
+  "results/EVAL_RUN_LOG.json": "302897bfc6313c52d158de359ff8102403324472b13273728c7031beb9647543",
+  "results/EXCLUDED_RECORDS.csv": "d14bfdc8be2de5fc6e06ee0043051d2920b8616056f36f8116f19db13d521fc8",
+  "results/PATIENT_SELECTION.csv": "092b5e20f51714ce5dc1b4122ea468029182ed57e7eac638a756f75d4dea8e5d",
+  "results/PHASE9_METRICS.json": "a95c4bbc9ae01b371f37496b855e47291e926c158c139f7d586fdd4933e4ee3f",
+  "results/PHASE9_PATIENT_LEVEL_METRICS.csv": "e12b57e7404e98d8d147c0c0f9ab86c79007664fa53b5d4f0f85101719da1350",
+  "results/SELECTION_MANIFEST.json": "545c4937f7dba321c63534cd5ebced1ef8a56291f52428ee1557ec71325ef733",
+  "results/SELECTION_SNOB_SENSITIVITY.json": "4d3321e3fa7b7f00927121dcef037271e016de42b8abc2b924524c14151dc290",
+  "results/SVDB_RECORD_AUDIT.csv": "3107d00f85b98f4bda592992a8e2c8c27a0867203896f41ce52bb05ca15a7ea1",
+  "results/SVDB_STATUS.json": "2c926214ffb5a29a4e8a8756657566cb04e622512b164964cbab219f73764a89",
+  "scripts/download_svdb.py": "5f5ff7311d5fdafac9179f6c7d05750f83e55e28dbe8ccc88376f6a3fa748af1",
+  "scripts/p9common.py": "d2e41bb2b2c94a762dd430ecc43f344654b24e7bc5c7b245a92fb78008673746",
+  "scripts/phase9_audit.py": "99e3622190b6115b60bb904544d76082ae54365223dcb788dcc73f08de57c816",
+  "scripts/phase9_cverify.py": "e19b1bed2701a78e6a59b072717842398572f1f2f0740db18fdb307aec4a5765",
+  "scripts/phase9_dupdiag.py": "f51ceec2d415cd68d370f3befff9518b6c7ec454da6d77e6eabd8ac342c48c3a",
+  "scripts/phase9_eval.py": "6cb8575a36023707a4543f45024381356e0927c2cbc64cf8020fb758afbfa54c",
+  "scripts/phase9_metrics.py": "f5c9fd5377d1f980db0106557bb7993892eccaf07f8ad26c8599b8964526a1f3",
+  "scripts/phase9_report.py": "86bfd85de525441388e713941df156bb7743b224bd0b0c47d591d96834f8aa18",
+  "scripts/phase9_report_results.py": "c3b98e7c78359f4bee13d12581283666d370fe2834a6f4ecf4f33575fcbbf9f2",
+  "tests/test_phase9.py": "683f6b1e4889457a35bf3b06b30dd22a68006e06bab25968e9fe6251b33f884e"
+ },
+ "commands": [
+  "phase9/scripts/download_svdb.py",
+  "phase9/scripts/phase9_audit.py",
+  "phase9/scripts/phase9_dupdiag.py",
+  "phase9/scripts/phase9_eval.py",
+  "phase9/scripts/phase9_eval.py devcontrol",
+  "phase9/scripts/phase9_metrics.py",
+  "phase9/scripts/phase9_cverify.py",
+  "phase9/scripts/phase9_report.py",
+  "pytest tests phase9/tests"
+ ]
+}

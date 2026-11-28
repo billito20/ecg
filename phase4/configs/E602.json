@@ -1,0 +1,16 @@
+{
+  "cycle": 5,
+  "parent": "E201",
+  "hypothesis": "Purely relative waveform: the CNN sees only beat - template_v2 (no absolute morphology). Tests whether absolute morphology is what ties the model to training patients; risk: V/F detection needs absolute shape.",
+  "inputs": {
+    "channels": [
+      "diff_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  }
+}

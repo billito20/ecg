@@ -1,0 +1,86 @@
+{
+ "records": 23,
+ "TP": 52857,
+ "FP": 408,
+ "FN": 242,
+ "sensitivity": 0.9954424753761841,
+ "ppv": 0.9923401858631371,
+ "timing_error_ms": {
+  "median": 2.7777777777777777,
+  "mean": 2.837950613079735,
+  "p95_abs": 30.555555555555557,
+  "share_within_10ms": 0.9314754904742986
+ },
+ "decision_delay_ms": {
+  "median": 233.33333333333334,
+  "p95": 263.8888888888889,
+  "max": 1819.4444444444443
+ },
+ "worst_records": [
+  {
+   "record": "207",
+   "annotated": 1858,
+   "detected": 2201,
+   "TP": 1854,
+   "FP": 347,
+   "FN": 4,
+   "sensitivity": 0.9978471474703983,
+   "ppv": 0.84234438891413,
+   "median_error_ms": -2.7777777777777777,
+   "p95_abs_error_ms": 5.555555555555555,
+   "runtime_s": 0.31
+  },
+  {
+   "record": "203",
+   "annotated": 2977,
+   "detected": 2904,
+   "TP": 2887,
+   "FP": 17,
+   "FN": 90,
+   "sensitivity": 0.9697682230433322,
+   "ppv": 0.9941460055096418,
+   "median_error_ms": -2.7777777777777777,
+   "p95_abs_error_ms": 8.333333333333334,
+   "runtime_s": 0.21
+  },
+  {
+   "record": "108",
+   "annotated": 1761,
+   "detected": 1775,
+   "TP": 1741,
+   "FP": 34,
+   "FN": 20,
+   "sensitivity": 0.9886428165814878,
+   "ppv": 0.9808450704225352,
+   "median_error_ms": 0.0,
+   "p95_abs_error_ms": 38.888888888888886,
+   "runtime_s": 0.09
+  },
+  {
+   "record": "201",
+   "annotated": 1960,
+   "detected": 1910,
+   "TP": 1910,
+   "FP": 0,
+   "FN": 50,
+   "sensitivity": 0.9744897959183674,
+   "ppv": 1.0,
+   "median_error_ms": 2.7777777777777777,
+   "p95_abs_error_ms": 30.555555555555557,
+   "runtime_s": 0.18
+  },
+  {
+   "record": "116",
+   "annotated": 2410,
+   "detected": 2387,
+   "TP": 2385,
+   "FP": 2,
+   "FN": 25,
+   "sensitivity": 0.9896265560165975,
+   "ppv": 0.9991621281943862,
+   "median_error_ms": 2.7777777777777777,
+   "p95_abs_error_ms": 5.555555555555555,
+   "runtime_s": 0.1
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "clean_expert_vs_saved_oof": {
+  "max_abs_diff": 0.000244140625,
+  "argmax_agreement": 1.0
+ },
+ "CLEAN": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52841,
+   "FP": 407,
+   "FN": 270
+  },
+  "minutes": 4.7
+ },
+ "BW": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52831,
+   "FP": 430,
+   "FN": 280
+  },
+  "minutes": 1.1
+ },
+ "MAINS": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52843,
+   "FP": 418,
+   "FN": 268
+  },
+  "minutes": 1.1
+ },
+ "EMG": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52826,
+   "FP": 476,
+   "FN": 285
+  },
+  "minutes": 0.8
+ },
+ "MOTION": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52138,
+   "FP": 3343,
+   "FN": 973
+  },
+  "minutes": 1.3
+ },
+ "LEADOFF": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 48477,
+   "FP": 400,
+   "FN": 4634
+  },
+  "minutes": 1.0
+ }
+}

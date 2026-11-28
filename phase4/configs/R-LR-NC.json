@@ -1,0 +1,12 @@
+{
+  "cycle": 0,
+  "hypothesis": "Reference: logistic regression, original non-causal inputs (= phase-2 lr_waveform+rr).",
+  "data": {
+    "filter": "zero_phase",
+    "post_samples": 166,
+    "use_post_rr": true
+  },
+  "model": {
+    "type": "logreg"
+  }
+}

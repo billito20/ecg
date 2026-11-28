@@ -1,0 +1,6 @@
+class,support,patients_with_1plus,patients_with_10plus,patients_with_50plus,largest_patient_share,predicted,precision,recall,f1,false_positive_rate_one_vs_rest,precision_ci_low,precision_ci_high,recall_ci_low,recall_ci_high,notes
+N,153614,32,32,32,0.0563,135968,0.996,0.8816,0.9353,0.0247,0.9885,0.9994,0.8403,0.9187,
+S,1959,19,10,4,0.5748,8653,0.1992,0.88,0.3249,0.03986,0.0306,0.3905,0.7422,0.9187,
+V,20006,31,28,22,0.148,23505,0.7279,0.8552,0.7865,0.04105,0.5409,0.8785,0.7741,0.9387,
+F,219,14,6,2,0.2557,7672,0.016,0.5616,0.0312,0.04299,0.0053,0.0331,0.4013,0.7164,
+Q,6,4,0,0,0.3333,6,0.0,0.0,0.0,3e-05,0.0,0.0,0.0,0.0,insufficient support (<50): estimate unreliable

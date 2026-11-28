@@ -1,0 +1,8 @@
+{
+  "cycle": 0,
+  "parent": null,
+  "hypothesis": "Reference: Phase-3 causal CNN without template. Must reproduce cnn_causal_s*.",
+  "inputs": {
+    "legacy_phase3": true
+  }
+}

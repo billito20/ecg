@@ -1,0 +1,6019 @@
+{
+  "role": "EXTERNAL EVALUATION ONLY. Never used for training, feature selection, hyper-parameter tuning or model selection.",
+  "records": 75,
+  "patients": 32,
+  "validation_failures": [],
+  "out_of_range_annotations_excluded": {
+    "I04": [
+      [
+        -11,
+        "N"
+      ]
+    ],
+    "I17": [
+      [
+        -17,
+        "R"
+      ]
+    ],
+    "I35": [
+      [
+        -15,
+        "V"
+      ]
+    ],
+    "I44": [
+      [
+        -10,
+        "V"
+      ]
+    ],
+    "I57": [
+      [
+        -8,
+        "N"
+      ]
+    ],
+    "I72": [
+      [
+        -12,
+        "N"
+      ]
+    ],
+    "I74": [
+      [
+        -14,
+        "N"
+      ]
+    ]
+  },
+  "class_coverage_mitbih_mapping": {
+    "N": {
+      "beats": 153671,
+      "patients_with_any": 32,
+      "patients_with_10_or_more": 32,
+      "patients_with_50_or_more": 32,
+      "largest_patient_share": 0.056341144392891306
+    },
+    "S": {
+      "beats": 1960,
+      "patients_with_any": 19,
+      "patients_with_10_or_more": 10,
+      "patients_with_50_or_more": 4,
+      "largest_patient_share": 0.575
+    },
+    "V": {
+      "beats": 20011,
+      "patients_with_any": 31,
+      "patients_with_10_or_more": 28,
+      "patients_with_50_or_more": 22,
+      "largest_patient_share": 0.14796861726050672
+    },
+    "F": {
+      "beats": 219,
+      "patients_with_any": 14,
+      "patients_with_10_or_more": 6,
+      "patients_with_50_or_more": 2,
+      "largest_patient_share": 0.2557077625570776
+    },
+    "Q": {
+      "beats": 6,
+      "patients_with_any": 4,
+      "patients_with_10_or_more": 0,
+      "patients_with_50_or_more": 0,
+      "largest_patient_share": 0.3333333333333333
+    }
+  },
+  "symbols_with_standard_aami_class_not_in_mitbih_mapping": {
+    "n": {
+      "count": 32,
+      "aami_class": "N",
+      "meaning": "supraventricular escape beat"
+    },
+    "B": {
+      "count": 1,
+      "aami_class": "N",
+      "meaning": "bundle branch block beat (unspecified)"
+    }
+  },
+  "other_unmapped_symbols": {},
+  "excluded_non_beat_symbols": {
+    "+": 12
+  },
+  "lead_compatibility": {
+    "lead_used": "II",
+    "records_with_lead": 75,
+    "units": [
+      "mV"
+    ],
+    "fs_in": 257,
+    "fs_model": 360,
+    "resampling": "scipy.signal.resample_poly(x, 360, 257); annotation samples scaled by 360/257",
+    "median_abs_peak_offset_ms": 5.555555555555555,
+    "share_peak_within_10ms_median_over_records": 0.8765020026702269,
+    "median_peak_to_peak_mv_over_records": 1.606484697407458,
+    "non_finite_samples_total": 0
+  },
+  "per_patient": {
+    "1": {
+      "records": [
+        "I01",
+        "I02"
+      ],
+      "age": "65",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "classes": {
+        "N": 4858,
+        "S": 0,
+        "V": 573,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "2": {
+      "records": [
+        "I03",
+        "I04",
+        "I05"
+      ],
+      "age": "59",
+      "sex": "M",
+      "diagnoses": "Acute MI",
+      "classes": {
+        "N": 6114,
+        "S": 18,
+        "V": 493,
+        "F": 26,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "3": {
+      "records": [
+        "I06",
+        "I07"
+      ],
+      "age": "80",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "classes": {
+        "N": 5076,
+        "S": 113,
+        "V": 10,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "4": {
+      "records": [
+        "I08"
+      ],
+      "age": "51",
+      "sex": "F",
+      "diagnoses": null,
+      "classes": {
+        "N": 1777,
+        "S": 2,
+        "V": 351,
+        "F": 0,
+        "Q": 1
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "5": {
+      "records": [
+        "I09",
+        "I10",
+        "I11"
+      ],
+      "age": "68",
+      "sex": "M",
+      "diagnoses": null,
+      "classes": {
+        "N": 8625,
+        "S": 0,
+        "V": 128,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {
+        "n": 32
+      },
+      "other_unmapped_symbols": {}
+    },
+    "6": {
+      "records": [
+        "I12",
+        "I13",
+        "I14"
+      ],
+      "age": "39",
+      "sex": "F",
+      "diagnoses": null,
+      "classes": {
+        "N": 6395,
+        "S": 1,
+        "V": 300,
+        "F": 2,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "7": {
+      "records": [
+        "I15"
+      ],
+      "age": "57",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "classes": {
+        "N": 2632,
+        "S": 0,
+        "V": 3,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "8": {
+      "records": [
+        "I16",
+        "I17"
+      ],
+      "age": "64",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "classes": {
+        "N": 3165,
+        "S": 0,
+        "V": 29,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "9": {
+      "records": [
+        "I18",
+        "I19"
+      ],
+      "age": "18",
+      "sex": "F",
+      "diagnoses": null,
+      "classes": {
+        "N": 3874,
+        "S": 0,
+        "V": 1216,
+        "F": 56,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {
+        "B": 1
+      },
+      "other_unmapped_symbols": {}
+    },
+    "10": {
+      "records": [
+        "I20",
+        "I21",
+        "I22"
+      ],
+      "age": "59",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "classes": {
+        "N": 7249,
+        "S": 407,
+        "V": 304,
+        "F": 2,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "11": {
+      "records": [
+        "I23",
+        "I24"
+      ],
+      "age": "52",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "classes": {
+        "N": 4757,
+        "S": 0,
+        "V": 19,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "12": {
+      "records": [
+        "I25",
+        "I26"
+      ],
+      "age": "66",
+      "sex": "F",
+      "diagnoses": "Sinus node dysfunction",
+      "classes": {
+        "N": 3203,
+        "S": 9,
+        "V": 9,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "13": {
+      "records": [
+        "I27",
+        "I28"
+      ],
+      "age": "60",
+      "sex": "M",
+      "diagnoses": null,
+      "classes": {
+        "N": 3598,
+        "S": 0,
+        "V": 724,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "14": {
+      "records": [
+        "I29",
+        "I30",
+        "I31",
+        "I32"
+      ],
+      "age": "41",
+      "sex": "F",
+      "diagnoses": null,
+      "classes": {
+        "N": 6949,
+        "S": 0,
+        "V": 2961,
+        "F": 0,
+        "Q": 2
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "15": {
+      "records": [
+        "I33",
+        "I34"
+      ],
+      "age": "40",
+      "sex": "M",
+      "diagnoses": null,
+      "classes": {
+        "N": 2674,
+        "S": 1127,
+        "V": 1,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "16": {
+      "records": [
+        "I35",
+        "I36",
+        "I37"
+      ],
+      "age": "38",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "classes": {
+        "N": 8658,
+        "S": 0,
+        "V": 1359,
+        "F": 30,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "17": {
+      "records": [
+        "I38",
+        "I39"
+      ],
+      "age": "60",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "classes": {
+        "N": 3615,
+        "S": 0,
+        "V": 858,
+        "F": 0,
+        "Q": 1
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "18": {
+      "records": [
+        "I40",
+        "I41"
+      ],
+      "age": "66",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "classes": {
+        "N": 4192,
+        "S": 11,
+        "V": 93,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "19": {
+      "records": [
+        "I42",
+        "I43"
+      ],
+      "age": "19",
+      "sex": "M",
+      "diagnoses": null,
+      "classes": {
+        "N": 2633,
+        "S": 0,
+        "V": 2674,
+        "F": 11,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "20": {
+      "records": [
+        "I44",
+        "I45",
+        "I46"
+      ],
+      "age": "53",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "classes": {
+        "N": 5472,
+        "S": 9,
+        "V": 1596,
+        "F": 3,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "21": {
+      "records": [
+        "I47",
+        "I48"
+      ],
+      "age": "68",
+      "sex": "F",
+      "diagnoses": "Earlier MI",
+      "classes": {
+        "N": 3978,
+        "S": 3,
+        "V": 328,
+        "F": 1,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "22": {
+      "records": [
+        "I49",
+        "I50"
+      ],
+      "age": "70",
+      "sex": "M",
+      "diagnoses": null,
+      "classes": {
+        "N": 5114,
+        "S": 0,
+        "V": 31,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "23": {
+      "records": [
+        "I51",
+        "I52",
+        "I53"
+      ],
+      "age": "56",
+      "sex": "M",
+      "diagnoses": null,
+      "classes": {
+        "N": 4731,
+        "S": 3,
+        "V": 2051,
+        "F": 1,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "24": {
+      "records": [
+        "I54",
+        "I55",
+        "I56"
+      ],
+      "age": "74",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "classes": {
+        "N": 6160,
+        "S": 28,
+        "V": 46,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "25": {
+      "records": [
+        "I57",
+        "I58"
+      ],
+      "age": "45",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "classes": {
+        "N": 5154,
+        "S": 3,
+        "V": 33,
+        "F": 3,
+        "Q": 2
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "26": {
+      "records": [
+        "I59",
+        "I60",
+        "I61"
+      ],
+      "age": "49",
+      "sex": "F",
+      "diagnoses": null,
+      "classes": {
+        "N": 5995,
+        "S": 1,
+        "V": 81,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "27": {
+      "records": [
+        "I62",
+        "I63",
+        "I64"
+      ],
+      "age": "58",
+      "sex": "M",
+      "diagnoses": "Acute MI",
+      "classes": {
+        "N": 5187,
+        "S": 10,
+        "V": 956,
+        "F": 23,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "28": {
+      "records": [
+        "I65",
+        "I66",
+        "I67"
+      ],
+      "age": "58",
+      "sex": "F",
+      "diagnoses": null,
+      "classes": {
+        "N": 6850,
+        "S": 11,
+        "V": 1113,
+        "F": 5,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "29": {
+      "records": [
+        "I68",
+        "I69"
+      ],
+      "age": "62",
+      "sex": "M",
+      "diagnoses": null,
+      "classes": {
+        "N": 4481,
+        "S": 3,
+        "V": 328,
+        "F": 1,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "30": {
+      "records": [
+        "I70",
+        "I71"
+      ],
+      "age": "64",
+      "sex": "M",
+      "diagnoses": null,
+      "classes": {
+        "N": 3175,
+        "S": 161,
+        "V": 0,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "31": {
+      "records": [
+        "I72",
+        "I73"
+      ],
+      "age": "73",
+      "sex": "M",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "classes": {
+        "N": 3765,
+        "S": 40,
+        "V": 456,
+        "F": 0,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    },
+    "32": {
+      "records": [
+        "I74",
+        "I75"
+      ],
+      "age": "66",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "classes": {
+        "N": 3565,
+        "S": 0,
+        "V": 887,
+        "F": 55,
+        "Q": 0
+      },
+      "symbols_with_standard_aami_class_not_in_mitbih_mapping": {},
+      "other_unmapped_symbols": {}
+    }
+  },
+  "per_record": {
+    "I01": {
+      "age": "65",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "patient": 1,
+      "notes": [
+        "PVCs, noise"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 306.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2413,
+        "V": 344
+      },
+      "aami_mitbih_mapping": {
+        "N": 2413,
+        "S": 0,
+        "V": 344,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.8302502720348205,
+        "median_peak_to_peak_mv": 1.1823931378206378,
+        "resampled_length": 648000
+      }
+    },
+    "I02": {
+      "age": "65",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "patient": 1,
+      "notes": [
+        "ventricular trigeminy, ventricular couplets"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 306.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2445,
+        "V": 229
+      },
+      "aami_mitbih_mapping": {
+        "N": 2445,
+        "S": 0,
+        "V": 229,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9532360643471754,
+        "median_peak_to_peak_mv": 1.0630893916597925,
+        "resampled_length": 648000
+      }
+    },
+    "I03": {
+      "age": "59",
+      "sex": "M",
+      "diagnoses": "Acute MI",
+      "patient": 2,
+      "notes": [
+        "ST elevation, PVCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2325,
+        "V": 125,
+        "A": 2
+      },
+      "aami_mitbih_mapping": {
+        "N": 2325,
+        "S": 2,
+        "V": 125,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.6768665850673194,
+        "median_peak_to_peak_mv": 0.370866950260505,
+        "resampled_length": 648000
+      }
+    },
+    "I04": {
+      "age": "59",
+      "sex": "M",
+      "diagnoses": "Acute MI",
+      "patient": 2,
+      "notes": [
+        "bradycardia, tachycardia, PVCs, ventricular couplets, paroxysmal VT"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [
+        [
+          -11,
+          "N"
+        ]
+      ],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2269,
+        "F": 17,
+        "A": 16,
+        "V": 121
+      },
+      "aami_mitbih_mapping": {
+        "N": 2269,
+        "S": 16,
+        "V": 121,
+        "F": 17,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 16.666666666666668,
+        "share_peak_within_10ms": 0.32356582748658685,
+        "median_peak_to_peak_mv": 0.33222406927282233,
+        "resampled_length": 648000
+      }
+    },
+    "I05": {
+      "age": "59",
+      "sex": "M",
+      "diagnoses": "Acute MI",
+      "patient": 2,
+      "notes": [
+        "paroxysmal VT"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1520,
+        "V": 247,
+        "F": 9
+      },
+      "aami_mitbih_mapping": {
+        "N": 1520,
+        "S": 0,
+        "V": 247,
+        "F": 9,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 19.444444444444443,
+        "share_peak_within_10ms": 0.14527027027027026,
+        "median_peak_to_peak_mv": 0.44044190662195787,
+        "resampled_length": 648000
+      }
+    },
+    "I06": {
+      "age": "80",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "patient": 3,
+      "notes": [
+        "ST changes, PVCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 240.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2436,
+        "A": 48,
+        "V": 9
+      },
+      "aami_mitbih_mapping": {
+        "N": 2436,
+        "S": 48,
+        "V": 9,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 8.333333333333334,
+        "share_peak_within_10ms": 0.9867576243980738,
+        "median_peak_to_peak_mv": 1.606484697407458,
+        "resampled_length": 648000
+      }
+    },
+    "I07": {
+      "age": "80",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "patient": 3,
+      "notes": [
+        "PVCs, supraventricular triplets"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 240.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2640,
+        "A": 65,
+        "V": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2640,
+        "S": 65,
+        "V": 1,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 8.333333333333334,
+        "share_peak_within_10ms": 0.9829881656804734,
+        "median_peak_to_peak_mv": 1.5541625206021734,
+        "resampled_length": 648000
+      }
+    },
+    "I08": {
+      "age": "51",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 4,
+      "notes": [
+        "ventricular bigeminy, ventricular couplets"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1777,
+        "V": 351,
+        "A": 2,
+        "Q": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 1777,
+        "S": 2,
+        "V": 351,
+        "F": 0,
+        "Q": 1
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9497652582159625,
+        "median_peak_to_peak_mv": 1.3424843800006225,
+        "resampled_length": 648000
+      }
+    },
+    "I09": {
+      "age": "68",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 5,
+      "notes": [
+        "ventricular couplets, ventricular escape beats, AV nodal block 2 degree Moebits 1"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 254.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2948,
+        "V": 41,
+        "n": 8
+      },
+      "aami_mitbih_mapping": {
+        "N": 2948,
+        "S": 0,
+        "V": 41,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {
+        "n": 8
+      },
+      "unmapped_with_standard_aami_class": {
+        "n": 8
+      },
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.8765020026702269,
+        "median_peak_to_peak_mv": 0.8901900512680748,
+        "resampled_length": 648000
+      }
+    },
+    "I10": {
+      "age": "68",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 5,
+      "notes": [
+        "tachycardia, AV nodal block 2 degree Moebits 1, noise"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 254.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 3599,
+        "V": 83
+      },
+      "aami_mitbih_mapping": {
+        "N": 3599,
+        "S": 0,
+        "V": 83,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.8600923662048356,
+        "median_peak_to_peak_mv": 0.890641477906759,
+        "resampled_length": 648000
+      }
+    },
+    "I11": {
+      "age": "68",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 5,
+      "notes": [
+        "PVCs, AV nodal block 2 degree Moebits 1"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 254.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2078,
+        "n": 24,
+        "V": 4
+      },
+      "aami_mitbih_mapping": {
+        "N": 2078,
+        "S": 0,
+        "V": 4,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {
+        "n": 24
+      },
+      "unmapped_with_standard_aami_class": {
+        "n": 24
+      },
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.997624703087886,
+        "median_peak_to_peak_mv": 1.2489640598423888,
+        "resampled_length": 648000
+      }
+    },
+    "I12": {
+      "age": "39",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 6,
+      "notes": [
+        "ST depression, ventricular couplets"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2800,
+        "V": 6,
+        "F": 2,
+        "A": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2800,
+        "S": 1,
+        "V": 6,
+        "F": 2,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.970808116767533,
+        "median_peak_to_peak_mv": 2.167353683711938,
+        "resampled_length": 648000
+      }
+    },
+    "I13": {
+      "age": "39",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 6,
+      "notes": [
+        "PVCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1793,
+        "V": 230
+      },
+      "aami_mitbih_mapping": {
+        "N": 1793,
+        "S": 0,
+        "V": 230,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 11.11111111111111,
+        "share_peak_within_10ms": 0.861097380128522,
+        "median_peak_to_peak_mv": 2.0300460828891267,
+        "resampled_length": 648000
+      }
+    },
+    "I14": {
+      "age": "39",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 6,
+      "notes": [
+        "PVCs, baseline wander"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1802,
+        "V": 64
+      },
+      "aami_mitbih_mapping": {
+        "N": 1802,
+        "S": 0,
+        "V": 64,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.9748124330117899,
+        "median_peak_to_peak_mv": 1.929710000491771,
+        "resampled_length": 648000
+      }
+    },
+    "I15": {
+      "age": "57",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "patient": 7,
+      "notes": [
+        "ST depression, PVCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2632,
+        "V": 3
+      },
+      "aami_mitbih_mapping": {
+        "N": 2632,
+        "S": 0,
+        "V": 3,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9988606152677554,
+        "median_peak_to_peak_mv": 1.8951510399434406,
+        "resampled_length": 648000
+      }
+    },
+    "I16": {
+      "age": "64",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "patient": 8,
+      "notes": [
+        "right bundle branch block, polymorphic PVCs, noise"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 254.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "R": 1520,
+        "V": 2
+      },
+      "aami_mitbih_mapping": {
+        "N": 1520,
+        "S": 0,
+        "V": 2,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 11.11111111111111,
+        "share_peak_within_10ms": 0.5348226018396847,
+        "median_peak_to_peak_mv": 0.7482207169874957,
+        "resampled_length": 648000
+      }
+    },
+    "I17": {
+      "age": "64",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "patient": 8,
+      "notes": [
+        "bradycardia, PVCs, right bundle branch block,"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [
+        [
+          -17,
+          "R"
+        ]
+      ],
+      "adc_gain_lead_II": 254.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "R": 1645,
+        "V": 27
+      },
+      "aami_mitbih_mapping": {
+        "N": 1645,
+        "S": 0,
+        "V": 27,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 41.666666666666664,
+        "share_peak_within_10ms": 0.12619617224880383,
+        "median_peak_to_peak_mv": 0.707491216088115,
+        "resampled_length": 648000
+      }
+    },
+    "I18": {
+      "age": "18",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 9,
+      "notes": [
+        "PVCs, numerous fusion beats"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2662,
+        "V": 366,
+        "F": 56
+      },
+      "aami_mitbih_mapping": {
+        "N": 2662,
+        "S": 0,
+        "V": 366,
+        "F": 56,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9257216996432047,
+        "median_peak_to_peak_mv": 1.9137572231416473,
+        "resampled_length": 648000
+      }
+    },
+    "I19": {
+      "age": "18",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 9,
+      "notes": [
+        "ventricular trigeminy, PVCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1212,
+        "V": 850,
+        "B": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 1212,
+        "S": 0,
+        "V": 850,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {
+        "B": 1
+      },
+      "unmapped_with_standard_aami_class": {
+        "B": 1
+      },
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9840038778477945,
+        "median_peak_to_peak_mv": 1.515294545579083,
+        "resampled_length": 648000
+      }
+    },
+    "I20": {
+      "age": "59",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 10,
+      "notes": [
+        "ventricular couplets, fusion beats; APCs, atrial couplets, blocked APCs, paroxysmal supraventricular tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 240.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2361,
+        "A": 179,
+        "V": 111,
+        "F": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2361,
+        "S": 179,
+        "V": 111,
+        "F": 1,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9618867924528302,
+        "median_peak_to_peak_mv": 2.288151996569252,
+        "resampled_length": 648000
+      }
+    },
+    "I21": {
+      "age": "59",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 10,
+      "notes": [
+        "PVCs, APCs, atrial couplets, blocked APCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 240.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2072,
+        "A": 104,
+        "V": 8
+      },
+      "aami_mitbih_mapping": {
+        "N": 2072,
+        "S": 104,
+        "V": 8,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 0.0,
+        "share_peak_within_10ms": 0.9967934035730646,
+        "median_peak_to_peak_mv": 2.1306788189248995,
+        "resampled_length": 648000
+      }
+    },
+    "I22": {
+      "age": "59",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 10,
+      "notes": [
+        "paroxysmal VT, APCs, atrial couplets, blocked APCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 240.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2816,
+        "V": 185,
+        "A": 124,
+        "F": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2816,
+        "S": 124,
+        "V": 185,
+        "F": 1,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9500959692898272,
+        "median_peak_to_peak_mv": 2.3841450532434703,
+        "resampled_length": 648000
+      }
+    },
+    "I23": {
+      "age": "52",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "patient": 11,
+      "notes": [
+        "polymorphic PVCs, intraventricular block"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2192,
+        "V": 13
+      },
+      "aami_mitbih_mapping": {
+        "N": 2192,
+        "S": 0,
+        "V": 13,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 16.666666666666668,
+        "share_peak_within_10ms": 0.0998185117967332,
+        "median_peak_to_peak_mv": 1.494087880191139,
+        "resampled_length": 648000
+      }
+    },
+    "I24": {
+      "age": "52",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "patient": 11,
+      "notes": [
+        "PVCs,   ST depression"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2565,
+        "V": 6
+      },
+      "aami_mitbih_mapping": {
+        "N": 2565,
+        "S": 0,
+        "V": 6,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 13.88888888888889,
+        "share_peak_within_10ms": 0.41611521992993383,
+        "median_peak_to_peak_mv": 1.5224494168946343,
+        "resampled_length": 648000
+      }
+    },
+    "I25": {
+      "age": "66",
+      "sex": "F",
+      "diagnoses": "Sinus node dysfunction",
+      "patient": 12,
+      "notes": [
+        "paroxysmal VT"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 515.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1705,
+        "V": 5,
+        "A": 2
+      },
+      "aami_mitbih_mapping": {
+        "N": 1705,
+        "S": 2,
+        "V": 5,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 0.0,
+        "share_peak_within_10ms": 0.9929906542056075,
+        "median_peak_to_peak_mv": 1.069186176280758,
+        "resampled_length": 648000
+      }
+    },
+    "I26": {
+      "age": "66",
+      "sex": "F",
+      "diagnoses": "Sinus node dysfunction",
+      "patient": 12,
+      "notes": [
+        "ventricular couplets, paroxysmal supraventricular tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 515.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1498,
+        "V": 4,
+        "A": 5,
+        "S": 2
+      },
+      "aami_mitbih_mapping": {
+        "N": 1498,
+        "S": 7,
+        "V": 4,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 0.0,
+        "share_peak_within_10ms": 0.998674618952949,
+        "median_peak_to_peak_mv": 0.8972205706828711,
+        "resampled_length": 648000
+      }
+    },
+    "I27": {
+      "age": "60",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 13,
+      "notes": [
+        "ventricular bigeminy, trigeminy, PVCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1885,
+        "V": 720
+      },
+      "aami_mitbih_mapping": {
+        "N": 1885,
+        "S": 0,
+        "V": 720,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 11.11111111111111,
+        "share_peak_within_10ms": 0.6226487523992322,
+        "median_peak_to_peak_mv": 3.6857793208220855,
+        "resampled_length": 648000
+      }
+    },
+    "I28": {
+      "age": "60",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 13,
+      "notes": [
+        "PVCs on bradycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1713,
+        "V": 4
+      },
+      "aami_mitbih_mapping": {
+        "N": 1713,
+        "S": 0,
+        "V": 4,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 8.333333333333334,
+        "share_peak_within_10ms": 0.9615608619685498,
+        "median_peak_to_peak_mv": 1.6918986489506989,
+        "resampled_length": 648000
+      }
+    },
+    "I29": {
+      "age": "41",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 14,
+      "notes": [
+        "PVCs, couplets, paroxysmal VT, noise"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1837,
+        "V": 783,
+        "Q": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 1837,
+        "S": 0,
+        "V": 783,
+        "F": 0,
+        "Q": 1
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.8556701030927835,
+        "median_peak_to_peak_mv": 1.3068268279009223,
+        "resampled_length": 648000
+      }
+    },
+    "I30": {
+      "age": "41",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 14,
+      "notes": [
+        "VT"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1706,
+        "V": 756
+      },
+      "aami_mitbih_mapping": {
+        "N": 1706,
+        "S": 0,
+        "V": 756,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.8747967479674796,
+        "median_peak_to_peak_mv": 1.275962808903927,
+        "resampled_length": 648000
+      }
+    },
+    "I31": {
+      "age": "41",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 14,
+      "notes": [
+        "paroxysmal VT, baseline wander"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1844,
+        "V": 1365,
+        "Q": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 1844,
+        "S": 0,
+        "V": 1365,
+        "F": 0,
+        "Q": 1
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.7756310377064506,
+        "median_peak_to_peak_mv": 1.7951903044010213,
+        "resampled_length": 648000
+      }
+    },
+    "I32": {
+      "age": "41",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 14,
+      "notes": [
+        "ventricular bigeminy"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1562,
+        "V": 57
+      },
+      "aami_mitbih_mapping": {
+        "N": 1562,
+        "S": 0,
+        "V": 57,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9623224212476837,
+        "median_peak_to_peak_mv": 1.0455753270623167,
+        "resampled_length": 648000
+      }
+    },
+    "I33": {
+      "age": "40",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 15,
+      "notes": [
+        "PVCs, SVEBs,  supraventricular couplets"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "A": 591,
+        "N": 1245,
+        "V": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 1245,
+        "S": 591,
+        "V": 1,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.9983660130718954,
+        "median_peak_to_peak_mv": 1.5113169889690532,
+        "resampled_length": 648000
+      }
+    },
+    "I34": {
+      "age": "40",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 15,
+      "notes": [
+        "SVEBs, couplets,  paroxysmal supraventricular tachycardia with aberrated QRS"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1429,
+        "A": 536
+      },
+      "aami_mitbih_mapping": {
+        "N": 1429,
+        "S": 536,
+        "V": 0,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.9938900203665988,
+        "median_peak_to_peak_mv": 1.5119470195572757,
+        "resampled_length": 648000
+      }
+    },
+    "I35": {
+      "age": "38",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 16,
+      "notes": [
+        "ventricular couplets, fusion beats on tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [
+        [
+          -15,
+          "V"
+        ]
+      ],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 3200,
+        "V": 457,
+        "F": 18
+      },
+      "aami_mitbih_mapping": {
+        "N": 3200,
+        "S": 0,
+        "V": 457,
+        "F": 18,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9082743603701687,
+        "median_peak_to_peak_mv": 3.0812570071432046,
+        "resampled_length": 648000
+      }
+    },
+    "I36": {
+      "age": "38",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 16,
+      "notes": [
+        "PVCs, ventricular couplets as bigeminy"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 3449,
+        "V": 450,
+        "F": 12
+      },
+      "aami_mitbih_mapping": {
+        "N": 3449,
+        "S": 0,
+        "V": 450,
+        "F": 12,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.896392939370683,
+        "median_peak_to_peak_mv": 3.3841756677868924,
+        "resampled_length": 648000
+      }
+    },
+    "I37": {
+      "age": "38",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 16,
+      "notes": [
+        "PVCs on bradycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2009,
+        "V": 452
+      },
+      "aami_mitbih_mapping": {
+        "N": 2009,
+        "S": 0,
+        "V": 452,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.880942706216985,
+        "median_peak_to_peak_mv": 2.4077906105772175,
+        "resampled_length": 648000
+      }
+    },
+    "I38": {
+      "age": "60",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "patient": 17,
+      "notes": [
+        "PVCs, couplets, triplets on tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 514.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "V": 545,
+        "N": 2153,
+        "Q": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2153,
+        "S": 0,
+        "V": 545,
+        "F": 0,
+        "Q": 1
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 11.11111111111111,
+        "share_peak_within_10ms": 0.6780288995924416,
+        "median_peak_to_peak_mv": 1.9806894555057686,
+        "resampled_length": 648000
+      }
+    },
+    "I39": {
+      "age": "60",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "patient": 17,
+      "notes": [
+        "PVCs and couplets on bradycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 514.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1462,
+        "V": 313
+      },
+      "aami_mitbih_mapping": {
+        "N": 1462,
+        "S": 0,
+        "V": 313,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 13.88888888888889,
+        "share_peak_within_10ms": 0.45828635851183763,
+        "median_peak_to_peak_mv": 1.7762709706468514,
+        "resampled_length": 648000
+      }
+    },
+    "I40": {
+      "age": "66",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "patient": 18,
+      "notes": [
+        "PVCs, ventricular bigeminy, ST change"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2568,
+        "A": 6,
+        "V": 92
+      },
+      "aami_mitbih_mapping": {
+        "N": 2568,
+        "S": 6,
+        "V": 92,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 16.666666666666668,
+        "share_peak_within_10ms": 0.1399099774943736,
+        "median_peak_to_peak_mv": 0.7479177641540352,
+        "resampled_length": 648000
+      }
+    },
+    "I41": {
+      "age": "66",
+      "sex": "M",
+      "diagnoses": "Transient ischemic attack",
+      "patient": 18,
+      "notes": [
+        "PVCs, sinus arrhythmia, noise"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1624,
+        "A": 5,
+        "V": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 1624,
+        "S": 5,
+        "V": 1,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 16.666666666666668,
+        "share_peak_within_10ms": 0.0687116564417178,
+        "median_peak_to_peak_mv": 0.7065343125051218,
+        "resampled_length": 648000
+      }
+    },
+    "I42": {
+      "age": "19",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 19,
+      "notes": [
+        "PVCs, ventricular couplets, ventricular bigeminy, paroxysmal VT"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1546,
+        "V": 1554,
+        "F": 9
+      },
+      "aami_mitbih_mapping": {
+        "N": 1546,
+        "S": 0,
+        "V": 1554,
+        "F": 9,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.5675675675675675,
+        "median_peak_to_peak_mv": 5.040046529970626,
+        "resampled_length": 648000
+      }
+    },
+    "I43": {
+      "age": "19",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 19,
+      "notes": [
+        "PVCs, ventricular couplets, ventricular bigeminy, paroxysmal VT, ventricular rhythm"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1087,
+        "V": 1120,
+        "F": 2
+      },
+      "aami_mitbih_mapping": {
+        "N": 1087,
+        "S": 0,
+        "V": 1120,
+        "F": 2,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 11.11111111111111,
+        "share_peak_within_10ms": 0.5158514492753623,
+        "median_peak_to_peak_mv": 4.043358932477062,
+        "resampled_length": 648000
+      }
+    },
+    "I44": {
+      "age": "53",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 20,
+      "notes": [
+        "PVCs, paroxysmal VT"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [
+        [
+          -10,
+          "V"
+        ]
+      ],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1803,
+        "V": 683,
+        "A": 8
+      },
+      "aami_mitbih_mapping": {
+        "N": 1803,
+        "S": 8,
+        "V": 683,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.7534081796311147,
+        "median_peak_to_peak_mv": 2.864341532874866,
+        "resampled_length": 648000
+      }
+    },
+    "I45": {
+      "age": "53",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 20,
+      "notes": [
+        "ventricular couplets"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1437,
+        "V": 491
+      },
+      "aami_mitbih_mapping": {
+        "N": 1437,
+        "S": 0,
+        "V": 491,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.8168137000518941,
+        "median_peak_to_peak_mv": 2.717351553435793,
+        "resampled_length": 648000
+      }
+    },
+    "I46": {
+      "age": "53",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 20,
+      "notes": [
+        "PVCs on tachycardia, fusion beats"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2232,
+        "V": 422,
+        "F": 3,
+        "A": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2232,
+        "S": 1,
+        "V": 422,
+        "F": 3,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.868648852088822,
+        "median_peak_to_peak_mv": 2.9804596975370887,
+        "resampled_length": 648000
+      }
+    },
+    "I47": {
+      "age": "68",
+      "sex": "F",
+      "diagnoses": "Earlier MI",
+      "patient": 21,
+      "notes": [
+        "PVCs on sinus arrhythmia, ventricular bigeminy"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1859,
+        "V": 93,
+        "A": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 1859,
+        "S": 1,
+        "V": 93,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 11.11111111111111,
+        "share_peak_within_10ms": 0.7412909836065574,
+        "median_peak_to_peak_mv": 1.9025741512499037,
+        "resampled_length": 648000
+      }
+    },
+    "I48": {
+      "age": "68",
+      "sex": "F",
+      "diagnoses": "Earlier MI",
+      "patient": 21,
+      "notes": [
+        "PVCs, ventricular couplets"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2119,
+        "V": 235,
+        "F": 1,
+        "A": 2
+      },
+      "aami_mitbih_mapping": {
+        "N": 2119,
+        "S": 2,
+        "V": 235,
+        "F": 1,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 11.11111111111111,
+        "share_peak_within_10ms": 0.583616298811545,
+        "median_peak_to_peak_mv": 1.9072747508840564,
+        "resampled_length": 648000
+      }
+    },
+    "I49": {
+      "age": "70",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 22,
+      "notes": [
+        "PVCs on bradycardia, atrial fibrillation"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 515.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "+": 1,
+        "N": 2120,
+        "V": 27
+      },
+      "aami_mitbih_mapping": {
+        "N": 2120,
+        "S": 0,
+        "V": 27,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {
+        "+": 1
+      },
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.9911504424778761,
+        "median_peak_to_peak_mv": 1.7437972135735604,
+        "resampled_length": 648000
+      }
+    },
+    "I50": {
+      "age": "70",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 22,
+      "notes": [
+        "PVCs, tachycardia, atrial fibrillation, ST depression"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 515.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "+": 1,
+        "N": 2994,
+        "V": 4
+      },
+      "aami_mitbih_mapping": {
+        "N": 2994,
+        "S": 0,
+        "V": 4,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {
+        "+": 1
+      },
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.9976643309976644,
+        "median_peak_to_peak_mv": 1.7187001139738114,
+        "resampled_length": 648000
+      }
+    },
+    "I51": {
+      "age": "56",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 23,
+      "notes": [
+        "PVCs on tachycardia, bigeminy, trigeminy"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "V": 803,
+        "N": 1970,
+        "F": 1,
+        "A": 3
+      },
+      "aami_mitbih_mapping": {
+        "N": 1970,
+        "S": 3,
+        "V": 803,
+        "F": 1,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.8195244956772334,
+        "median_peak_to_peak_mv": 3.4653779191876475,
+        "resampled_length": 648000
+      }
+    },
+    "I52": {
+      "age": "56",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 23,
+      "notes": [
+        "PVCs on bradycardia, ventricular bigeminy"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1610,
+        "V": 137
+      },
+      "aami_mitbih_mapping": {
+        "N": 1610,
+        "S": 0,
+        "V": 137,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9994272623138603,
+        "median_peak_to_peak_mv": 2.494422151365546,
+        "resampled_length": 648000
+      }
+    },
+    "I53": {
+      "age": "56",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 23,
+      "notes": [
+        "PVCs, ventricular couplets and R-on-T"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1151,
+        "V": 1111
+      },
+      "aami_mitbih_mapping": {
+        "N": 1151,
+        "S": 0,
+        "V": 1111,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.8840707964601769,
+        "median_peak_to_peak_mv": 3.79558314663517,
+        "resampled_length": 648000
+      }
+    },
+    "I54": {
+      "age": "74",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "patient": 24,
+      "notes": [
+        "PVCs, ventricular couplets, paroxysmal VT, noise"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2340,
+        "V": 22,
+        "A": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2340,
+        "S": 1,
+        "V": 22,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 13.88888888888889,
+        "share_peak_within_10ms": 0.2252328535139712,
+        "median_peak_to_peak_mv": 1.3105532569374532,
+        "resampled_length": 648000
+      }
+    },
+    "I55": {
+      "age": "74",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "patient": 24,
+      "notes": [
+        "paroxysmal VT"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2148,
+        "V": 17,
+        "A": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2148,
+        "S": 1,
+        "V": 17,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 16.666666666666668,
+        "share_peak_within_10ms": 0.046168051708217916,
+        "median_peak_to_peak_mv": 1.439135968678878,
+        "resampled_length": 648000
+      }
+    },
+    "I56": {
+      "age": "74",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "patient": 24,
+      "notes": [
+        "PVCs , positional form and HR change"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1672,
+        "V": 7,
+        "A": 26
+      },
+      "aami_mitbih_mapping": {
+        "N": 1672,
+        "S": 26,
+        "V": 7,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 19.444444444444443,
+        "share_peak_within_10ms": 0.07976539589442816,
+        "median_peak_to_peak_mv": 1.278041891062796,
+        "resampled_length": 648000
+      }
+    },
+    "I57": {
+      "age": "45",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "patient": 25,
+      "notes": [
+        "fusion beats, ventricular couplets on tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [
+        [
+          -8,
+          "N"
+        ]
+      ],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2841,
+        "V": 21,
+        "F": 3,
+        "Q": 2,
+        "A": 3
+      },
+      "aami_mitbih_mapping": {
+        "N": 2841,
+        "S": 3,
+        "V": 21,
+        "F": 3,
+        "Q": 2
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9867549668874173,
+        "median_peak_to_peak_mv": 1.288563351920907,
+        "resampled_length": 648000
+      }
+    },
+    "I58": {
+      "age": "45",
+      "sex": "F",
+      "diagnoses": "Coronary artery disease, arterial hypertension",
+      "patient": 25,
+      "notes": [
+        "PVCs on bradycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 1041.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2313,
+        "V": 12
+      },
+      "aami_mitbih_mapping": {
+        "N": 2313,
+        "S": 0,
+        "V": 12,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9969879518072289,
+        "median_peak_to_peak_mv": 1.2248807074183978,
+        "resampled_length": 648000
+      }
+    },
+    "I59": {
+      "age": "49",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 26,
+      "notes": [
+        "PVCs, ventricular couplets, ST elevation"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2026,
+        "j": 41,
+        "V": 81
+      },
+      "aami_mitbih_mapping": {
+        "N": 2067,
+        "S": 0,
+        "V": 81,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9487895716945997,
+        "median_peak_to_peak_mv": 2.214258822676939,
+        "resampled_length": 648000
+      }
+    },
+    "I60": {
+      "age": "49",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 26,
+      "notes": [
+        "ST elevation"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2424,
+        "j": 51
+      },
+      "aami_mitbih_mapping": {
+        "N": 2475,
+        "S": 0,
+        "V": 0,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.8035569927243331,
+        "median_peak_to_peak_mv": 2.4307032396278214,
+        "resampled_length": 648000
+      }
+    },
+    "I61": {
+      "age": "49",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 26,
+      "notes": [
+        "positional changes, bradycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 617.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1453,
+        "A": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 1453,
+        "S": 1,
+        "V": 0,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 1.0,
+        "median_peak_to_peak_mv": 2.2607461671382145,
+        "resampled_length": 648000
+      }
+    },
+    "I62": {
+      "age": "58",
+      "sex": "M",
+      "diagnoses": "Acute MI",
+      "patient": 27,
+      "notes": [
+        "ventricular rhythm, ST elevation"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 514.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1453,
+        "A": 5,
+        "V": 795,
+        "F": 12,
+        "S": 4
+      },
+      "aami_mitbih_mapping": {
+        "N": 1453,
+        "S": 9,
+        "V": 795,
+        "F": 12,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9127368884971353,
+        "median_peak_to_peak_mv": 1.4962119782345156,
+        "resampled_length": 648000
+      }
+    },
+    "I63": {
+      "age": "58",
+      "sex": "M",
+      "diagnoses": "Acute MI",
+      "patient": 27,
+      "notes": [
+        "PVCs"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 514.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1847,
+        "V": 138,
+        "S": 1,
+        "F": 8
+      },
+      "aami_mitbih_mapping": {
+        "N": 1847,
+        "S": 1,
+        "V": 138,
+        "F": 8,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9643753135975915,
+        "median_peak_to_peak_mv": 1.0733826234697805,
+        "resampled_length": 648000
+      }
+    },
+    "I64": {
+      "age": "58",
+      "sex": "M",
+      "diagnoses": "Acute MI",
+      "patient": 27,
+      "notes": [
+        "PVCs, negative T"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 514.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1887,
+        "V": 23,
+        "F": 3
+      },
+      "aami_mitbih_mapping": {
+        "N": 1887,
+        "S": 0,
+        "V": 23,
+        "F": 3,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9942438513867086,
+        "median_peak_to_peak_mv": 1.0846163238606032,
+        "resampled_length": 648000
+      }
+    },
+    "I65": {
+      "age": "58",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 28,
+      "notes": [
+        "PVCs, couplets, paroxysmal VT, fusion beats on tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2273,
+        "V": 382,
+        "A": 2,
+        "F": 4,
+        "S": 3
+      },
+      "aami_mitbih_mapping": {
+        "N": 2273,
+        "S": 5,
+        "V": 382,
+        "F": 4,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9635885885885885,
+        "median_peak_to_peak_mv": 1.8079520327898635,
+        "resampled_length": 648000
+      }
+    },
+    "I66": {
+      "age": "58",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 28,
+      "notes": [
+        "paroxysmal VT, noise"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2139,
+        "V": 200,
+        "S": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2139,
+        "S": 1,
+        "V": 200,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9884516680923866,
+        "median_peak_to_peak_mv": 1.456101007420969,
+        "resampled_length": 648000
+      }
+    },
+    "I67": {
+      "age": "58",
+      "sex": "F",
+      "diagnoses": null,
+      "patient": 28,
+      "notes": [
+        "paroxysmal VT on tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 623.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2438,
+        "V": 531,
+        "S": 5,
+        "F": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2438,
+        "S": 5,
+        "V": 531,
+        "F": 1,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.9653665097511769,
+        "median_peak_to_peak_mv": 1.7908390916714574,
+        "resampled_length": 648000
+      }
+    },
+    "I68": {
+      "age": "62",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 29,
+      "notes": [
+        "PVCs, WPW"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 516.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "+": 1,
+        "N": 2481,
+        "V": 161,
+        "A": 2
+      },
+      "aami_mitbih_mapping": {
+        "N": 2481,
+        "S": 2,
+        "V": 161,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {
+        "+": 1
+      },
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 22.22222222222222,
+        "share_peak_within_10ms": 0.132375189107413,
+        "median_peak_to_peak_mv": 1.023454959930409,
+        "resampled_length": 648000
+      }
+    },
+    "I69": {
+      "age": "62",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 29,
+      "notes": [
+        "PVCs and ventricular couplets on bradycardia, WPW"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 516.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2000,
+        "+": 1,
+        "V": 167,
+        "F": 1,
+        "A": 1
+      },
+      "aami_mitbih_mapping": {
+        "N": 2000,
+        "S": 1,
+        "V": 167,
+        "F": 1,
+        "Q": 0
+      },
+      "excluded_symbols": {
+        "+": 1
+      },
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 27.77777777777778,
+        "share_peak_within_10ms": 0.12961254612546125,
+        "median_peak_to_peak_mv": 0.8494570778920532,
+        "resampled_length": 648000
+      }
+    },
+    "I70": {
+      "age": "64",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 30,
+      "notes": [
+        "SVEBs with wide QRS, WPW"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 248.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "+": 1,
+        "N": 1540,
+        "A": 126
+      },
+      "aami_mitbih_mapping": {
+        "N": 1540,
+        "S": 126,
+        "V": 0,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {
+        "+": 1
+      },
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 22.22222222222222,
+        "share_peak_within_10ms": 0.06962785114045618,
+        "median_peak_to_peak_mv": 1.5443079664215276,
+        "resampled_length": 648000
+      }
+    },
+    "I71": {
+      "age": "64",
+      "sex": "M",
+      "diagnoses": null,
+      "patient": 30,
+      "notes": [
+        "paroxysmal atrial fibrillation, WPW, bundle-branch blocks"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 248.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "+": 7,
+        "N": 1627,
+        "A": 35,
+        "R": 8
+      },
+      "aami_mitbih_mapping": {
+        "N": 1635,
+        "S": 35,
+        "V": 0,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {
+        "+": 7
+      },
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 2.7777777777777777,
+        "share_peak_within_10ms": 0.950868783702816,
+        "median_peak_to_peak_mv": 1.3596744354957966,
+        "resampled_length": 648000
+      }
+    },
+    "I72": {
+      "age": "73",
+      "sex": "M",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 31,
+      "notes": [
+        "PVCs and couplets on tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [
+        [
+          -12,
+          "N"
+        ]
+      ],
+      "adc_gain_lead_II": 1063.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1875,
+        "V": 386,
+        "A": 8
+      },
+      "aami_mitbih_mapping": {
+        "N": 1875,
+        "S": 8,
+        "V": 386,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 5.555555555555555,
+        "share_peak_within_10ms": 0.8112874779541446,
+        "median_peak_to_peak_mv": 4.180322002599127,
+        "resampled_length": 648000
+      }
+    },
+    "I73": {
+      "age": "73",
+      "sex": "M",
+      "diagnoses": "Coronary artery disease, arterial hypertension, left ventricular hypertrophy",
+      "patient": 31,
+      "notes": [
+        "PVCs on bradycardia, SVEBs, couplets"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 1063.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1890,
+        "V": 70,
+        "A": 32
+      },
+      "aami_mitbih_mapping": {
+        "N": 1890,
+        "S": 32,
+        "V": 70,
+        "F": 0,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 11.11111111111111,
+        "share_peak_within_10ms": 0.7700803212851406,
+        "median_peak_to_peak_mv": 4.629561568576786,
+        "resampled_length": 648000
+      }
+    },
+    "I74": {
+      "age": "66",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "patient": 32,
+      "notes": [
+        "numerous fusion beats and PVCs on tachycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [
+        [
+          -14,
+          "N"
+        ]
+      ],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 2082,
+        "V": 274,
+        "F": 48
+      },
+      "aami_mitbih_mapping": {
+        "N": 2082,
+        "S": 0,
+        "V": 274,
+        "F": 48,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 27.77777777777778,
+        "share_peak_within_10ms": 0.12317935913441531,
+        "median_peak_to_peak_mv": 1.7975976678858345,
+        "resampled_length": 648000
+      }
+    },
+    "I75": {
+      "age": "66",
+      "sex": "M",
+      "diagnoses": "Earlier MI",
+      "patient": 32,
+      "notes": [
+        "PVCs and paroxysmal VT on bradycardia"
+      ],
+      "fs": 257,
+      "samples": 462600,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "out_of_range_annotations_excluded": [],
+      "adc_gain_lead_II": 612.0,
+      "checks": {
+        "fs": true,
+        "samples": true,
+        "channels": true,
+        "has_lead_II": true
+      },
+      "symbol_counts": {
+        "N": 1483,
+        "V": 613,
+        "F": 7
+      },
+      "aami_mitbih_mapping": {
+        "N": 1483,
+        "S": 0,
+        "V": 613,
+        "F": 7,
+        "Q": 0
+      },
+      "excluded_symbols": {},
+      "unmapped_symbols": {},
+      "unmapped_with_standard_aami_class": {},
+      "alignment": {
+        "non_finite_samples": 0,
+        "units": "mV",
+        "median_abs_peak_offset_ms": 25.0,
+        "share_peak_within_10ms": 0.21027592768791628,
+        "median_peak_to_peak_mv": 2.0757530042487593,
+        "resampled_length": 648000
+      }
+    }
+  }
+}

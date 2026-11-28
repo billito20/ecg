@@ -1,0 +1,75 @@
+fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+device=cpu, mode=waveform+rr, parameters=46741, train beats=43751, class weights={'N': 0.218, 'S': 9.854, 'V': 3.176, 'F': 10.0, 'Q': 10.0}
+epoch 1 train_loss 0.6166 heldout_macro_f1_info_only 0.2569 seconds 6.9000
+epoch 2 train_loss 0.3701 heldout_macro_f1_info_only 0.2779 seconds 6.8000
+epoch 3 train_loss 0.3034 heldout_macro_f1_info_only 0.2933 seconds 6.8000
+epoch 4 train_loss 0.2677 heldout_macro_f1_info_only 0.3047 seconds 6.9000
+epoch 5 train_loss 0.2207 heldout_macro_f1_info_only 0.2724 seconds 6.9000
+epoch 6 train_loss 0.2290 heldout_macro_f1_info_only 0.2497 seconds 6.9000
+epoch 7 train_loss 0.2038 heldout_macro_f1_info_only 0.2635 seconds 7.1000
+epoch 8 train_loss 0.1987 heldout_macro_f1_info_only 0.2682 seconds 7.0000
+epoch 9 train_loss 0.1910 heldout_macro_f1_info_only 0.2351 seconds 6.9000
+epoch 10 train_loss 0.1731 heldout_macro_f1_info_only 0.2551 seconds 7.1000
+epoch 11 train_loss 0.1688 heldout_macro_f1_info_only 0.2554 seconds 6.9000
+epoch 12 train_loss 0.1591 heldout_macro_f1_info_only 0.2576 seconds 7.0000
+fold 1: macro F1 0.2576 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.32204449376223904
+fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+device=cpu, mode=waveform+rr, parameters=46741, train beats=40256, class weights={'N': 0.224, 'S': 8.742, 'V': 2.663, 'F': 10.0, 'Q': 10.0}
+epoch 1 train_loss 0.6783 heldout_macro_f1_info_only 0.3990 seconds 6.6000
+epoch 2 train_loss 0.3925 heldout_macro_f1_info_only 0.3874 seconds 6.6000
+epoch 3 train_loss 0.3000 heldout_macro_f1_info_only 0.3409 seconds 6.6000
+epoch 4 train_loss 0.2501 heldout_macro_f1_info_only 0.4145 seconds 6.7000
+epoch 5 train_loss 0.2373 heldout_macro_f1_info_only 0.4677 seconds 6.6000
+epoch 6 train_loss 0.2044 heldout_macro_f1_info_only 0.4248 seconds 6.6000
+epoch 7 train_loss 0.2012 heldout_macro_f1_info_only 0.3960 seconds 6.6000
+epoch 8 train_loss 0.1823 heldout_macro_f1_info_only 0.4375 seconds 6.4000
+epoch 9 train_loss 0.1713 heldout_macro_f1_info_only 0.4355 seconds 6.6000
+epoch 10 train_loss 0.1652 heldout_macro_f1_info_only 0.4154 seconds 6.5000
+epoch 11 train_loss 0.1653 heldout_macro_f1_info_only 0.4348 seconds 6.4000
+epoch 12 train_loss 0.1495 heldout_macro_f1_info_only 0.4236 seconds 6.7000
+fold 2: macro F1 0.4236 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.5166219972212551
+fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+device=cpu, mode=waveform+rr, parameters=46741, train beats=42947, class weights={'N': 0.222, 'S': 10.0, 'V': 2.807, 'F': 10.0, 'Q': 10.0}
+epoch 1 train_loss 0.6672 heldout_macro_f1_info_only 0.3556 seconds 7.2000
+epoch 2 train_loss 0.3718 heldout_macro_f1_info_only 0.4027 seconds 6.9000
+epoch 3 train_loss 0.2993 heldout_macro_f1_info_only 0.3693 seconds 6.9000
+epoch 4 train_loss 0.2602 heldout_macro_f1_info_only 0.3206 seconds 6.8000
+epoch 5 train_loss 0.2488 heldout_macro_f1_info_only 0.3576 seconds 6.8000
+epoch 6 train_loss 0.2286 heldout_macro_f1_info_only 0.3689 seconds 6.9000
+epoch 7 train_loss 0.1946 heldout_macro_f1_info_only 0.3644 seconds 7.0000
+epoch 8 train_loss 0.1918 heldout_macro_f1_info_only 0.4497 seconds 7.3000
+epoch 9 train_loss 0.1962 heldout_macro_f1_info_only 0.3125 seconds 6.9000
+epoch 10 train_loss 0.1773 heldout_macro_f1_info_only 0.3876 seconds 6.7000
+epoch 11 train_loss 0.1741 heldout_macro_f1_info_only 0.4070 seconds 6.8000
+epoch 12 train_loss 0.1570 heldout_macro_f1_info_only 0.3841 seconds 6.8000
+fold 3: macro F1 0.3841 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.5116642102230691
+fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+device=cpu, mode=waveform+rr, parameters=46741, train beats=42976, class weights={'N': 0.222, 'S': 10.0, 'V': 2.593, 'F': 10.0, 'Q': 10.0}
+epoch 1 train_loss 0.6820 heldout_macro_f1_info_only 0.3734 seconds 7.0000
+epoch 2 train_loss 0.3536 heldout_macro_f1_info_only 0.3574 seconds 7.1000
+epoch 3 train_loss 0.2687 heldout_macro_f1_info_only 0.3401 seconds 7.1000
+epoch 4 train_loss 0.2497 heldout_macro_f1_info_only 0.3854 seconds 7.0000
+epoch 5 train_loss 0.2145 heldout_macro_f1_info_only 0.3803 seconds 7.0000
+epoch 6 train_loss 0.2078 heldout_macro_f1_info_only 0.3573 seconds 7.0000
+epoch 7 train_loss 0.1862 heldout_macro_f1_info_only 0.3732 seconds 7.0000
+epoch 8 train_loss 0.1719 heldout_macro_f1_info_only 0.3306 seconds 7.1000
+epoch 9 train_loss 0.1698 heldout_macro_f1_info_only 0.3518 seconds 6.8000
+epoch 10 train_loss 0.1474 heldout_macro_f1_info_only 0.3408 seconds 6.8000
+epoch 11 train_loss 0.1559 heldout_macro_f1_info_only 0.3434 seconds 6.8000
+epoch 12 train_loss 0.1410 heldout_macro_f1_info_only 0.3526 seconds 6.9000
+fold 4: macro F1 0.3526 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5876963971361884
+fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+device=cpu, mode=waveform+rr, parameters=46741, train beats=42514, class weights={'N': 0.222, 'S': 10.0, 'V': 2.765, 'F': 10.0, 'Q': 10.0}
+epoch 1 train_loss 0.6966 heldout_macro_f1_info_only 0.4286 seconds 6.9000
+epoch 2 train_loss 0.3834 heldout_macro_f1_info_only 0.4209 seconds 6.7000
+epoch 3 train_loss 0.3070 heldout_macro_f1_info_only 0.4295 seconds 6.9000
+epoch 4 train_loss 0.2724 heldout_macro_f1_info_only 0.4131 seconds 6.8000
+epoch 5 train_loss 0.2329 heldout_macro_f1_info_only 0.4182 seconds 6.8000
+epoch 6 train_loss 0.2251 heldout_macro_f1_info_only 0.4138 seconds 6.8000
+epoch 7 train_loss 0.2150 heldout_macro_f1_info_only 0.4158 seconds 6.9000
+epoch 8 train_loss 0.1982 heldout_macro_f1_info_only 0.4248 seconds 6.8000
+epoch 9 train_loss 0.1940 heldout_macro_f1_info_only 0.3934 seconds 6.8000
+epoch 10 train_loss 0.2047 heldout_macro_f1_info_only 0.4050 seconds 6.8000
+epoch 11 train_loss 0.1708 heldout_macro_f1_info_only 0.4174 seconds 6.8000
+epoch 12 train_loss 0.1607 heldout_macro_f1_info_only 0.4146 seconds 7.5000
+fold 5: macro F1 0.4146 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.6846546211591784

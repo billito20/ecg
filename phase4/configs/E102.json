@@ -1,0 +1,11 @@
+{
+  "cycle": 1,
+  "parent": "R-C0",
+  "hypothesis": "Absolute vs patient-relative RR: replacing the phase-1 timing features by rr_v2 only (no local-mean ratios) tests whether the run-adapted local mean is itself what hides S beats.",
+  "inputs": {
+    "side_blocks": [
+      "rr_v2",
+      "amplitude"
+    ]
+  }
+}

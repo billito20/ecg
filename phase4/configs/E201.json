@@ -1,0 +1,17 @@
+{
+  "cycle": 2,
+  "parent": "E103",
+  "hypothesis": "Safer template: template v2 (admission needs current AND previous interval near the slow baseline + corr >= 0.95, consensus initialisation, confidence/staleness, disabled when untrustworthy, template-RR reference) keeps S runs out of the template (209: 51% of S beats admitted by v1) and so protects S recall while keeping the template benefit for N/V.",
+  "inputs": {
+    "channels": [
+      "beat",
+      "template_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  }
+}

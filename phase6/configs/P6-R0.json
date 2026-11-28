@@ -1,0 +1,16 @@
+{
+  "cycle": 0,
+  "parent": null,
+  "hypothesis": "Reference: E602 re-run through the Phase-6 engine root; must reproduce Phase-4 E602 out-of-fold predictions exactly.",
+  "inputs": {
+    "channels": [
+      "diff_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  }
+}

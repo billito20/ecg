@@ -1,0 +1,176 @@
+{
+  "model": "baseline",
+  "C": 0.01,
+  "grid": [
+    {
+      "C": 0.01,
+      "validation_macro_f1": 0.3660847059260393,
+      "validation_balanced_accuracy": 0.3916881495325733,
+      "fit_seconds": 0.91,
+      "iterations": 83,
+      "converged": true
+    },
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.35843202375198757,
+      "validation_balanced_accuracy": 0.35988386283060875,
+      "fit_seconds": 1.5,
+      "iterations": 141,
+      "converged": true
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 0.35078870318860694,
+      "validation_balanced_accuracy": 0.36455630227265723,
+      "fit_seconds": 1.76,
+      "iterations": 167,
+      "converged": true
+    }
+  ],
+  "metrics": {
+    "n_beats": 10753,
+    "classes": [
+      "N",
+      "S",
+      "V",
+      "F",
+      "Q"
+    ],
+    "classes_present": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "classes_missing": [
+      "Q"
+    ],
+    "insufficient_support_classes": [
+      "F"
+    ],
+    "macro_f1": 0.3660847059260393,
+    "macro_f1_all_classes_zero_filled": 0.2928677647408314,
+    "balanced_accuracy": 0.3916881495325733,
+    "accuracy": 0.7354226727424905,
+    "per_class": {
+      "N": {
+        "support": 9710,
+        "predicted": 7563,
+        "precision": 0.9758032526775089,
+        "recall": 0.7600411946446962,
+        "f1": 0.8545128234817344,
+        "notes": []
+      },
+      "S": {
+        "support": 198,
+        "predicted": 655,
+        "precision": 0.025954198473282442,
+        "recall": 0.08585858585858586,
+        "f1": 0.03985932004689331,
+        "notes": []
+      },
+      "V": {
+        "support": 814,
+        "predicted": 981,
+        "precision": 0.5178389398572885,
+        "recall": 0.6240786240786241,
+        "f1": 0.566016713091922,
+        "notes": []
+      },
+      "F": {
+        "support": 31,
+        "predicted": 1488,
+        "precision": 0.0020161290322580645,
+        "recall": 0.0967741935483871,
+        "f1": 0.003949967083607637,
+        "notes": [
+          "insufficient support (<50): estimate unreliable"
+        ]
+      },
+      "Q": {
+        "support": 0,
+        "predicted": 66,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "notes": [
+          "no reference beats: recall and F1 undefined"
+        ]
+      }
+    },
+    "confusion_matrix": [
+      [
+        7380,
+        507,
+        359,
+        1409,
+        55
+      ],
+      [
+        70,
+        17,
+        109,
+        2,
+        0
+      ],
+      [
+        91,
+        131,
+        508,
+        74,
+        10
+      ],
+      [
+        22,
+        0,
+        5,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_matrix_row_normalized": [
+      [
+        0.7600411946446962,
+        0.052214212152420184,
+        0.03697219361483007,
+        0.1451081359423275,
+        0.005664263645726055
+      ],
+      [
+        0.35353535353535354,
+        0.08585858585858586,
+        0.5505050505050505,
+        0.010101010101010102,
+        0.0
+      ],
+      [
+        0.11179361179361179,
+        0.16093366093366093,
+        0.6240786240786241,
+        0.09090909090909091,
+        0.012285012285012284
+      ],
+      [
+        0.7096774193548387,
+        0.0,
+        0.16129032258064516,
+        0.0967741935483871,
+        0.03225806451612903
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  }
+}

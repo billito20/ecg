@@ -1,0 +1,25 @@
+device=cpu, mode=waveform+rr, parameters=46933, train beats=42358, class weights={'N': 0.222, 'S': 10.0, 'V': 2.83, 'F': 10.0, 'Q': 10.0}
+epoch 1 train_loss 0.5387 val_loss 1.4958 val_macro_f1 0.3693 val_balanced_accuracy 0.4804 val_accuracy 0.7638 train_macro_f1 0.5703 seconds 10.9000
+epoch 2 train_loss 0.2766 val_loss 1.8243 val_macro_f1 0.3673 val_balanced_accuracy 0.4717 val_accuracy 0.7822 train_macro_f1 0.6936 seconds 9.9000
+epoch 3 train_loss 0.2309 val_loss 1.5124 val_macro_f1 0.3414 val_balanced_accuracy 0.5188 val_accuracy 0.6971 train_macro_f1 0.6657 seconds 10.0000
+epoch 4 train_loss 0.2108 val_loss 1.5547 val_macro_f1 0.3722 val_balanced_accuracy 0.5374 val_accuracy 0.7961 train_macro_f1 0.6951 seconds 10.3000
+epoch 5 train_loss 0.1920 val_loss 2.7636 val_macro_f1 0.3794 val_balanced_accuracy 0.5116 val_accuracy 0.7878 train_macro_f1 0.7519 seconds 10.7000
+epoch 6 train_loss 0.1773 val_loss 2.1862 val_macro_f1 0.3535 val_balanced_accuracy 0.4748 val_accuracy 0.7675 train_macro_f1 0.7559 seconds 11.2000
+epoch 7 train_loss 0.1639 val_loss 2.4531 val_macro_f1 0.3592 val_balanced_accuracy 0.4685 val_accuracy 0.7798 train_macro_f1 0.8048 seconds 10.9000
+epoch 8 train_loss 0.1538 val_loss 2.2566 val_macro_f1 0.3915 val_balanced_accuracy 0.4925 val_accuracy 0.7908 train_macro_f1 0.7608 seconds 10.9000
+epoch 9 train_loss 0.1372 val_loss 2.5148 val_macro_f1 0.3761 val_balanced_accuracy 0.4735 val_accuracy 0.7796 train_macro_f1 0.7412 seconds 11.2000
+epoch 10 train_loss 0.1284 val_loss 2.1346 val_macro_f1 0.3859 val_balanced_accuracy 0.5108 val_accuracy 0.7770 train_macro_f1 0.7806 seconds 11.5000
+epoch 11 train_loss 0.1239 val_loss 3.1125 val_macro_f1 0.3503 val_balanced_accuracy 0.4616 val_accuracy 0.7829 train_macro_f1 0.8073 seconds 12.3000
+epoch 12 train_loss 0.1308 val_loss 2.6687 val_macro_f1 0.3743 val_balanced_accuracy 0.4927 val_accuracy 0.7790 train_macro_f1 0.8318 seconds 11.7000
+epoch 13 train_loss 0.1122 val_loss 2.4088 val_macro_f1 0.4161 val_balanced_accuracy 0.5558 val_accuracy 0.7749 train_macro_f1 0.7947 seconds 11.6000
+epoch 14 train_loss 0.1095 val_loss 2.9878 val_macro_f1 0.3821 val_balanced_accuracy 0.5662 val_accuracy 0.7647 train_macro_f1 0.7913 seconds 11.5000
+epoch 15 train_loss 0.1097 val_loss 3.0114 val_macro_f1 0.3690 val_balanced_accuracy 0.4719 val_accuracy 0.7681 train_macro_f1 0.8380 seconds 11.6000
+epoch 16 train_loss 0.0961 val_loss 3.1796 val_macro_f1 0.3886 val_balanced_accuracy 0.4800 val_accuracy 0.7918 train_macro_f1 0.8330 seconds 11.6000
+epoch 17 train_loss 0.1060 val_loss 3.4298 val_macro_f1 0.3686 val_balanced_accuracy 0.5034 val_accuracy 0.7646 train_macro_f1 0.8262 seconds 11.8000
+epoch 18 train_loss 0.0942 val_loss 3.3280 val_macro_f1 0.3822 val_balanced_accuracy 0.4710 val_accuracy 0.7751 train_macro_f1 0.8149 seconds 11.9000
+epoch 19 train_loss 0.0893 val_loss 2.6066 val_macro_f1 0.4028 val_balanced_accuracy 0.5056 val_accuracy 0.7830 train_macro_f1 0.8396 seconds 11.5000
+epoch 20 train_loss 0.0942 val_loss 4.0105 val_macro_f1 0.3746 val_balanced_accuracy 0.5236 val_accuracy 0.7550 train_macro_f1 0.8254 seconds 11.4000
+epoch 21 train_loss 0.0938 val_loss 3.8902 val_macro_f1 0.3532 val_balanced_accuracy 0.4621 val_accuracy 0.7746 train_macro_f1 0.8381 seconds 11.7000
+Early stopping: no validation macro-F1 improvement for 8 epochs.
+Best epoch 13: macro F1 (present classes N,S,V,F) = 0.4161; balanced accuracy = 0.5558; accuracy = 0.7749; 5-class zero-filled macro F1 = 0.3329; supplementary, supported classes only (N,S,V): macro F1 = 0.5489, balanced accuracy = 0.6335. Saved model to E:\ecg\models\cnn
+exit=0

@@ -1,0 +1,15 @@
+{
+  "s42": {
+    "max_abs_diff": 1.1920928955078125e-07,
+    "argmax_agreement": 1.0
+  },
+  "s1": {
+    "max_abs_diff": 5.960464477539063e-08,
+    "argmax_agreement": 1.0
+  },
+  "s2": {
+    "max_abs_diff": 1.1920928955078125e-07,
+    "argmax_agreement": 1.0
+  },
+  "passed": true
+}

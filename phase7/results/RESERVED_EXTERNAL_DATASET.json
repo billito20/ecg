@@ -1,0 +1,9 @@
+{
+  "reserved_on": "2026-11-18",
+  "dataset": "MIT-BIH Supraventricular Arrhythmia Database (svdb) 1.0.0, doi:10.13026/C2V30W",
+  "status": "untouched: not downloaded, no annotation or result inspected",
+  "allowed_before_frozen_protocol": ["landing-page metadata", "record headers (.hea): sampling rate, lead names, duration"],
+  "forbidden_before_frozen_protocol": ["annotation files", "signals for training, tuning or feature design", "any model evaluation"],
+  "reason": "largest unopened public set aimed at S beats; keeps one external test for the next frozen candidate (INCART is consumed, the MIT-BIH test partition is frozen)",
+  "set_by": "phase7/reports/PHASE7_DATA_REQUIREMENTS.md"
+}

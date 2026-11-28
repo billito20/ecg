@@ -1,0 +1,475 @@
+{
+  "phase": 5,
+  "title": "External evaluation of frozen candidate E602 on INCART",
+  "executed": "2026-11-18 01:30:32-01:33:29 (local time)",
+  "evaluation_type": "external, one-time, frozen protocol; research evaluation, not clinical validation",
+  "candidate": {
+    "id": "E602",
+    "decision_rule": "argmax of the mean of the seed members' softmax scores",
+    "members": [
+      {
+        "seed": 42,
+        "weights": "phase4/final/E602/s42.pt",
+        "meta": "phase4/final/E602/s42.json"
+      },
+      {
+        "seed": 1,
+        "weights": "phase4/final/E602/s1.pt",
+        "meta": "phase4/final/E602/s1.json"
+      },
+      {
+        "seed": 2,
+        "weights": "phase4/final/E602/s2.pt",
+        "meta": "phase4/final/E602/s2.json"
+      }
+    ],
+    "config": {
+      "_note": "Defaults merged under every Phase-4 experiment config. Changing this file changes every experiment: do not edit after results exist; add a new experiment instead.",
+      "data": {
+        "filter": "causal",
+        "pre_samples": 90,
+        "post_samples": 126,
+        "use_post_rr": false,
+        "delay_compensation_samples": 2
+      },
+      "template_v1": {
+        "history_beats": 20,
+        "min_beats_for_template": 3,
+        "correlation_threshold": 0.9,
+        "rr_gate": [
+          0.85,
+          1.2
+        ],
+        "reset_after_rejections": 50
+      },
+      "template_v2": {
+        "history_beats": 20,
+        "correlation_threshold": 0.95,
+        "rr_gate_current": [
+          0.88,
+          1.15
+        ],
+        "rr_gate_previous": [
+          0.85,
+          1.2
+        ],
+        "bootstrap_candidates": 8,
+        "bootstrap_min": 5,
+        "reset_after_rejections": 50,
+        "stale_limit": 30,
+        "min_consistency": 0.9
+      },
+      "rr_v2": {
+        "base_beats": 32,
+        "min_beats": 4,
+        "irregularity_beats": 16,
+        "premature_ratio": 0.85,
+        "mad_floor_s": 0.02,
+        "default_rr_s": 0.8
+      },
+      "inputs": {
+        "channels": [
+          "diff_v2"
+        ],
+        "side_blocks": [
+          "timing_v1",
+          "amplitude",
+          "pr_v2",
+          "rr_v2"
+        ],
+        "legacy_phase3": false
+      },
+      "model": {
+        "type": "cnn",
+        "arch": "compact",
+        "C": 0.1,
+        "morphology_points": 32
+      },
+      "training": {
+        "epochs": 12,
+        "device": "cuda",
+        "threads": 6,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 256,
+        "class_weight_cap": 10.0,
+        "focal_gamma": 0.0,
+        "patient_balance_alpha": 0,
+        "f_weight": null
+      },
+      "seeds": [
+        42,
+        1,
+        2
+      ],
+      "cycle": 5,
+      "parent": "E201",
+      "hypothesis": "Purely relative waveform: the CNN sees only beat - template_v2 (no absolute morphology). Tests whether absolute morphology is what ties the model to training patients; risk: V/F detection needs absolute shape.",
+      "id": "E602",
+      "flags": {
+        "causal_inputs": true,
+        "future_information": false,
+        "rr_history": true,
+        "morphology_history": true
+      }
+    },
+    "frozen_checksums": {
+      "phase4/final/E602/s42.pt": "10541767428ba3a87cde7403f74b96a6db8e57a0753eed06661740497a16d03c",
+      "phase4/final/E602/s42.json": "3374a6cf9da061728a4c080fd751f39f2e02c9f12565aa231525f269f38100c6",
+      "phase4/final/E602/s1.pt": "63e8abe264604dde4993ce7b4673a06140434f1b286ff9e50072920d67390b4a",
+      "phase4/final/E602/s1.json": "73dc7891c50bef89c37c4fa2b79a32e0fa80c395ec0c5538f5de8cb0360e48ad",
+      "phase4/final/E602/s2.pt": "0a7ff8d05e16789cd6af20d486c20095fcde743cde68bf936581c81d13ff399d",
+      "phase4/final/E602/s2.json": "48609e5d943ac52db08fb694a386b9af9f8ab95414f54281c7d07d8bfebcce0a",
+      "scripts/phase4_external_eval.py": "65ebeaf3753372a0b95202b0113db8a1ec16693a9d975b0e45b8c9f29f50d1e9",
+      "configs/external/incart.json": "d5dea5fa383bb468720821ff6dfb7e9487fa4b6a3bfc8ed4c9089d4d1782ab96",
+      "configs/labels.json": "e0e613f58b67fca717520e1385e974ec43a22d20c44a530066c6c55b08f2ec71",
+      "configs/preprocess.json": "da6c184531132356709d0bdcd6a1e955aafd024e5ac3a9428ba0d894ffae10b3"
+    },
+    "protocol_sha256": "363be860f0e70fbfe016f395300bec025734cf1c51f73892fd14d53473a876c3"
+  },
+  "command": ".venv-ml\\Scripts\\python.exe scripts\\phase4_external_eval.py --execute",
+  "post_hoc_analysis_command": ".venv-ml\\Scripts\\python.exe scripts\\phase5_analysis.py (rebuilds per-beat predictions with the frozen functions and asserts identity with the official result)",
+  "second_run_guard": "verified: \"--execute\" refused after the result existed (exit 1)",
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "scikit_learn": "1.8.0",
+    "torch": "2.12.0+cpu",
+    "wfdb": "4.3.1",
+    "device": "CPU (inference only)",
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "dataset": {
+    "name": "St Petersburg INCART 12-lead Arrhythmia Database v1.0.0",
+    "doi": "10.13026/C2V88N",
+    "license": "ODC-By 1.0",
+    "records": 75,
+    "patients": 32,
+    "fs_hz": 257,
+    "lead": "II",
+    "resampled_to_hz": 360,
+    "files_verified": "230/230 against official SHA256SUMS.txt",
+    "sha256_of_SHA256SUMS_txt": "73464e360b982c521c144c67dff4899a09a5caf2110c6d98be6115c0d79120e7"
+  },
+  "beats": {
+    "evaluated": 175804,
+    "excluded": {
+      "annotation_outside_record": 7,
+      "window_or_rr_undefined": 96,
+      "non_beat:+": 12
+    },
+    "mapped_extra_symbols_n_B": {
+      "n": 32,
+      "B": 1
+    }
+  },
+  "class_patient_coverage_evaluated_beats": {
+    "N": {
+      "class": "N",
+      "support": "153614",
+      "patients_with_1plus": "32",
+      "patients_with_10plus": "32",
+      "patients_with_50plus": "32",
+      "largest_patient_share": "0.0563",
+      "predicted": "135968",
+      "precision": "0.996",
+      "recall": "0.8816",
+      "f1": "0.9353",
+      "false_positive_rate_one_vs_rest": "0.0247",
+      "precision_ci_low": "0.9885",
+      "precision_ci_high": "0.9994",
+      "recall_ci_low": "0.8403",
+      "recall_ci_high": "0.9187",
+      "notes": ""
+    },
+    "S": {
+      "class": "S",
+      "support": "1959",
+      "patients_with_1plus": "19",
+      "patients_with_10plus": "10",
+      "patients_with_50plus": "4",
+      "largest_patient_share": "0.5748",
+      "predicted": "8653",
+      "precision": "0.1992",
+      "recall": "0.88",
+      "f1": "0.3249",
+      "false_positive_rate_one_vs_rest": "0.03986",
+      "precision_ci_low": "0.0306",
+      "precision_ci_high": "0.3905",
+      "recall_ci_low": "0.7422",
+      "recall_ci_high": "0.9187",
+      "notes": ""
+    },
+    "V": {
+      "class": "V",
+      "support": "20006",
+      "patients_with_1plus": "31",
+      "patients_with_10plus": "28",
+      "patients_with_50plus": "22",
+      "largest_patient_share": "0.148",
+      "predicted": "23505",
+      "precision": "0.7279",
+      "recall": "0.8552",
+      "f1": "0.7865",
+      "false_positive_rate_one_vs_rest": "0.04105",
+      "precision_ci_low": "0.5409",
+      "precision_ci_high": "0.8785",
+      "recall_ci_low": "0.7741",
+      "recall_ci_high": "0.9387",
+      "notes": ""
+    },
+    "F": {
+      "class": "F",
+      "support": "219",
+      "patients_with_1plus": "14",
+      "patients_with_10plus": "6",
+      "patients_with_50plus": "2",
+      "largest_patient_share": "0.2557",
+      "predicted": "7672",
+      "precision": "0.016",
+      "recall": "0.5616",
+      "f1": "0.0312",
+      "false_positive_rate_one_vs_rest": "0.04299",
+      "precision_ci_low": "0.0053",
+      "precision_ci_high": "0.0331",
+      "recall_ci_low": "0.4013",
+      "recall_ci_high": "0.7164",
+      "notes": ""
+    },
+    "Q": {
+      "class": "Q",
+      "support": "6",
+      "patients_with_1plus": "4",
+      "patients_with_10plus": "0",
+      "patients_with_50plus": "0",
+      "largest_patient_share": "0.3333",
+      "predicted": "6",
+      "precision": "0.0",
+      "recall": "0.0",
+      "f1": "0.0",
+      "false_positive_rate_one_vs_rest": "3e-05",
+      "precision_ci_low": "0.0",
+      "precision_ci_high": "0.0",
+      "recall_ci_low": "0.0",
+      "recall_ci_high": "0.0",
+      "notes": "insufficient support (<50): estimate unreliable"
+    }
+  },
+  "primary_results": {
+    "macro_f1_5class": 0.4155673725242203,
+    "macro_f1_supported": 0.5194592156552754,
+    "supported_classes": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "balanced_accuracy_5class": 0.635697674840863,
+    "balanced_accuracy_supported": 0.7946220935510788,
+    "accuracy_secondary": 0.878119951764465,
+    "per_class": {
+      "N": {
+        "support": 153614,
+        "predicted": 135968,
+        "precision": 0.9959696399152742,
+        "recall": 0.8815602744541513,
+        "f1": 0.9352791264650426,
+        "notes": []
+      },
+      "S": {
+        "support": 1959,
+        "predicted": 8653,
+        "precision": 0.1992372587541893,
+        "recall": 0.8800408371618172,
+        "f1": 0.3249151903505465,
+        "notes": []
+      },
+      "V": {
+        "support": 20006,
+        "predicted": 23505,
+        "precision": 0.7279302276111466,
+        "recall": 0.8552434269719085,
+        "f1": 0.786467789754315,
+        "notes": []
+      },
+      "F": {
+        "support": 219,
+        "predicted": 7672,
+        "precision": 0.016032325338894683,
+        "recall": 0.5616438356164384,
+        "f1": 0.031174756051197572,
+        "notes": []
+      },
+      "Q": {
+        "support": 6,
+        "predicted": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "notes": [
+          "insufficient support (<50): estimate unreliable"
+        ]
+      }
+    },
+    "confusion_matrix": [
+      [
+        135420,
+        6402,
+        6146,
+        5640,
+        6
+      ],
+      [
+        53,
+        1724,
+        176,
+        6,
+        0
+      ],
+      [
+        473,
+        521,
+        17110,
+        1902,
+        0
+      ],
+      [
+        22,
+        6,
+        68,
+        123,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        1,
+        0
+      ]
+    ],
+    "s_scorecard": {
+      "S_to_N": 53,
+      "N_to_S_rate": 0.04167588891637481,
+      "N_false_positive_rate": 0.11843972554584868
+    },
+    "patient_bootstrap_95ci_frozen": {
+      "macro_f1_supported": [
+        0.4479838401820383,
+        0.5863800866111875
+      ],
+      "balanced_accuracy_supported": [
+        0.7423130778323431,
+        0.8419106367278084
+      ],
+      "S_recall": [
+        0.7422235383515109,
+        0.9186985155093105
+      ],
+      "V_recall": [
+        0.7740572634909747,
+        0.9386680689501277
+      ]
+    },
+    "false_positive_rates_one_vs_rest": {
+      "N": 0.02469580892293826,
+      "S": 0.03985734418591274,
+      "V": 0.04104674000949948,
+      "F": 0.04299342198934989,
+      "Q": 3.413008111582612e-05
+    },
+    "per_class_patient_bootstrap_95ci_posthoc": {
+      "N": {
+        "precision": [
+          0.9884934160686408,
+          0.999356379414888
+        ],
+        "recall": [
+          0.8403277565361801,
+          0.9186873209746901
+        ],
+        "f1": [
+          0.9105786114698889,
+          0.9558851619180841
+        ]
+      },
+      "S": {
+        "precision": [
+          0.030636416183161826,
+          0.39054178789737576
+        ],
+        "recall": [
+          0.7422235383515109,
+          0.9186985155093105
+        ],
+        "f1": [
+          0.05892396549040536,
+          0.5432069646807005
+        ]
+      },
+      "V": {
+        "precision": [
+          0.5408847364326206,
+          0.8785040577634522
+        ],
+        "recall": [
+          0.7740572634909747,
+          0.9386680689501277
+        ],
+        "f1": [
+          0.6687286619521969,
+          0.8791935190831387
+        ]
+      },
+      "F": {
+        "precision": [
+          0.005312633103165251,
+          0.03305081642865965
+        ],
+        "recall": [
+          0.4013265306122449,
+          0.7164422452952628
+        ],
+        "f1": [
+          0.010483147096145964,
+          0.06230684897426996
+        ]
+      },
+      "Q": {
+        "precision": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.0,
+          0.0
+        ],
+        "f1": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "supplementary_excluding_n_B": {
+    "macro_f1_supported": 0.5194609654025126,
+    "macro_f1_5class": 0.4155687723220101
+  },
+  "output_files_sha256": {
+    "phase4/external/incart_results.json": "cd98cbc5d75110acf664df1bf94c5847f98db4f8d54b7e6af5f423f9f1a3cacc",
+    "phase5/pre_execution_checks.json": "3550d2eead1bd88b6d13b608bdae025eb8988d01a8a935236bba1e73b52ce4ca",
+    "phase5/phase5_analysis.json": "eab5bf9b2dac97a3c94308f482a91a500e9d26e5b3b42a7e5bade5e8ecd65019",
+    "phase5/per_beat_predictions.npz": "0ca809c5a50ee744c3dd2e9553ca59c5360d6d599fa57aa4b0af04c458bca767",
+    "phase5/s_composition.json": "5a8a32be844ac6751d287d0cd5209cd44a05629b7c439926f16ad6c9e8c8379d",
+    "phase5/PHASE5_CONFUSION_MATRIX.csv": "5610692ce5e22a63d9d7ff3e317a10b0abb3d197a2cdc304ba16d44a00402d5c",
+    "phase5/PHASE5_PER_CLASS_RESULTS.csv": "e2a50e5362197d00bf5cf3e164a5509159116f32fe78da84eef5897f06f7830b",
+    "phase5/PHASE5_PER_PATIENT_RESULTS.csv": "64abf3883fea087e36b77000ae2e0de7971b86d8d7f15b382008da042a529c54",
+    "phase5/PHASE5_PER_RECORD_RESULTS.csv": "4b459196d0d395bdc594ac0c1238f06db22841ddd0403060bbaec6d14a88f8dc",
+    "phase5/execution.log": "07db354ab1dcc091e5f4e808578964c9e750391052efa8f7b3fba384644ac32c",
+    "scripts/phase4_external_eval.py": "65ebeaf3753372a0b95202b0113db8a1ec16693a9d975b0e45b8c9f29f50d1e9",
+    "scripts/phase5_analysis.py": "4a3c35d1c96a7a39b1bd343d460896f2f669fc08b9b2b5952af13ef69d566cff",
+    "phase4/FROZEN_CANDIDATE.json": "5a42458abf03b454b902b062583d5954f40bd1ac1a29db6e2a911dccc27f84a5"
+  },
+  "decision": "B \u2014 partial generalisation"
+}

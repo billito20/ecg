@@ -1,0 +1,827 @@
+{
+  "classes": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "insufficient_support_threshold": 50,
+  "partitions": {
+    "train": {
+      "subjects": 17,
+      "records": 18,
+      "beats": 42358,
+      "support": {
+        "N": 38173,
+        "S": 800,
+        "V": 2993,
+        "F": 384,
+        "Q": 8
+      },
+      "records_with_class": {
+        "N": 18,
+        "S": 12,
+        "V": 13,
+        "F": 7,
+        "Q": 3
+      },
+      "insufficient_support_classes": [
+        "Q"
+      ],
+      "exclusions": {
+        "excluded_symbol:\"": 2,
+        "excluded_symbol:+": 555,
+        "excluded_symbol:x": 47,
+        "excluded_symbol:|": 56,
+        "excluded_symbol:~": 214,
+        "rr_undefined_at_record_edge": 20,
+        "window_outside_record": 16
+      },
+      "per_record": {
+        "101": {
+          "beats": 1863,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 4,
+            "excluded_symbol:|": 4,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1858,
+            "S": 3,
+            "V": 0,
+            "F": 0,
+            "Q": 2
+          }
+        },
+        "106": {
+          "beats": 2025,
+          "exclusions": {
+            "excluded_symbol:~": 30,
+            "excluded_symbol:+": 41,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 1505,
+            "S": 0,
+            "V": 520,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "109": {
+          "beats": 2530,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 2,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2490,
+            "S": 0,
+            "V": 38,
+            "F": 2,
+            "Q": 0
+          }
+        },
+        "112": {
+          "beats": 2537,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 10,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2535,
+            "S": 2,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "115": {
+          "beats": 1951,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 2,
+            "excluded_symbol:|": 6,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1951,
+            "S": 0,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "116": {
+          "beats": 2410,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 8,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2300,
+            "S": 1,
+            "V": 109,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "118": {
+          "beats": 2276,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:x": 10,
+            "excluded_symbol:~": 12,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2164,
+            "S": 96,
+            "V": 16,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "119": {
+          "beats": 1985,
+          "exclusions": {
+            "excluded_symbol:+": 103,
+            "excluded_symbol:~": 4,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 1541,
+            "S": 0,
+            "V": 444,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "122": {
+          "beats": 2474,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:|": 2,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2474,
+            "S": 0,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "124": {
+          "beats": 1617,
+          "exclusions": {
+            "excluded_symbol:+": 13,
+            "excluded_symbol:~": 2,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1534,
+            "S": 31,
+            "V": 47,
+            "F": 5,
+            "Q": 0
+          }
+        },
+        "201": {
+          "beats": 1961,
+          "exclusions": {
+            "excluded_symbol:+": 35,
+            "excluded_symbol:x": 37,
+            "excluded_symbol:~": 4,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 1633,
+            "S": 128,
+            "V": 198,
+            "F": 2,
+            "Q": 0
+          }
+        },
+        "202": {
+          "beats": 2134,
+          "exclusions": {
+            "excluded_symbol:+": 8,
+            "excluded_symbol:|": 2,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2059,
+            "S": 55,
+            "V": 19,
+            "F": 1,
+            "Q": 0
+          }
+        },
+        "203": {
+          "beats": 2978,
+          "exclusions": {
+            "excluded_symbol:+": 45,
+            "excluded_symbol:~": 57,
+            "excluded_symbol:|": 26,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 2527,
+            "S": 2,
+            "V": 444,
+            "F": 1,
+            "Q": 4
+          }
+        },
+        "208": {
+          "beats": 2953,
+          "exclusions": {
+            "excluded_symbol:+": 53,
+            "excluded_symbol:~": 24,
+            "excluded_symbol:|": 8,
+            "window_outside_record": 2
+          },
+          "support": {
+            "N": 1585,
+            "S": 2,
+            "V": 992,
+            "F": 372,
+            "Q": 2
+          }
+        },
+        "209": {
+          "beats": 3003,
+          "exclusions": {
+            "excluded_symbol:+": 21,
+            "excluded_symbol:|": 7,
+            "excluded_symbol:~": 19,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2619,
+            "S": 383,
+            "V": 1,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "215": {
+          "beats": 3361,
+          "exclusions": {
+            "excluded_symbol:+": 5,
+            "excluded_symbol:~": 30,
+            "excluded_symbol:\"": 2,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 3193,
+            "S": 3,
+            "V": 164,
+            "F": 1,
+            "Q": 0
+          }
+        },
+        "220": {
+          "beats": 2046,
+          "exclusions": {
+            "excluded_symbol:+": 17,
+            "excluded_symbol:~": 4,
+            "window_outside_record": 2
+          },
+          "support": {
+            "N": 1952,
+            "S": 94,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "230": {
+          "beats": 2254,
+          "exclusions": {
+            "excluded_symbol:+": 207,
+            "excluded_symbol:~": 2,
+            "excluded_symbol:|": 1,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2253,
+            "S": 0,
+            "V": 1,
+            "F": 0,
+            "Q": 0
+          }
+        }
+      }
+    },
+    "validation": {
+      "subjects": 5,
+      "records": 5,
+      "beats": 10753,
+      "support": {
+        "N": 9710,
+        "S": 198,
+        "V": 814,
+        "F": 31,
+        "Q": 0
+      },
+      "records_with_class": {
+        "N": 5,
+        "S": 5,
+        "V": 5,
+        "F": 4,
+        "Q": 0
+      },
+      "insufficient_support_classes": [
+        "F",
+        "Q"
+      ],
+      "exclusions": {
+        "excluded_symbol:!": 472,
+        "excluded_symbol:+": 69,
+        "excluded_symbol:[": 6,
+        "excluded_symbol:]": 6,
+        "excluded_symbol:x": 11,
+        "excluded_symbol:|": 12,
+        "excluded_symbol:~": 75,
+        "rr_undefined_at_record_edge": 6,
+        "window_outside_record": 4
+      },
+      "per_record": {
+        "108": {
+          "beats": 1761,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:x": 11,
+            "excluded_symbol:~": 41,
+            "excluded_symbol:|": 8,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1738,
+            "S": 4,
+            "V": 17,
+            "F": 2,
+            "Q": 0
+          }
+        },
+        "114": {
+          "beats": 1877,
+          "exclusions": {
+            "excluded_symbol:+": 3,
+            "excluded_symbol:|": 1,
+            "excluded_symbol:~": 7,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 1818,
+            "S": 12,
+            "V": 43,
+            "F": 4,
+            "Q": 0
+          }
+        },
+        "205": {
+          "beats": 2654,
+          "exclusions": {
+            "excluded_symbol:+": 13,
+            "excluded_symbol:~": 2,
+            "excluded_symbol:|": 1,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2569,
+            "S": 3,
+            "V": 71,
+            "F": 11,
+            "Q": 0
+          }
+        },
+        "207": {
+          "beats": 1858,
+          "exclusions": {
+            "excluded_symbol:+": 24,
+            "excluded_symbol:[": 6,
+            "excluded_symbol:!": 472,
+            "excluded_symbol:]": 6,
+            "excluded_symbol:~": 15,
+            "excluded_symbol:|": 2,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1542,
+            "S": 106,
+            "V": 210,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "223": {
+          "beats": 2603,
+          "exclusions": {
+            "excluded_symbol:+": 28,
+            "excluded_symbol:~": 10,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2043,
+            "S": 73,
+            "V": 473,
+            "F": 14,
+            "Q": 0
+          }
+        }
+      }
+    },
+    "test": {
+      "subjects": 21,
+      "records": 21,
+      "beats": 47534,
+      "support": {
+        "N": 42159,
+        "S": 1781,
+        "V": 3200,
+        "F": 387,
+        "Q": 7
+      },
+      "records_with_class": {
+        "N": 21,
+        "S": 15,
+        "V": 15,
+        "F": 6,
+        "Q": 2
+      },
+      "insufficient_support_classes": [
+        "Q"
+      ],
+      "exclusions": {
+        "excluded_symbol:\"": 435,
+        "excluded_symbol:+": 549,
+        "excluded_symbol:x": 135,
+        "excluded_symbol:|": 63,
+        "excluded_symbol:~": 284,
+        "rr_undefined_at_record_edge": 23,
+        "window_outside_record": 19
+      },
+      "per_record": {
+        "100": {
+          "beats": 2271,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "window_outside_record": 2
+          },
+          "support": {
+            "N": 2237,
+            "S": 33,
+            "V": 1,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "103": {
+          "beats": 2082,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 6,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2080,
+            "S": 2,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "105": {
+          "beats": 2570,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 88,
+            "excluded_symbol:|": 30,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 2524,
+            "S": 0,
+            "V": 41,
+            "F": 0,
+            "Q": 5
+          }
+        },
+        "111": {
+          "beats": 2122,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 8,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 2121,
+            "S": 0,
+            "V": 1,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "113": {
+          "beats": 1793,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1787,
+            "S": 6,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "117": {
+          "beats": 1533,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 3,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1532,
+            "S": 1,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "121": {
+          "beats": 1861,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 12,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1859,
+            "S": 1,
+            "V": 1,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "123": {
+          "beats": 1516,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1513,
+            "S": 0,
+            "V": 3,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "200": {
+          "beats": 2599,
+          "exclusions": {
+            "excluded_symbol:+": 148,
+            "excluded_symbol:~": 43,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1742,
+            "S": 30,
+            "V": 825,
+            "F": 2,
+            "Q": 0
+          }
+        },
+        "210": {
+          "beats": 2648,
+          "exclusions": {
+            "excluded_symbol:+": 17,
+            "excluded_symbol:~": 17,
+            "excluded_symbol:|": 1,
+            "window_outside_record": 2
+          },
+          "support": {
+            "N": 2421,
+            "S": 22,
+            "V": 195,
+            "F": 10,
+            "Q": 0
+          }
+        },
+        "212": {
+          "beats": 2746,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 13,
+            "excluded_symbol:|": 1,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2746,
+            "S": 0,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "213": {
+          "beats": 3249,
+          "exclusions": {
+            "excluded_symbol:+": 43,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 2639,
+            "S": 28,
+            "V": 220,
+            "F": 362,
+            "Q": 0
+          }
+        },
+        "214": {
+          "beats": 2260,
+          "exclusions": {
+            "excluded_symbol:+": 25,
+            "excluded_symbol:~": 4,
+            "excluded_symbol:|": 5,
+            "excluded_symbol:\"": 1,
+            "window_outside_record": 2
+          },
+          "support": {
+            "N": 2001,
+            "S": 0,
+            "V": 256,
+            "F": 1,
+            "Q": 2
+          }
+        },
+        "219": {
+          "beats": 2152,
+          "exclusions": {
+            "excluded_symbol:+": 21,
+            "excluded_symbol:\"": 4,
+            "excluded_symbol:x": 133,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 2080,
+            "S": 7,
+            "V": 64,
+            "F": 1,
+            "Q": 0
+          }
+        },
+        "221": {
+          "beats": 2425,
+          "exclusions": {
+            "excluded_symbol:+": 23,
+            "excluded_symbol:~": 12,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 2029,
+            "S": 0,
+            "V": 396,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "222": {
+          "beats": 2481,
+          "exclusions": {
+            "excluded_symbol:+": 136,
+            "excluded_symbol:~": 15,
+            "window_outside_record": 2
+          },
+          "support": {
+            "N": 2272,
+            "S": 209,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "228": {
+          "beats": 2051,
+          "exclusions": {
+            "excluded_symbol:+": 41,
+            "excluded_symbol:|": 24,
+            "excluded_symbol:~": 20,
+            "excluded_symbol:\"": 3,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 1686,
+            "S": 3,
+            "V": 362,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "231": {
+          "beats": 1569,
+          "exclusions": {
+            "excluded_symbol:+": 11,
+            "excluded_symbol:\"": 427,
+            "excluded_symbol:x": 2,
+            "window_outside_record": 1,
+            "rr_undefined_at_record_edge": 1
+          },
+          "support": {
+            "N": 1566,
+            "S": 1,
+            "V": 2,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "232": {
+          "beats": 1778,
+          "exclusions": {
+            "excluded_symbol:+": 1,
+            "excluded_symbol:~": 35,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 397,
+            "S": 1381,
+            "V": 0,
+            "F": 0,
+            "Q": 0
+          }
+        },
+        "233": {
+          "beats": 3077,
+          "exclusions": {
+            "excluded_symbol:+": 71,
+            "excluded_symbol:|": 2,
+            "window_outside_record": 2
+          },
+          "support": {
+            "N": 2229,
+            "S": 7,
+            "V": 830,
+            "F": 11,
+            "Q": 0
+          }
+        },
+        "234": {
+          "beats": 2751,
+          "exclusions": {
+            "excluded_symbol:+": 3,
+            "excluded_symbol:~": 8,
+            "rr_undefined_at_record_edge": 2
+          },
+          "support": {
+            "N": 2698,
+            "S": 50,
+            "V": 3,
+            "F": 0,
+            "Q": 0
+          }
+        }
+      }
+    }
+  },
+  "excluded_records": {
+    "102": "paced record (excluded from the whole experiment)",
+    "104": "paced record (excluded from the whole experiment)",
+    "107": "paced record (excluded from the whole experiment)",
+    "217": "paced record (excluded from the whole experiment)"
+  }
+}

@@ -1,0 +1,23 @@
+# Python environments and caches
+.venv/
+.venv313/
+.venv-ml/
+.venv-gpu/
+__pycache__/
+.pytest_cache/
+
+# Datasets and derived data (re-downloadable / regenerable; MIT-BIH is fetched by ecg/download.py)
+data/*
+!data/provenance.json
+!data/splits/
+phase*/data/
+phase*/runs/
+*.npz
+
+# Logs
+*.log
+!logs/*.log
+
+# Compiled build outputs
+*.exe
+*.obj

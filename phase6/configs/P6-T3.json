@@ -1,0 +1,37 @@
+{
+  "cycle": 1,
+  "parent": "P6-R0",
+  "hypothesis": "D multiple morphology clusters (<= 3, join corr >= 0.95); reference = narrowest cluster with >= 5 members, so a repeating wider ectopic morphology cannot become the normal reference just because it repeats.",
+  "template_v3": {
+    "history_beats": 20,
+    "correlation_threshold": 0.95,
+    "rr_gate_current": [
+      0.88,
+      1.15
+    ],
+    "rr_gate_previous": [
+      0.85,
+      1.2
+    ],
+    "bootstrap_candidates": 8,
+    "bootstrap_min": 5,
+    "reset_after_rejections": 50,
+    "stale_limit": 30,
+    "min_consistency": 0.9,
+    "multi": {
+      "max_clusters": 3,
+      "join_corr": 0.95
+    }
+  },
+  "inputs": {
+    "channels": [
+      "diff_v3"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v3",
+      "rr_v2"
+    ]
+  }
+}

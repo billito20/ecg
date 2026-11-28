@@ -1,0 +1,17 @@
+{
+  "cycle": 0,
+  "parent": null,
+  "hypothesis": "Reference (primary for causal candidates): Phase-3 combined causal + template v1. Must reproduce cnn_causal_patient_relative_s*.",
+  "inputs": {
+    "legacy_phase3": true,
+    "channels": [
+      "beat",
+      "template_v1"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v1"
+    ]
+  }
+}

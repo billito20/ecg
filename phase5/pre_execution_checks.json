@@ -1,0 +1,50 @@
+{
+  "written_at": "2026-11-18T01:30:27",
+  "purpose": "Pre-execution verification for the one-time INCART evaluation (written BEFORE any external result exists).",
+  "external_results_exist": false,
+  "frozen_candidate_file_sha256": "5a42458abf03b454b902b062583d5954f40bd1ac1a29db6e2a911dccc27f84a5",
+  "candidate": "E602",
+  "decision_rule": "argmax of the mean of the seed members' softmax scores",
+  "checksums_verified": {
+    "phase4/final/E602/s42.pt": true,
+    "phase4/final/E602/s42.json": true,
+    "phase4/final/E602/s1.pt": true,
+    "phase4/final/E602/s1.json": true,
+    "phase4/final/E602/s2.pt": true,
+    "phase4/final/E602/s2.json": true,
+    "scripts/phase4_external_eval.py": true,
+    "configs/external/incart.json": true,
+    "configs/labels.json": true,
+    "configs/preprocess.json": true
+  },
+  "protocol_sha256_matches": true,
+  "reload_verification": {
+    "s42": {
+      "max_abs_diff": 1.1920928955078125e-07,
+      "argmax_agreement": 1.0
+    },
+    "s1": {
+      "max_abs_diff": 5.960464477539063e-08,
+      "argmax_agreement": 1.0
+    },
+    "s2": {
+      "max_abs_diff": 1.1920928955078125e-07,
+      "argmax_agreement": 1.0
+    },
+    "passed": true
+  },
+  "guard_without_execute": "refused with \"Frozen candidate verified. Re-run with --execute ...\" (exit 1)",
+  "incart": {
+    "files_verified_against_official_SHA256SUMS": "230/230 (scripts/download_incart.py, nothing downloaded)",
+    "records": 75,
+    "patients": 32,
+    "fs_hz": 257,
+    "channels": 12,
+    "samples_per_record": 462600,
+    "lead_II_records": 75,
+    "sha256_SHA256SUMS_txt": "73464e360b982c521c144c67dff4899a09a5caf2110c6d98be6115c0d79120e7"
+  },
+  "tests": "tests/test_phase4_external.py, tests/test_phase4.py, tests/test_phase3.py: 16 passed",
+  "mitbih_test_partition_loaded": false,
+  "python": "3.13.12"
+}

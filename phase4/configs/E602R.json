@@ -1,0 +1,21 @@
+{
+  "cycle": 6,
+  "parent": "E602",
+  "hypothesis": "Robustness: E602 (relative-only waveform) repeated with three NEW seeds (3, 4, 5) to confirm the S-recall result is not seed luck.",
+  "inputs": {
+    "channels": [
+      "diff_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  },
+  "seeds": [
+    3,
+    4,
+    5
+  ]
+}

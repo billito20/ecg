@@ -1,0 +1,44 @@
+{
+  "selected_model": "cnn",
+  "rule": "highest validation macro F1 over classes present in validation; tie -> baseline. No test data was read for this decision.",
+  "candidates": {
+    "baseline": {
+      "validation_macro_f1": 0.34985040882535157,
+      "validation_balanced_accuracy": 0.35138758503846046,
+      "validation_accuracy": 0.7314237887101274,
+      "validation_per_class_f1": {
+        "N": 0.8500345542501727,
+        "S": 0.028108108108108106,
+        "V": 0.5212589729431254,
+        "F": 0.0,
+        "Q": null
+      },
+      "validation_per_class_recall": {
+        "N": 0.7600411946446962,
+        "S": 0.06565656565656566,
+        "V": 0.5798525798525799,
+        "F": 0.0,
+        "Q": null
+      }
+    },
+    "cnn": {
+      "validation_macro_f1": 0.4161395567807732,
+      "validation_balanced_accuracy": 0.5557778236783918,
+      "validation_accuracy": 0.77494652655073,
+      "validation_per_class_f1": {
+        "N": 0.8715548621944879,
+        "S": 0.21339950372208435,
+        "V": 0.5618576322801675,
+        "F": 0.017746228926353146,
+        "Q": null
+      },
+      "validation_per_class_recall": {
+        "N": 0.7767250257466529,
+        "S": 0.21717171717171718,
+        "V": 0.9066339066339066,
+        "F": 0.3225806451612903,
+        "Q": null
+      }
+    }
+  }
+}

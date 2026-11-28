@@ -1,0 +1,17 @@
+{
+  "cycle": 1,
+  "parent": "R-C1",
+  "hypothesis": "Adding rr_v2 to the phase-3 combined model (template v1) restores the S recall that the template removed, because S beats get a rhythm signal that does not adapt to S runs.",
+  "inputs": {
+    "channels": [
+      "beat",
+      "template_v1"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v1",
+      "rr_v2"
+    ]
+  }
+}

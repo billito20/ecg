@@ -1,0 +1,22 @@
+{
+  "cycle": 5,
+  "parent": "E201",
+  "hypothesis": "Controlled augmentation: random time stretch of each training beat by a factor in [0.9, 1.1] about the fiducial (all channels alike) simulates between-patient QRS width/heart-rate differences, improving patient independence.",
+  "inputs": {
+    "channels": [
+      "beat",
+      "template_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  },
+  "training": {
+    "augmentation": {
+      "time_stretch": 0.1
+    }
+  }
+}

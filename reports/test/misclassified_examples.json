@@ -1,0 +1,194 @@
+[
+  {
+    "record": "214",
+    "sample": 460615,
+    "reference": "N",
+    "predicted": "F",
+    "reference_symbol": "L",
+    "score_of_predicted": 0.6465647220611572
+  },
+  {
+    "record": "233",
+    "sample": 16022,
+    "reference": "N",
+    "predicted": "F",
+    "reference_symbol": "N",
+    "score_of_predicted": 0.8135006427764893
+  },
+  {
+    "record": "233",
+    "sample": 282003,
+    "reference": "N",
+    "predicted": "F",
+    "reference_symbol": "N",
+    "score_of_predicted": 0.9375636577606201
+  },
+  {
+    "record": "234",
+    "sample": 169183,
+    "reference": "N",
+    "predicted": "F",
+    "reference_symbol": "N",
+    "score_of_predicted": 0.5367454886436462
+  },
+  {
+    "record": "100",
+    "sample": 139719,
+    "reference": "N",
+    "predicted": "S",
+    "reference_symbol": "N",
+    "score_of_predicted": 0.5480960011482239
+  },
+  {
+    "record": "111",
+    "sample": 233640,
+    "reference": "N",
+    "predicted": "S",
+    "reference_symbol": "L",
+    "score_of_predicted": 0.7378847599029541
+  },
+  {
+    "record": "222",
+    "sample": 196974,
+    "reference": "N",
+    "predicted": "S",
+    "reference_symbol": "N",
+    "score_of_predicted": 0.9857752323150635
+  },
+  {
+    "record": "222",
+    "sample": 494044,
+    "reference": "N",
+    "predicted": "S",
+    "reference_symbol": "N",
+    "score_of_predicted": 0.7417746186256409
+  },
+  {
+    "record": "232",
+    "sample": 392869,
+    "reference": "S",
+    "predicted": "N",
+    "reference_symbol": "A",
+    "score_of_predicted": 0.8323149681091309
+  },
+  {
+    "record": "232",
+    "sample": 450038,
+    "reference": "S",
+    "predicted": "N",
+    "reference_symbol": "A",
+    "score_of_predicted": 0.8390963077545166
+  },
+  {
+    "record": "232",
+    "sample": 514736,
+    "reference": "S",
+    "predicted": "N",
+    "reference_symbol": "A",
+    "score_of_predicted": 0.5469083189964294
+  },
+  {
+    "record": "234",
+    "sample": 307339,
+    "reference": "S",
+    "predicted": "N",
+    "reference_symbol": "J",
+    "score_of_predicted": 0.7448546290397644
+  },
+  {
+    "record": "105",
+    "sample": 408266,
+    "reference": "N",
+    "predicted": "V",
+    "reference_symbol": "N",
+    "score_of_predicted": 0.5242520570755005
+  },
+  {
+    "record": "210",
+    "sample": 345775,
+    "reference": "N",
+    "predicted": "V",
+    "reference_symbol": "N",
+    "score_of_predicted": 0.7887377142906189
+  },
+  {
+    "record": "214",
+    "sample": 307939,
+    "reference": "N",
+    "predicted": "V",
+    "reference_symbol": "L",
+    "score_of_predicted": 0.8170154690742493
+  },
+  {
+    "record": "214",
+    "sample": 413396,
+    "reference": "N",
+    "predicted": "V",
+    "reference_symbol": "L",
+    "score_of_predicted": 0.5196051001548767
+  },
+  {
+    "record": "213",
+    "sample": 72748,
+    "reference": "F",
+    "predicted": "N",
+    "reference_symbol": "F",
+    "score_of_predicted": 0.922272801399231
+  },
+  {
+    "record": "213",
+    "sample": 408217,
+    "reference": "F",
+    "predicted": "N",
+    "reference_symbol": "F",
+    "score_of_predicted": 0.9675612449645996
+  },
+  {
+    "record": "213",
+    "sample": 421507,
+    "reference": "F",
+    "predicted": "N",
+    "reference_symbol": "F",
+    "score_of_predicted": 0.9075767993927002
+  },
+  {
+    "record": "213",
+    "sample": 503539,
+    "reference": "F",
+    "predicted": "N",
+    "reference_symbol": "F",
+    "score_of_predicted": 0.9800902605056763
+  },
+  {
+    "record": "213",
+    "sample": 43362,
+    "reference": "F",
+    "predicted": "V",
+    "reference_symbol": "F",
+    "score_of_predicted": 0.5266515016555786
+  },
+  {
+    "record": "213",
+    "sample": 190456,
+    "reference": "F",
+    "predicted": "V",
+    "reference_symbol": "F",
+    "score_of_predicted": 0.897038996219635
+  },
+  {
+    "record": "213",
+    "sample": 327506,
+    "reference": "F",
+    "predicted": "V",
+    "reference_symbol": "F",
+    "score_of_predicted": 0.8989583253860474
+  },
+  {
+    "record": "213",
+    "sample": 380307,
+    "reference": "F",
+    "predicted": "V",
+    "reference_symbol": "F",
+    "score_of_predicted": 0.9996238946914673
+  }
+]

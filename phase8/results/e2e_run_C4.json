@@ -1,0 +1,56 @@
+{
+ "CLEAN": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52841,
+   "FP": 407,
+   "FN": 270
+  },
+  "minutes": 1.5
+ },
+ "BW": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52831,
+   "FP": 430,
+   "FN": 280
+  },
+  "minutes": 5.7
+ },
+ "MAINS": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52843,
+   "FP": 418,
+   "FN": 268
+  },
+  "minutes": 7.4
+ },
+ "EMG": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52826,
+   "FP": 476,
+   "FN": 285
+  },
+  "minutes": 2.2
+ },
+ "MOTION": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 52138,
+   "FP": 3343,
+   "FN": 973
+  },
+  "minutes": 10.5
+ },
+ "LEADOFF": {
+  "hours": 11.519360339506173,
+  "detector_on_eval_beats": {
+   "TP": 48477,
+   "FP": 400,
+   "FN": 4634
+  },
+  "minutes": 3.1
+ }
+}

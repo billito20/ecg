@@ -1,0 +1,45 @@
+{
+  "cycle": 2,
+  "parent": "P6-T2",
+  "hypothesis": "Combination of the two promoted changes: quarantine template (P6-T2) + patient-capped F weighting (P6-F1). Single change relative to P6-T2: the F cap.",
+  "template_v3": {
+    "history_beats": 20,
+    "correlation_threshold": 0.95,
+    "rr_gate_current": [
+      0.88,
+      1.15
+    ],
+    "rr_gate_previous": [
+      0.85,
+      1.2
+    ],
+    "bootstrap_candidates": 8,
+    "bootstrap_min": 5,
+    "reset_after_rejections": 50,
+    "stale_limit": 30,
+    "min_consistency": 0.9,
+    "quarantine": {
+      "post_gate": [
+        0.85,
+        1.2
+      ],
+      "next_corr": 0.9
+    }
+  },
+  "inputs": {
+    "channels": [
+      "diff_v3"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v3",
+      "rr_v2"
+    ]
+  },
+  "training": {
+    "class_patient_cap": {
+      "F": 0.5
+    }
+  }
+}

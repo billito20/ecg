@@ -1,0 +1,122 @@
+{
+  "policy": "Deterministic greedy: subjects sorted by descending S+V+F beat count (ties by ID) are assigned to the fold with the fewest subjects, then the smallest summed class share; at most ceil(22/5) subjects per fold.",
+  "folds": [
+    [
+      "subject_114",
+      "subject_118",
+      "subject_208",
+      "subject_230"
+    ],
+    [
+      "subject_109",
+      "subject_115",
+      "subject_116",
+      "subject_215",
+      "subject_223"
+    ],
+    [
+      "subject_106",
+      "subject_108",
+      "subject_122",
+      "subject_207",
+      "subject_220"
+    ],
+    [
+      "subject_112",
+      "subject_124",
+      "subject_203",
+      "subject_209"
+    ],
+    [
+      "subject_101",
+      "subject_119",
+      "subject_201_202",
+      "subject_205"
+    ]
+  ],
+  "fold_summary": [
+    {
+      "subjects": [
+        "subject_114",
+        "subject_118",
+        "subject_208",
+        "subject_230"
+      ],
+      "beats": 9360,
+      "support": {
+        "N": 7820,
+        "S": 110,
+        "V": 1052,
+        "F": 376,
+        "Q": 2
+      }
+    },
+    {
+      "subjects": [
+        "subject_109",
+        "subject_115",
+        "subject_116",
+        "subject_215",
+        "subject_223"
+      ],
+      "beats": 12855,
+      "support": {
+        "N": 11977,
+        "S": 77,
+        "V": 784,
+        "F": 17,
+        "Q": 0
+      }
+    },
+    {
+      "subjects": [
+        "subject_106",
+        "subject_108",
+        "subject_122",
+        "subject_207",
+        "subject_220"
+      ],
+      "beats": 10164,
+      "support": {
+        "N": 9211,
+        "S": 204,
+        "V": 747,
+        "F": 2,
+        "Q": 0
+      }
+    },
+    {
+      "subjects": [
+        "subject_112",
+        "subject_124",
+        "subject_203",
+        "subject_209"
+      ],
+      "beats": 10135,
+      "support": {
+        "N": 9215,
+        "S": 418,
+        "V": 492,
+        "F": 6,
+        "Q": 4
+      }
+    },
+    {
+      "subjects": [
+        "subject_101",
+        "subject_119",
+        "subject_201_202",
+        "subject_205"
+      ],
+      "beats": 10597,
+      "support": {
+        "N": 9660,
+        "S": 189,
+        "V": 732,
+        "F": 14,
+        "Q": 2
+      }
+    }
+  ],
+  "note": "Development subjects only; test subjects are not included."
+}

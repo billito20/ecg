@@ -1,0 +1,23 @@
+{
+ "unchanged": true,
+ "diff": {
+  "hashed": {
+   "changed": [],
+   "removed": [],
+   "added": []
+  },
+  "metadata_only": {
+   "changed": [],
+   "removed": [],
+   "added": []
+  }
+ },
+ "summary_now": {
+  "hashed_files": 1476,
+  "metadata_only_paths": 332,
+  "dev_raw_all_match_official": true,
+  "frozen_E602_all_match": true,
+  "frozen_E602_checked": 9,
+  "phase6_caches_all_match": true
+ }
+}

@@ -1,0 +1,176 @@
+{
+  "model": "baseline",
+  "C": 0.1,
+  "grid": [
+    {
+      "C": 0.01,
+      "validation_macro_f1": 0.3289432908867539,
+      "validation_balanced_accuracy": 0.3689290755974587,
+      "fit_seconds": 1.46,
+      "iterations": 74,
+      "converged": true
+    },
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.34985040882535157,
+      "validation_balanced_accuracy": 0.35138758503846046,
+      "fit_seconds": 2.29,
+      "iterations": 112,
+      "converged": true
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 0.34629285220244693,
+      "validation_balanced_accuracy": 0.34857214762533517,
+      "fit_seconds": 3.57,
+      "iterations": 180,
+      "converged": true
+    }
+  ],
+  "metrics": {
+    "n_beats": 10753,
+    "classes": [
+      "N",
+      "S",
+      "V",
+      "F",
+      "Q"
+    ],
+    "classes_present": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "classes_missing": [
+      "Q"
+    ],
+    "insufficient_support_classes": [
+      "F"
+    ],
+    "macro_f1": 0.34985040882535157,
+    "macro_f1_all_classes_zero_filled": 0.27988032706028126,
+    "balanced_accuracy": 0.35138758503846046,
+    "accuracy": 0.7314237887101274,
+    "per_class": {
+      "N": {
+        "support": 9710,
+        "predicted": 7654,
+        "precision": 0.9642017245884504,
+        "recall": 0.7600411946446962,
+        "f1": 0.8500345542501727,
+        "notes": []
+      },
+      "S": {
+        "support": 198,
+        "predicted": 727,
+        "precision": 0.017881705639614855,
+        "recall": 0.06565656565656566,
+        "f1": 0.028108108108108106,
+        "notes": []
+      },
+      "V": {
+        "support": 814,
+        "predicted": 997,
+        "precision": 0.47342026078234706,
+        "recall": 0.5798525798525799,
+        "f1": 0.5212589729431254,
+        "notes": []
+      },
+      "F": {
+        "support": 31,
+        "predicted": 1346,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "notes": [
+          "insufficient support (<50): estimate unreliable"
+        ]
+      },
+      "Q": {
+        "support": 0,
+        "predicted": 29,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "notes": [
+          "no reference beats: recall and F1 undefined"
+        ]
+      }
+    },
+    "confusion_matrix": [
+      [
+        7380,
+        576,
+        409,
+        1323,
+        22
+      ],
+      [
+        76,
+        13,
+        108,
+        1,
+        0
+      ],
+      [
+        176,
+        138,
+        472,
+        22,
+        6
+      ],
+      [
+        22,
+        0,
+        8,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_matrix_row_normalized": [
+      [
+        0.7600411946446962,
+        0.05932028836251287,
+        0.042121524201853756,
+        0.13625128733264674,
+        0.0022657054582904223
+      ],
+      [
+        0.3838383838383838,
+        0.06565656565656566,
+        0.5454545454545454,
+        0.005050505050505051,
+        0.0
+      ],
+      [
+        0.21621621621621623,
+        0.16953316953316952,
+        0.5798525798525799,
+        0.02702702702702703,
+        0.007371007371007371
+      ],
+      [
+        0.7096774193548387,
+        0.0,
+        0.25806451612903225,
+        0.0,
+        0.03225806451612903
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  }
+}

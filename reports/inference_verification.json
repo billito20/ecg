@@ -1,0 +1,33 @@
+{
+  "baseline": {
+    "beats": 10753,
+    "max_abs_score_difference": 0.0,
+    "argmax_agreement": 1.0,
+    "passed": true,
+    "fresh_process_stdout": "model=logistic_regression beats=10753 predicted counts={'N': 7654, 'S': 727, 'V': 997, 'F': 1346, 'Q': 29} (scores uncalibrated)"
+  },
+  "cnn": {
+    "beats": 10753,
+    "max_abs_score_difference": 1.7881393432617188e-07,
+    "argmax_agreement": 1.0,
+    "passed": true,
+    "fresh_process_stdout": "model=cnn beats=10753 predicted counts={'N': 7597, 'S': 205, 'V': 1813, 'F': 1096, 'Q': 42} (scores uncalibrated)"
+  },
+  "selected": {
+    "beats": 10753,
+    "max_abs_score_difference": 1.7881393432617188e-07,
+    "argmax_agreement": 1.0,
+    "passed": true,
+    "fresh_process_stdout": "model=cnn beats=10753 predicted counts={'N': 7597, 'S': 205, 'V': 1813, 'F': 1096, 'Q': 42} (scores uncalibrated)"
+  },
+  "invalid_input_rejection": {
+    "wrong_window_length": "rejected: windows_mv must have shape (n, 256); got (2, 200). For one beat use windows.reshape(1, -1).",
+    "one_dimensional_beat": "rejected: windows_mv must have shape (n, 256); got (256,). For one beat use windows.reshape(1, -1).",
+    "timing_wrong_shape": "rejected: timing must have shape (2, 4) [pre_rr, post_rr, local_rr, avg_rr]; got (2, 3)",
+    "nan_in_window": "rejected: windows_mv contains NaN or infinite values",
+    "inf_in_timing": "rejected: timing contains NaN or infinite values",
+    "non_positive_rr": "rejected: RR timing values must be positive seconds",
+    "empty_batch": "rejected: No beats supplied"
+  },
+  "all_passed": true
+}

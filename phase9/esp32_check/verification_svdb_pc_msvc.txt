@@ -1,0 +1,9 @@
+SVDB-derived vectors: 600 detected beats (30 from each of the 20 selected records, ECG1, gain-adapted P6-T2 inputs); RR path: record 892 (2837 detected beats). The harness prints a hard-coded "record 209" label; it is replaced below by the actual SVDB record.
+P6-T2 member 0: 600 beats, max|dp| 3.87e-07, argmax agreement 1.0000
+P6-T2 member 1: 600 beats, max|dp| 4.77e-07, argmax agreement 1.0000
+P6-T2 member 2: 600 beats, max|dp| 5.66e-07, argmax agreement 1.0000
+RR features (SVDB record 892, 2837 beats): max relative |d| 2.08e-07
+RR-only member 0: max|dp| 2.98e-07, argmax agreement 1.0000
+RR-only member 1: max|dp| 2.68e-07, argmax agreement 1.0000
+RR-only member 2: max|dp| 2.98e-07, argmax agreement 1.0000
+VERIFICATION PASSED

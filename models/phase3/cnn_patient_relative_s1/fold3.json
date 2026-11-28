@@ -1,0 +1,135 @@
+{
+  "fold": 3,
+  "spec": {
+    "mode": "waveform+rr",
+    "patient_relative": true,
+    "variant": "patient_relative",
+    "model": "cnn",
+    "seed": 1
+  },
+  "preprocess": {
+    "fs": 360,
+    "lead": "MLII",
+    "filter": {
+      "type": "butterworth_bandpass",
+      "low_hz": 0.5,
+      "high_hz": 40.0,
+      "order": 2,
+      "zero_phase": true,
+      "note": "Applied to the whole record with scipy.signal.sosfiltfilt (non-causal, offline). Fixed design, nothing learned from data."
+    },
+    "window": {
+      "pre_samples": 90,
+      "post_samples": 166,
+      "note": "Window = [beat-90, beat+166) samples = [-250 ms, +461 ms), 256 samples at 360 Hz, centred on the reference annotation sample."
+    },
+    "normalization": "Per-beat z-score of the filtered window (mean/std of that window only, std floor 1e-3 mV, clipped to [-10, 10]). Parameter-free, so no leakage.",
+    "rr": {
+      "local_beats": 10,
+      "average_seconds": 300,
+      "use_post_rr": true,
+      "note": "pre_rr, post_rr, local_rr (mean of last 10 pre-RR incl. current), avg_rr (mean pre-RR within preceding 300 s). post_rr needs the NEXT beat: decision latency = max(post_rr, window post 461 ms)."
+    },
+    "invalid_samples": "Non-finite samples are linearly interpolated before filtering; any beat whose window touches an originally non-finite sample is excluded and counted.",
+    "boundary": "Beats whose window crosses the record start/end, or without a previous AND next beat (RR undefined), are excluded and counted."
+  },
+  "input_names": [
+    "pre_rr",
+    "local_rr",
+    "avg_rr",
+    "pre_over_local",
+    "pre_over_avg",
+    "post_rr",
+    "post_over_local",
+    "post_over_pre",
+    "peak_to_peak_mv",
+    "center_amplitude_mv",
+    "pr_corr",
+    "pr_rms_diff",
+    "pr_qrs_max_abs_diff",
+    "pr_p_region_abs_diff",
+    "pr_t_region_abs_diff",
+    "pr_ptp_ratio",
+    "pr_qrs_width_ratio",
+    "pr_template_ready"
+  ],
+  "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "patient_relative": true,
+  "architecture": {
+    "channels": [
+      16,
+      32,
+      64
+    ],
+    "kernel_sizes": [
+      7,
+      5,
+      5
+    ],
+    "dropout": 0.3,
+    "hidden": 64,
+    "use_side_features": true,
+    "pooled_length": 8,
+    "use_waveform": true,
+    "in_channels": 2
+  },
+  "side_mean": [
+    0.7560151219367981,
+    0.7560529112815857,
+    0.7592014074325562,
+    0.9998348355293274,
+    0.9977862238883972,
+    0.7560315132141113,
+    1.0024079084396362,
+    1.0315502882003784,
+    2.088002920150757,
+    1.4552026987075806,
+    0.8979252576828003,
+    0.2829519212245941,
+    0.90016108751297,
+    0.1187390387058258,
+    0.19587944447994232,
+    1.017844557762146,
+    1.068806529045105,
+    0.9932008981704712
+  ],
+  "side_std": [
+    0.2087937742471695,
+    0.17532727122306824,
+    0.1694318652153015,
+    0.1486714482307434,
+    0.17497853934764862,
+    0.20884212851524353,
+    0.1694369614124298,
+    0.2951710820198059,
+    0.732883632183075,
+    0.7047796249389648,
+    0.2549554407596588,
+    0.34793907403945923,
+    1.2027204036712646,
+    0.12643548846244812,
+    0.23389549553394318,
+    0.19317886233329773,
+    0.4708960950374603,
+    0.0821746364235878
+  ]
+}

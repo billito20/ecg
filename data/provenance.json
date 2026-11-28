@@ -1,0 +1,15 @@
+{
+  "dataset": "MIT-BIH Arrhythmia Database",
+  "version": "1.0.0",
+  "source": "https://physionet.org/content/mitdb/1.0.0/",
+  "files_url": "https://physionet.org/files/mitdb/1.0.0/",
+  "doi": "10.13026/C2F305",
+  "license": "Open Data Commons Attribution License v1.0",
+  "download_tool": "wfdb 4.3.1 (wfdb.dl_database), integrity checked against the official SHA256SUMS.txt",
+  "citations": [
+    "Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database. IEEE Eng Med Biol 20(3):45-50 (May-June 2001). (PMID: 11446209)",
+    "Goldberger AL, Amaral LAN, Glass L, Hausdorff JM, Ivanov PCh, Mark RG, Mietus JE, Moody GB, Peng C-K, Stanley HE. PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals. Circulation 101(23):e215-e220 (2000).",
+    "Moody GB, Mark RG. MIT-BIH Arrhythmia Database (version 1.0.0). PhysioNet (2005). https://doi.org/10.13026/C2F305"
+  ],
+  "label_mapping_citation": "de Chazal P, O'Dwyer M, Reilly RB. Automatic classification of heartbeats using ECG morphology and heartbeat interval features. IEEE Trans Biomed Eng 51(7):1196-1206 (2004). doi:10.1109/TBME.2004.827359"
+}

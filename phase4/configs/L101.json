@@ -1,0 +1,20 @@
+{
+  "cycle": 1,
+  "parent": "R-LR-C1",
+  "hypothesis": "Logistic-regression counterpart of E103 (template v1 + rr_v2).",
+  "model": {
+    "type": "logreg"
+  },
+  "inputs": {
+    "channels": [
+      "beat",
+      "template_v1"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v1",
+      "rr_v2"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+experiment,seed_group,note,N->N,N->S,N->V,N->F,N->Q,S->N,S->S,S->V,S->F,S->Q,V->N,V->S,V->V,V->F,V->Q,F->N,F->S,F->V,F->F,F->Q,Q->N,Q->S,Q->V,Q->F,Q->Q
+P6-T2 (reference),selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",128739,5687,5468,3708,47,623,1690,629,52,0,323,772,9986,340,0,121,87,928,106,3,9,2,7,6,0
+P6-T2 (reference),confirmation,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",129827,4564,6293,2777,188,689,1582,653,70,0,374,1112,9726,209,0,144,31,987,82,1,9,1,10,4,0
+P7-H0,selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",117631,7099,14232,4491,196,662,1356,948,28,0,854,393,10008,164,2,732,3,469,41,0,13,0,10,1,0
+P7-H0,confirmation,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",119855,6098,11917,5682,97,757,1266,942,29,0,545,759,9996,119,2,687,5,515,37,1,12,2,5,5,0
+P7-SW,selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",130243,6226,4323,2781,76,657,1712,572,53,0,535,696,9924,266,0,380,89,667,106,3,7,2,9,6,0
+P7-SW,confirmation,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",131279,5085,4911,2167,207,733,1577,613,71,0,486,804,9985,146,0,381,33,748,82,1,6,3,10,5,0
+P7-D1,selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",128490,5613,5484,4002,60,634,1775,524,61,0,339,765,10057,260,0,151,51,921,120,2,8,1,9,6,0
+P7-C2,selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",124183,6117,6413,6926,10,349,1378,1029,238,0,584,2440,8177,220,0,422,14,775,34,0,8,0,7,9,0
+P7-L1,selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",122971,5564,14310,759,45,382,1459,1142,11,0,664,1369,9344,43,1,145,7,1061,32,0,14,0,10,0,0
+P7-L1,confirmation,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",123011,3740,16333,504,61,474,1353,1121,46,0,658,2005,8462,296,0,119,7,1093,26,0,14,0,10,0,0
+P7-L2 inv,selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",125705,8000,9130,810,4,582,1961,451,0,0,497,899,9830,193,2,243,26,664,312,0,11,1,9,3,0
+P7-L2 inv,confirmation,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",126569,6394,10137,512,37,703,1839,451,1,0,516,1120,9609,172,4,214,21,756,253,1,10,1,9,4,0
+P7-L2 x0.5,selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",130939,5829,5496,1331,54,611,1754,603,26,0,521,1309,9470,120,1,234,117,795,96,3,9,2,7,6,0
+P7-L2 x0.5,confirmation,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",132060,4476,6192,718,203,696,1643,623,32,0,522,1810,9013,76,0,246,41,861,96,1,10,1,9,4,0
+P7-L2 x2,selection,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",113095,4859,5779,19882,34,665,1543,657,129,0,230,371,9813,1007,0,72,66,988,116,3,7,2,9,6,0
+P7-L2 x2,confirmation,"rows = reference N,S,V,F,Q; columns = predicted; summed over the seeds",114896,4234,6675,17706,138,709,1442,692,151,0,266,492,9849,814,0,91,15,1057,81,1,7,0,13,4,0

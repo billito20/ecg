@@ -1,0 +1,255 @@
+{
+ "rule": "eligible records ranked by mapped S+V reference beats (desc), ties by record number; top 20 (PREREGISTRATION.md)",
+ "random_seed": "none (deterministic); bootstrap seed 20261118",
+ "records_total": 78,
+ "eligible": 65,
+ "selected": [
+  "892",
+  "854",
+  "881",
+  "870",
+  "868",
+  "860",
+  "822",
+  "869",
+  "821",
+  "866",
+  "861",
+  "879",
+  "863",
+  "859",
+  "855",
+  "891",
+  "885",
+  "823",
+  "880",
+  "841"
+ ],
+ "ranked_eligible": [
+  "892",
+  "854",
+  "881",
+  "870",
+  "868",
+  "860",
+  "822",
+  "869",
+  "821",
+  "866",
+  "861",
+  "879",
+  "863",
+  "859",
+  "855",
+  "891",
+  "885",
+  "823",
+  "880",
+  "841",
+  "893",
+  "801",
+  "852",
+  "878",
+  "889",
+  "867",
+  "805",
+  "824",
+  "820",
+  "804",
+  "842",
+  "828",
+  "864",
+  "825",
+  "803",
+  "876",
+  "894",
+  "809",
+  "853",
+  "847",
+  "802",
+  "812",
+  "872",
+  "826",
+  "829",
+  "849",
+  "806",
+  "810",
+  "844",
+  "845",
+  "886",
+  "883",
+  "882",
+  "840",
+  "873",
+  "800",
+  "848",
+  "807",
+  "811",
+  "808",
+  "846",
+  "871",
+  "827",
+  "858",
+  "850"
+ ],
+ "excluded": {
+  "843": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "851": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "856": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "857": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "862": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "865": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "874": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "875": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "877": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "884": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "887": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "888": [
+   "duplicate / overlap / same-subject flag"
+  ],
+  "890": [
+   "duplicate / overlap / same-subject flag"
+  ]
+ },
+ "duplicate_flags_svdb": [
+  [
+   "overlapping RR excerpt",
+   "801",
+   "857"
+  ],
+  [
+   "overlapping RR excerpt",
+   "801",
+   "862"
+  ],
+  [
+   "overlapping RR excerpt",
+   "801",
+   "874"
+  ],
+  [
+   "overlapping RR excerpt",
+   "806",
+   "856"
+  ],
+  [
+   "overlapping RR excerpt",
+   "809",
+   "888"
+  ],
+  [
+   "overlapping RR excerpt",
+   "823",
+   "843"
+  ],
+  [
+   "overlapping RR excerpt",
+   "823",
+   "851"
+  ],
+  [
+   "overlapping RR excerpt",
+   "823",
+   "856"
+  ],
+  [
+   "overlapping RR excerpt",
+   "825",
+   "843"
+  ],
+  [
+   "overlapping RR excerpt",
+   "825",
+   "856"
+  ],
+  [
+   "possible same subject (corr 0.9985/0.9995)",
+   "829",
+   "877"
+  ],
+  [
+   "overlapping RR excerpt",
+   "843",
+   "856"
+  ],
+  [
+   "overlapping RR excerpt",
+   "848",
+   "865"
+  ],
+  [
+   "overlapping RR excerpt",
+   "856",
+   "884"
+  ],
+  [
+   "overlapping RR excerpt",
+   "856",
+   "887"
+  ],
+  [
+   "overlapping RR excerpt",
+   "857",
+   "862"
+  ],
+  [
+   "overlapping RR excerpt",
+   "857",
+   "888"
+  ],
+  [
+   "overlapping RR excerpt",
+   "858",
+   "874"
+  ],
+  [
+   "overlapping RR excerpt",
+   "874",
+   "875"
+  ],
+  [
+   "overlapping RR excerpt",
+   "875",
+   "890"
+  ]
+ ],
+ "overlap_flags_vs_mitbih_development": [],
+ "mitbih_test_records_screened": false,
+ "class_totals_all_records": {
+  "N": 162339,
+  "S": 12198,
+  "V": 9943,
+  "F": 23,
+  "Q": 79
+ },
+ "class_totals_selected": {
+  "N": 40241,
+  "S": 7021,
+  "V": 5794,
+  "F": 0,
+  "Q": 27
+ },
+ "subject_identity": "not documented by PhysioNet (no header comments, no demographics): independence NOT verified"
+}

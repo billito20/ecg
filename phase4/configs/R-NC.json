@@ -1,0 +1,13 @@
+{
+  "cycle": 0,
+  "parent": null,
+  "hypothesis": "Reference: Phase-3 original non-causal CNN (zero-phase filter, +461 ms window, post-RR). Must reproduce Phase 3 cnn_original_s* exactly.",
+  "data": {
+    "filter": "zero_phase",
+    "post_samples": 166,
+    "use_post_rr": true
+  },
+  "inputs": {
+    "legacy_phase3": true
+  }
+}

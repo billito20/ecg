@@ -1,0 +1,18 @@
+{
+  "database": "incartdb",
+  "version": "1.0.0",
+  "base_url": "https://physionet.org/files/incartdb/1.0.0/",
+  "landing_page": "https://physionet.org/content/incartdb/1.0.0/",
+  "license": "Open Data Commons Attribution License v1.0 (confirmed on the PhysioNet landing page)",
+  "raw_dir": "data/external/incart/raw",
+  "expected_record_count": 75,
+  "expected_fs": 257,
+  "expected_samples": 462600,
+  "expected_channels": 12,
+  "lead": "II",
+  "paced_records": [],
+  "shared_subjects": {},
+  "role": "EXTERNAL EVALUATION ONLY. Never used for training, feature selection, hyper-parameter tuning or model selection.",
+  "doi": "10.13026/C2V88N",
+  "annotation_note": "Beat annotations were produced automatically and corrected manually; locations are placed in the middle of the QRS from all 12 leads and were NOT manually corrected (README). MIT-BIH annotations mark the R peak. A fiducial-alignment policy must be fixed before any external evaluation."
+}

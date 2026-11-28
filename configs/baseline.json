@@ -1,0 +1,10 @@
+{
+  "model": "logistic_regression",
+  "C_grid": [0.01, 0.1, 1.0],
+  "max_iter": 3000,
+  "class_weight": "balanced_capped",
+  "max_class_weight": 10.0,
+  "morphology_points": 32,
+  "seed": 42,
+  "note": "Multinomial logistic regression on standardized hand-crafted features. C chosen by validation macro F1 (classes with support only). StandardScaler fit on training beats only."
+}

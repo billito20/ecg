@@ -1,0 +1,55 @@
+[lr_patient_relative] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[lr_patient_relative] fold 1: macro F1 0.3245 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.40559456369615526
+[lr_patient_relative] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[lr_patient_relative] fold 2: macro F1 0.3893 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.5017036683492153
+[lr_patient_relative] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[lr_patient_relative] fold 3: macro F1 0.3393 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.45235566694224083
+[lr_patient_relative] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[lr_patient_relative] fold 4: macro F1 0.3484 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.57892568667378
+[lr_patient_relative] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[lr_patient_relative] fold 5: macro F1 0.4065 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.6552046842398541
+[lr_patient_relative] pooled OOF macro F1 0.3258; supported-class macro F1 0.4072; fold macro F1 0.3616 ± 0.0348; 40.1 s
+[lr_window350] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[lr_window350] fold 1: macro F1 0.3730 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.46622801939621966
+[lr_window350] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[lr_window350] fold 2: macro F1 0.3529 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.46506437051472554
+[lr_window350] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[lr_window350] fold 3: macro F1 0.3313 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.44169227789938986
+[lr_window350] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[lr_window350] fold 4: macro F1 0.4211 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.7018373931690028
+[lr_window350] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[lr_window350] fold 5: macro F1 0.3517 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5770815547439005
+[lr_window350] pooled OOF macro F1 0.3187; supported-class macro F1 0.3983; fold macro F1 0.3660 ± 0.0342; 25.3 s
+[lr_window350_no_post_rr] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[lr_window350_no_post_rr] fold 1: macro F1 0.3620 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.45247677113285945
+[lr_window350_no_post_rr] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[lr_window350_no_post_rr] fold 2: macro F1 0.3053 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.40260225757146645
+[lr_window350_no_post_rr] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[lr_window350_no_post_rr] fold 3: macro F1 0.3231 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.43079023843850406
+[lr_window350_no_post_rr] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[lr_window350_no_post_rr] fold 4: macro F1 0.4141 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.6901122674070975
+[lr_window350_no_post_rr] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[lr_window350_no_post_rr] fold 5: macro F1 0.3493 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.574947435002925
+[lr_window350_no_post_rr] pooled OOF macro F1 0.3044; supported-class macro F1 0.3805; fold macro F1 0.3507 ± 0.0417; 22.6 s
+[lr_causal] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[lr_causal] fold 1: macro F1 0.4274 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5342968844042246
+[lr_causal] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[lr_causal] fold 2: macro F1 0.2791 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.3680021600861314
+[lr_causal] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[lr_causal] fold 3: macro F1 0.3244 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.43256309384226704
+[lr_causal] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[lr_causal] fold 4: macro F1 0.4244 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.7072879098036697
+[lr_causal] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[lr_causal] fold 5: macro F1 0.3428 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5689012008079848
+[lr_causal] pooled OOF macro F1 0.3140; supported-class macro F1 0.3925; fold macro F1 0.3596 ± 0.0648; 22.9 s
+[lr_causal_patient_relative] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[lr_causal_patient_relative] fold 1: macro F1 0.3855 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.48189107727465225
+[lr_causal_patient_relative] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[lr_causal_patient_relative] fold 2: macro F1 0.4011 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.5121040397275474
+[lr_causal_patient_relative] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[lr_causal_patient_relative] fold 3: macro F1 0.3693 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.4924469939134369
+[lr_causal_patient_relative] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[lr_causal_patient_relative] fold 4: macro F1 0.3220 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.536599408239344
+[lr_causal_patient_relative] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[lr_causal_patient_relative] fold 5: macro F1 0.4462 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.6919237338683963
+[lr_causal_patient_relative] pooled OOF macro F1 0.3423; supported-class macro F1 0.4279; fold macro F1 0.3848 ± 0.0453; 24.3 s

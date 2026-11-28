@@ -1,0 +1,35 @@
+{
+  "S_after_S_share": {
+    "incart": 0.04849412965798877,
+    "incart_S_beats": 1959,
+    "mitbih_development": 0.467935871743487,
+    "development_S_beats": 998
+  },
+  "incart_S_by_patient_top": [
+    [
+      "15",
+      1126
+    ],
+    [
+      "10",
+      407
+    ],
+    [
+      "30",
+      161
+    ],
+    [
+      "3",
+      113
+    ],
+    [
+      "31",
+      40
+    ],
+    [
+      "24",
+      28
+    ]
+  ],
+  "incart_S_recall_excluding_largest_patient": 0.865546218487395
+}

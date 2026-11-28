@@ -1,0 +1,19 @@
+{
+ "name": "FB-RR Phase 8 system",
+ "status": "research prototype; experimental (Phase-7 V-protection gate not met); not a medical device",
+ "model_weights": "phase7/final/FB-RR (unchanged; rollback baseline)",
+ "phase7_manifest_sha256": "57e4afc894a411cb20f9a9587ce2313cda1736c0e247410f4994cd9d18192eaf",
+ "adopted_output_policies": {
+  "C3_unsupported": "F or Q output -> \"uncertain\" (never an alarm; stays in every denominator)",
+  "quality_rule": "flat line (std < 0.02 mV over 1 s), saturation (>= 20 equal extreme samples) or window ptp > 8 mV within [beat - 2 s, beat + 350 ms] -> \"unreliable\"; plus AD8232 lead-off pins when streamed"
+ },
+ "pipeline": "causal 0.5-40 Hz filter -> Pan-Tompkins-style causal QRS detector (src/ecgml/p8qrs.py) -> RR features -> quarantine template -> FB-RR + gain clamp -> policies",
+ "experimental_not_promoted": {
+  "C1 GATE-AVG": "per-patient gate failed (124 V 0.98 -> 0.58)",
+  "C4 NOISE-AUG": "V protection failed (V recall -0.025; 215 V -0.51)"
+ },
+ "evidence": [
+  "phase8/reports/PHASE8_VALIDATION_REPORT.md",
+  "phase8/results/PHASE8_LEADERBOARD.csv"
+ ]
+}

@@ -1,0 +1,205 @@
+{
+  "strategy": "Inter-patient DS1/DS2 division of de Chazal et al. (2004), corrected for the 201/202 subject leak, with a patient-level validation subset carved from the development side.",
+  "leak_correction": {
+    "move_to_development": [
+      "202"
+    ],
+    "reason": "202 (DS2) and 201 (DS1) are the same subject; 202 is moved to the development side so the held-out test set shares no subject with training/validation."
+  },
+  "excluded_records": {
+    "102": "paced record (excluded from the whole experiment)",
+    "104": "paced record (excluded from the whole experiment)",
+    "107": "paced record (excluded from the whole experiment)",
+    "217": "paced record (excluded from the whole experiment)"
+  },
+  "partitions": {
+    "train": {
+      "records": [
+        "101",
+        "106",
+        "109",
+        "112",
+        "115",
+        "116",
+        "118",
+        "119",
+        "122",
+        "124",
+        "201",
+        "202",
+        "203",
+        "208",
+        "209",
+        "215",
+        "220",
+        "230"
+      ],
+      "subjects": [
+        "subject_101",
+        "subject_106",
+        "subject_109",
+        "subject_112",
+        "subject_115",
+        "subject_116",
+        "subject_118",
+        "subject_119",
+        "subject_122",
+        "subject_124",
+        "subject_201_202",
+        "subject_203",
+        "subject_208",
+        "subject_209",
+        "subject_215",
+        "subject_220",
+        "subject_230"
+      ],
+      "record_to_subject": {
+        "101": "subject_101",
+        "106": "subject_106",
+        "109": "subject_109",
+        "112": "subject_112",
+        "115": "subject_115",
+        "116": "subject_116",
+        "118": "subject_118",
+        "119": "subject_119",
+        "122": "subject_122",
+        "124": "subject_124",
+        "201": "subject_201_202",
+        "202": "subject_201_202",
+        "203": "subject_203",
+        "208": "subject_208",
+        "209": "subject_209",
+        "215": "subject_215",
+        "220": "subject_220",
+        "230": "subject_230"
+      }
+    },
+    "validation": {
+      "records": [
+        "108",
+        "114",
+        "205",
+        "207",
+        "223"
+      ],
+      "subjects": [
+        "subject_108",
+        "subject_114",
+        "subject_205",
+        "subject_207",
+        "subject_223"
+      ],
+      "record_to_subject": {
+        "108": "subject_108",
+        "114": "subject_114",
+        "205": "subject_205",
+        "207": "subject_207",
+        "223": "subject_223"
+      }
+    },
+    "test": {
+      "records": [
+        "100",
+        "103",
+        "105",
+        "111",
+        "113",
+        "117",
+        "121",
+        "123",
+        "200",
+        "210",
+        "212",
+        "213",
+        "214",
+        "219",
+        "221",
+        "222",
+        "228",
+        "231",
+        "232",
+        "233",
+        "234"
+      ],
+      "subjects": [
+        "subject_100",
+        "subject_103",
+        "subject_105",
+        "subject_111",
+        "subject_113",
+        "subject_117",
+        "subject_121",
+        "subject_123",
+        "subject_200",
+        "subject_210",
+        "subject_212",
+        "subject_213",
+        "subject_214",
+        "subject_219",
+        "subject_221",
+        "subject_222",
+        "subject_228",
+        "subject_231",
+        "subject_232",
+        "subject_233",
+        "subject_234"
+      ],
+      "record_to_subject": {
+        "100": "subject_100",
+        "103": "subject_103",
+        "105": "subject_105",
+        "111": "subject_111",
+        "113": "subject_113",
+        "117": "subject_117",
+        "121": "subject_121",
+        "123": "subject_123",
+        "200": "subject_200",
+        "210": "subject_210",
+        "212": "subject_212",
+        "213": "subject_213",
+        "214": "subject_214",
+        "219": "subject_219",
+        "221": "subject_221",
+        "222": "subject_222",
+        "228": "subject_228",
+        "231": "subject_231",
+        "232": "subject_232",
+        "233": "subject_233",
+        "234": "subject_234"
+      }
+    }
+  },
+  "validation_search": {
+    "objective": 0.14288579633145196,
+    "class_share_in_validation": {
+      "N": 0.2028,
+      "S": 0.1992,
+      "V": 0.2138,
+      "F": 0.0745
+    },
+    "candidates_searched_from_subjects": [
+      "subject_101",
+      "subject_106",
+      "subject_108",
+      "subject_109",
+      "subject_112",
+      "subject_114",
+      "subject_115",
+      "subject_116",
+      "subject_118",
+      "subject_119",
+      "subject_122",
+      "subject_124",
+      "subject_201_202",
+      "subject_203",
+      "subject_205",
+      "subject_207",
+      "subject_208",
+      "subject_209",
+      "subject_215",
+      "subject_220",
+      "subject_223",
+      "subject_230"
+    ]
+  }
+}

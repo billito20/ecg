@@ -1,0 +1,58 @@
+{
+  "reference_beats": 19592,
+  "detected_peaks": 27009,
+  "matched": 19454,
+  "precision": 0.7202784257099485,
+  "recall": 0.9929563086974276,
+  "f1": 0.8349177056286345,
+  "tolerance_ms": 150.0,
+  "median_abs_timing_error_ms": 8.333333333333334,
+  "per_record": {
+    "106": {
+      "reference_beats": 2026,
+      "detected_peaks": 3166,
+      "matched": 2024
+    },
+    "111": {
+      "reference_beats": 2122,
+      "detected_peaks": 3550,
+      "matched": 2116
+    },
+    "123": {
+      "reference_beats": 1516,
+      "detected_peaks": 3345,
+      "matched": 1432
+    },
+    "207": {
+      "reference_beats": 1858,
+      "detected_peaks": 2278,
+      "matched": 1834
+    },
+    "210": {
+      "reference_beats": 2645,
+      "detected_peaks": 2740,
+      "matched": 2631
+    },
+    "212": {
+      "reference_beats": 2744,
+      "detected_peaks": 3084,
+      "matched": 2743
+    },
+    "219": {
+      "reference_beats": 2152,
+      "detected_peaks": 2528,
+      "matched": 2147
+    },
+    "232": {
+      "reference_beats": 1779,
+      "detected_peaks": 3519,
+      "matched": 1777
+    },
+    "234": {
+      "reference_beats": 2750,
+      "detected_peaks": 2799,
+      "matched": 2750
+    }
+  },
+  "protocol": "Mapped beat symbols; 2s warmup and incomplete right windows excluded; one-to-one +/-150ms matching; non-beat annotations ignored."
+}

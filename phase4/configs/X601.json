@@ -1,0 +1,18 @@
+{
+  "cycle": 4,
+  "parent": "E201",
+  "hypothesis": "Model combination: fixed 50/50 average of CNN E201 and logistic regression L201 probabilities. The two families fail on different patients (LR finds 118 S at 0.85 where the CNN finds <= 0.08; the CNN has much higher V F1), so averaging should raise S recall and macro F1 together. Weights fixed a priori (no tuning).",
+  "model": {
+    "type": "ensemble",
+    "members": [
+      {
+        "experiment": "E201",
+        "weight": 0.5
+      },
+      {
+        "experiment": "L201",
+        "weight": 0.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "cycle": 2,
+  "parent": "P6-R0",
+  "hypothesis": "Robustness: P6-R0 repeated with new seeds 3, 4, 5 (pre-registered requirement before selection).",
+  "inputs": {
+    "channels": [
+      "diff_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  },
+  "seeds": [
+    3,
+    4,
+    5
+  ]
+}

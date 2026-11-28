@@ -1,0 +1,9 @@
+original: re-extraction reproduces the phase-1 development arrays exactly
+original: 53111 beats, window 256 samples, latency one RR interval (post-RR needs the next beat)
+patient_relative: template accepted 40085 beats; abnormal share 0.0138 {'N': 39532, 'S': 186, 'V': 317, 'F': 50, 'Q': 0}
+patient_relative: 53111 beats, window 256 samples, latency one RR interval (post-RR needs the next beat)
+window350: 53111 beats, window 216 samples, latency one RR interval (post-RR needs the next beat)
+window350_no_post_rr: 53111 beats, window 216 samples, latency 350.0
+causal: 53111 beats, window 216 samples, latency 355.55555555555554
+causal_patient_relative: template accepted 41162 beats; abnormal share 0.0171 {'N': 40460, 'S': 331, 'V': 302, 'F': 68, 'Q': 1}
+causal_patient_relative: 53111 beats, window 216 samples, latency 355.55555555555554

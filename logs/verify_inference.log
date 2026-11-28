@@ -1,0 +1,12 @@
+baseline: 10753 beats, max |score diff| 0, argmax agreement 1.0000, passed=True
+cnn: 10753 beats, max |score diff| 1.79e-07, argmax agreement 1.0000, passed=True
+selected: 10753 beats, max |score diff| 1.79e-07, argmax agreement 1.0000, passed=True
+  wrong_window_length: rejected: windows_mv must have shape (n, 256); got (2, 200). For one beat use windows.reshape(1, -1).
+  one_dimensional_beat: rejected: windows_mv must have shape (n, 256); got (256,). For one beat use windows.reshape(1, -1).
+  timing_wrong_shape: rejected: timing must have shape (2, 4) [pre_rr, post_rr, local_rr, avg_rr]; got (2, 3)
+  nan_in_window: rejected: windows_mv contains NaN or infinite values
+  inf_in_timing: rejected: timing contains NaN or infinite values
+  non_positive_rr: rejected: RR timing values must be positive seconds
+  empty_batch: rejected: No beats supplied
+Inference verification passed.
+model=cnn beats=2271 predicted counts={'N': 2079, 'S': 191, 'V': 1, 'F': 0, 'Q': 0} (scores uncalibrated)

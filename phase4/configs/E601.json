@@ -1,0 +1,17 @@
+{
+  "cycle": 5,
+  "parent": "E201",
+  "hypothesis": "Explicit patient-relative waveform: channels [beat, beat - template_v2] instead of [beat, template_v2]. Making the deviation from the patient's own normal beat an explicit input should help patients whose normal beats look abnormal in absolute terms (207 bundle-branch N recall 0.05).",
+  "inputs": {
+    "channels": [
+      "beat",
+      "diff_v2"
+    ],
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v2",
+      "rr_v2"
+    ]
+  }
+}

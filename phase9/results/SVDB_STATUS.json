@@ -1,0 +1,8 @@
+{
+ "dataset": "MIT-BIH Supraventricular Arrhythmia Database 1.0.0 (svdb)",
+ "status": "CONSUMED for external testing (Phase 9, 2026-11-18)",
+ "was": "reserved and untouched in Phases 2-8 (phase7/results/RESERVED_EXTERNAL_DATASET.json, left unmodified)",
+ "rule": "must not be used to train, tune, calibrate or select any model; must not be described as untouched again; a new external test set is needed for any future model",
+ "protocol": "phase9/PREREGISTRATION.md",
+ "decision": "FAIL"
+}

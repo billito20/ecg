@@ -1,0 +1,18 @@
+{
+  "cycle": 0,
+  "hypothesis": "Reference: logistic regression, causal + template v1 (= phase-3 lr_causal_patient_relative).",
+  "model": {
+    "type": "logreg"
+  },
+  "inputs": {
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "pr_v1"
+    ],
+    "channels": [
+      "beat",
+      "template_v1"
+    ]
+  }
+}

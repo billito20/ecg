@@ -1,0 +1,24 @@
+{
+  "scope": "Desktop CNN candidate ONNX export; not an ESP32 firmware build or an MCU compatibility claim",
+  "selected_model": "cnn",
+  "cnn_parameters": 15037,
+  "cnn_checkpoint_bytes": 63941,
+  "baseline_checkpoint_bytes": 16846580,
+  "hardware_tested": false,
+  "quantization": "Not attempted; representative hardware/quantization validation pending",
+  "export_status": "verified",
+  "onnx_bytes": 62425,
+  "validation_samples_compared": 128,
+  "max_abs_logit_error": 2.86102294921875e-06,
+  "argmax_agreement": 1.0,
+  "cpu_batch1_median_ms": 167.69509999721777,
+  "cpu_batch1_p95_ms": 182.51506499800598,
+  "measured_on": "Windows i7-12700H CPU; includes Predictor wrapper; excludes acquisition/filtering/detection",
+  "embedded_next_steps": [
+    "Select MCU runtime and supported operators",
+    "Measure activation/scratch RAM in MCU toolchain",
+    "Quantize with training-only representative data; compare desktop predictions",
+    "Flash and benchmark on ESP32-S3",
+    "Collect and independently validate AD8232 ECG"
+  ]
+}

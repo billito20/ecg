@@ -1,0 +1,469 @@
+[cnn_original_s2] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[cnn_original_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=43751, class weights={'N': 0.218, 'S': 9.854, 'V': 3.176, 'F': 10.0, 'Q': 10.0}
+E:\ecg\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:882: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:164.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[cnn_original_s2] epoch 1 train_loss 0.5650 heldout_macro_f1_info_only 0.2773 seconds 3.4000
+[cnn_original_s2] epoch 2 train_loss 0.3378 heldout_macro_f1_info_only 0.2723 seconds 3.0000
+[cnn_original_s2] epoch 3 train_loss 0.2821 heldout_macro_f1_info_only 0.2692 seconds 2.8000
+[cnn_original_s2] epoch 4 train_loss 0.2385 heldout_macro_f1_info_only 0.3221 seconds 2.8000
+[cnn_original_s2] epoch 5 train_loss 0.2157 heldout_macro_f1_info_only 0.2865 seconds 2.7000
+[cnn_original_s2] epoch 6 train_loss 0.2026 heldout_macro_f1_info_only 0.3569 seconds 2.9000
+[cnn_original_s2] epoch 7 train_loss 0.1903 heldout_macro_f1_info_only 0.3339 seconds 2.9000
+[cnn_original_s2] epoch 8 train_loss 0.1777 heldout_macro_f1_info_only 0.2986 seconds 3.0000
+[cnn_original_s2] epoch 9 train_loss 0.1687 heldout_macro_f1_info_only 0.3763 seconds 3.0000
+[cnn_original_s2] epoch 10 train_loss 0.1643 heldout_macro_f1_info_only 0.3479 seconds 2.9000
+[cnn_original_s2] epoch 11 train_loss 0.1585 heldout_macro_f1_info_only 0.3025 seconds 2.8000
+[cnn_original_s2] epoch 12 train_loss 0.1395 heldout_macro_f1_info_only 0.3084 seconds 2.6000
+[cnn_original_s2] fold 1: macro F1 0.3084 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.3854625205799862
+[cnn_original_s2] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[cnn_original_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=40256, class weights={'N': 0.224, 'S': 8.742, 'V': 2.663, 'F': 10.0, 'Q': 10.0}
+[cnn_original_s2] epoch 1 train_loss 0.5790 heldout_macro_f1_info_only 0.3772 seconds 2.7000
+[cnn_original_s2] epoch 2 train_loss 0.3261 heldout_macro_f1_info_only 0.4202 seconds 2.6000
+[cnn_original_s2] epoch 3 train_loss 0.2701 heldout_macro_f1_info_only 0.4318 seconds 2.6000
+[cnn_original_s2] epoch 4 train_loss 0.2369 heldout_macro_f1_info_only 0.4059 seconds 2.7000
+[cnn_original_s2] epoch 5 train_loss 0.2133 heldout_macro_f1_info_only 0.4338 seconds 2.7000
+[cnn_original_s2] epoch 6 train_loss 0.1938 heldout_macro_f1_info_only 0.4102 seconds 2.6000
+[cnn_original_s2] epoch 7 train_loss 0.1943 heldout_macro_f1_info_only 0.4824 seconds 2.6000
+[cnn_original_s2] epoch 8 train_loss 0.1698 heldout_macro_f1_info_only 0.4131 seconds 2.6000
+[cnn_original_s2] epoch 9 train_loss 0.1646 heldout_macro_f1_info_only 0.4253 seconds 2.6000
+[cnn_original_s2] epoch 10 train_loss 0.1726 heldout_macro_f1_info_only 0.4095 seconds 2.7000
+[cnn_original_s2] epoch 11 train_loss 0.1508 heldout_macro_f1_info_only 0.4157 seconds 2.7000
+[cnn_original_s2] epoch 12 train_loss 0.1402 heldout_macro_f1_info_only 0.4001 seconds 2.5000
+[cnn_original_s2] fold 2: macro F1 0.4001 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.525837594448188
+[cnn_original_s2] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[cnn_original_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=42947, class weights={'N': 0.222, 'S': 10.0, 'V': 2.807, 'F': 10.0, 'Q': 10.0}
+[cnn_original_s2] epoch 1 train_loss 0.5778 heldout_macro_f1_info_only 0.3599 seconds 2.8000
+[cnn_original_s2] epoch 2 train_loss 0.3358 heldout_macro_f1_info_only 0.3643 seconds 2.7000
+[cnn_original_s2] epoch 3 train_loss 0.2795 heldout_macro_f1_info_only 0.3953 seconds 2.9000
+[cnn_original_s2] epoch 4 train_loss 0.2499 heldout_macro_f1_info_only 0.3796 seconds 2.8000
+[cnn_original_s2] epoch 5 train_loss 0.2149 heldout_macro_f1_info_only 0.4108 seconds 2.8000
+[cnn_original_s2] epoch 6 train_loss 0.2087 heldout_macro_f1_info_only 0.3365 seconds 2.8000
+[cnn_original_s2] epoch 7 train_loss 0.1837 heldout_macro_f1_info_only 0.3585 seconds 2.8000
+[cnn_original_s2] epoch 8 train_loss 0.1833 heldout_macro_f1_info_only 0.3812 seconds 2.8000
+[cnn_original_s2] epoch 9 train_loss 0.1741 heldout_macro_f1_info_only 0.3350 seconds 2.8000
+[cnn_original_s2] epoch 10 train_loss 0.1611 heldout_macro_f1_info_only 0.4114 seconds 2.7000
+[cnn_original_s2] epoch 11 train_loss 0.1480 heldout_macro_f1_info_only 0.3902 seconds 2.8000
+[cnn_original_s2] epoch 12 train_loss 0.1455 heldout_macro_f1_info_only 0.3697 seconds 2.6000
+[cnn_original_s2] fold 3: macro F1 0.3698 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.49115482128227334
+[cnn_original_s2] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[cnn_original_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=42976, class weights={'N': 0.222, 'S': 10.0, 'V': 2.593, 'F': 10.0, 'Q': 10.0}
+[cnn_original_s2] epoch 1 train_loss 0.6198 heldout_macro_f1_info_only 0.3158 seconds 2.8000
+[cnn_original_s2] epoch 2 train_loss 0.3553 heldout_macro_f1_info_only 0.4046 seconds 2.7000
+[cnn_original_s2] epoch 3 train_loss 0.2876 heldout_macro_f1_info_only 0.3820 seconds 2.8000
+[cnn_original_s2] epoch 4 train_loss 0.2350 heldout_macro_f1_info_only 0.3995 seconds 2.7000
+[cnn_original_s2] epoch 5 train_loss 0.2189 heldout_macro_f1_info_only 0.4363 seconds 2.7000
+[cnn_original_s2] epoch 6 train_loss 0.1891 heldout_macro_f1_info_only 0.4095 seconds 2.7000
+[cnn_original_s2] epoch 7 train_loss 0.1846 heldout_macro_f1_info_only 0.4331 seconds 2.8000
+[cnn_original_s2] epoch 8 train_loss 0.1709 heldout_macro_f1_info_only 0.4352 seconds 2.8000
+[cnn_original_s2] epoch 9 train_loss 0.1496 heldout_macro_f1_info_only 0.4173 seconds 2.8000
+[cnn_original_s2] epoch 10 train_loss 0.1452 heldout_macro_f1_info_only 0.4106 seconds 2.8000
+[cnn_original_s2] epoch 11 train_loss 0.1386 heldout_macro_f1_info_only 0.3923 seconds 2.8000
+[cnn_original_s2] epoch 12 train_loss 0.1393 heldout_macro_f1_info_only 0.4255 seconds 2.7000
+[cnn_original_s2] fold 4: macro F1 0.4255 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.7077364104464016
+[cnn_original_s2] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[cnn_original_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=42514, class weights={'N': 0.222, 'S': 10.0, 'V': 2.765, 'F': 10.0, 'Q': 10.0}
+[cnn_original_s2] epoch 1 train_loss 0.5965 heldout_macro_f1_info_only 0.4407 seconds 2.8000
+[cnn_original_s2] epoch 2 train_loss 0.3443 heldout_macro_f1_info_only 0.4478 seconds 2.7000
+[cnn_original_s2] epoch 3 train_loss 0.2778 heldout_macro_f1_info_only 0.4522 seconds 2.8000
+[cnn_original_s2] epoch 4 train_loss 0.2560 heldout_macro_f1_info_only 0.4309 seconds 3.0000
+[cnn_original_s2] epoch 5 train_loss 0.2260 heldout_macro_f1_info_only 0.4292 seconds 2.8000
+[cnn_original_s2] epoch 6 train_loss 0.2282 heldout_macro_f1_info_only 0.4141 seconds 2.7000
+[cnn_original_s2] epoch 7 train_loss 0.1866 heldout_macro_f1_info_only 0.4259 seconds 2.7000
+[cnn_original_s2] epoch 8 train_loss 0.1859 heldout_macro_f1_info_only 0.4279 seconds 2.9000
+[cnn_original_s2] epoch 9 train_loss 0.1869 heldout_macro_f1_info_only 0.4216 seconds 2.7000
+[cnn_original_s2] epoch 10 train_loss 0.1684 heldout_macro_f1_info_only 0.4104 seconds 2.7000
+[cnn_original_s2] epoch 11 train_loss 0.1484 heldout_macro_f1_info_only 0.4179 seconds 2.7000
+[cnn_original_s2] epoch 12 train_loss 0.1539 heldout_macro_f1_info_only 0.4096 seconds 2.7000
+[cnn_original_s2] fold 5: macro F1 0.4096 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.6790572693798195
+[cnn_original_s2] pooled OOF macro F1 0.3351; supported-class macro F1 0.4188; fold macro F1 0.3827 ± 0.0462; 180.2 s
+[cnn_patient_relative_s2] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[cnn_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47557, train beats=43751, class weights={'N': 0.218, 'S': 9.854, 'V': 3.176, 'F': 10.0, 'Q': 10.0}
+E:\ecg\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:882: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:164.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[cnn_patient_relative_s2] epoch 1 train_loss 0.4873 heldout_macro_f1_info_only 0.3446 seconds 2.8000
+[cnn_patient_relative_s2] epoch 2 train_loss 0.2634 heldout_macro_f1_info_only 0.3597 seconds 2.8000
+[cnn_patient_relative_s2] epoch 3 train_loss 0.2052 heldout_macro_f1_info_only 0.3437 seconds 2.9000
+[cnn_patient_relative_s2] epoch 4 train_loss 0.1937 heldout_macro_f1_info_only 0.3660 seconds 2.8000
+[cnn_patient_relative_s2] epoch 5 train_loss 0.1494 heldout_macro_f1_info_only 0.3682 seconds 2.8000
+[cnn_patient_relative_s2] epoch 6 train_loss 0.1358 heldout_macro_f1_info_only 0.3722 seconds 2.9000
+[cnn_patient_relative_s2] epoch 7 train_loss 0.1379 heldout_macro_f1_info_only 0.3606 seconds 3.1000
+[cnn_patient_relative_s2] epoch 8 train_loss 0.1266 heldout_macro_f1_info_only 0.3740 seconds 2.9000
+[cnn_patient_relative_s2] epoch 9 train_loss 0.1129 heldout_macro_f1_info_only 0.3775 seconds 2.9000
+[cnn_patient_relative_s2] epoch 10 train_loss 0.1101 heldout_macro_f1_info_only 0.3836 seconds 2.9000
+[cnn_patient_relative_s2] epoch 11 train_loss 0.1100 heldout_macro_f1_info_only 0.3670 seconds 2.8000
+[cnn_patient_relative_s2] epoch 12 train_loss 0.0978 heldout_macro_f1_info_only 0.3452 seconds 2.6000
+[cnn_patient_relative_s2] fold 1: macro F1 0.3454 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.43171617708527593
+[cnn_patient_relative_s2] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[cnn_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47557, train beats=40256, class weights={'N': 0.224, 'S': 8.742, 'V': 2.663, 'F': 10.0, 'Q': 10.0}
+[cnn_patient_relative_s2] epoch 1 train_loss 0.5220 heldout_macro_f1_info_only 0.4618 seconds 2.6000
+[cnn_patient_relative_s2] epoch 2 train_loss 0.2521 heldout_macro_f1_info_only 0.4524 seconds 2.7000
+[cnn_patient_relative_s2] epoch 3 train_loss 0.1876 heldout_macro_f1_info_only 0.3989 seconds 2.6000
+[cnn_patient_relative_s2] epoch 4 train_loss 0.1625 heldout_macro_f1_info_only 0.4025 seconds 2.6000
+[cnn_patient_relative_s2] epoch 5 train_loss 0.1611 heldout_macro_f1_info_only 0.4608 seconds 2.7000
+[cnn_patient_relative_s2] epoch 6 train_loss 0.1517 heldout_macro_f1_info_only 0.3894 seconds 2.6000
+[cnn_patient_relative_s2] epoch 7 train_loss 0.1297 heldout_macro_f1_info_only 0.4409 seconds 2.7000
+[cnn_patient_relative_s2] epoch 8 train_loss 0.1190 heldout_macro_f1_info_only 0.4323 seconds 2.7000
+[cnn_patient_relative_s2] epoch 9 train_loss 0.1140 heldout_macro_f1_info_only 0.3838 seconds 2.6000
+[cnn_patient_relative_s2] epoch 10 train_loss 0.1108 heldout_macro_f1_info_only 0.4689 seconds 2.7000
+[cnn_patient_relative_s2] epoch 11 train_loss 0.1125 heldout_macro_f1_info_only 0.3977 seconds 2.6000
+[cnn_patient_relative_s2] epoch 12 train_loss 0.1064 heldout_macro_f1_info_only 0.4202 seconds 2.4000
+[cnn_patient_relative_s2] fold 2: macro F1 0.4201 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.5525215926227963
+[cnn_patient_relative_s2] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[cnn_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47557, train beats=42947, class weights={'N': 0.222, 'S': 10.0, 'V': 2.807, 'F': 10.0, 'Q': 10.0}
+[cnn_patient_relative_s2] epoch 1 train_loss 0.5104 heldout_macro_f1_info_only 0.4671 seconds 2.9000
+[cnn_patient_relative_s2] epoch 2 train_loss 0.2442 heldout_macro_f1_info_only 0.4865 seconds 2.8000
+[cnn_patient_relative_s2] epoch 3 train_loss 0.2005 heldout_macro_f1_info_only 0.3922 seconds 2.8000
+[cnn_patient_relative_s2] epoch 4 train_loss 0.1708 heldout_macro_f1_info_only 0.3932 seconds 2.8000
+[cnn_patient_relative_s2] epoch 5 train_loss 0.1669 heldout_macro_f1_info_only 0.3961 seconds 2.8000
+[cnn_patient_relative_s2] epoch 6 train_loss 0.1450 heldout_macro_f1_info_only 0.3571 seconds 2.8000
+[cnn_patient_relative_s2] epoch 7 train_loss 0.1368 heldout_macro_f1_info_only 0.3690 seconds 2.9000
+[cnn_patient_relative_s2] epoch 8 train_loss 0.1425 heldout_macro_f1_info_only 0.3891 seconds 2.8000
+[cnn_patient_relative_s2] epoch 9 train_loss 0.1236 heldout_macro_f1_info_only 0.3698 seconds 2.8000
+[cnn_patient_relative_s2] epoch 10 train_loss 0.1239 heldout_macro_f1_info_only 0.3922 seconds 2.8000
+[cnn_patient_relative_s2] epoch 11 train_loss 0.1092 heldout_macro_f1_info_only 0.3819 seconds 2.9000
+[cnn_patient_relative_s2] epoch 12 train_loss 0.1179 heldout_macro_f1_info_only 0.3686 seconds 2.4000
+[cnn_patient_relative_s2] fold 3: macro F1 0.3685 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.4913487685612797
+[cnn_patient_relative_s2] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[cnn_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47557, train beats=42976, class weights={'N': 0.222, 'S': 10.0, 'V': 2.593, 'F': 10.0, 'Q': 10.0}
+[cnn_patient_relative_s2] epoch 1 train_loss 0.5136 heldout_macro_f1_info_only 0.2733 seconds 2.8000
+[cnn_patient_relative_s2] epoch 2 train_loss 0.2329 heldout_macro_f1_info_only 0.4060 seconds 2.8000
+[cnn_patient_relative_s2] epoch 3 train_loss 0.1986 heldout_macro_f1_info_only 0.2527 seconds 2.8000
+[cnn_patient_relative_s2] epoch 4 train_loss 0.1628 heldout_macro_f1_info_only 0.3432 seconds 2.8000
+[cnn_patient_relative_s2] epoch 5 train_loss 0.1489 heldout_macro_f1_info_only 0.3964 seconds 2.8000
+[cnn_patient_relative_s2] epoch 6 train_loss 0.1327 heldout_macro_f1_info_only 0.2955 seconds 2.9000
+[cnn_patient_relative_s2] epoch 7 train_loss 0.1241 heldout_macro_f1_info_only 0.4058 seconds 2.8000
+[cnn_patient_relative_s2] epoch 8 train_loss 0.1140 heldout_macro_f1_info_only 0.4002 seconds 3.0000
+[cnn_patient_relative_s2] epoch 9 train_loss 0.1061 heldout_macro_f1_info_only 0.2928 seconds 2.9000
+[cnn_patient_relative_s2] epoch 10 train_loss 0.1048 heldout_macro_f1_info_only 0.3140 seconds 3.2000
+[cnn_patient_relative_s2] epoch 11 train_loss 0.1010 heldout_macro_f1_info_only 0.3354 seconds 3.2000
+[cnn_patient_relative_s2] epoch 12 train_loss 0.1009 heldout_macro_f1_info_only 0.3198 seconds 3.0000
+[cnn_patient_relative_s2] fold 4: macro F1 0.3199 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5331096306335644
+[cnn_patient_relative_s2] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[cnn_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47557, train beats=42514, class weights={'N': 0.222, 'S': 10.0, 'V': 2.765, 'F': 10.0, 'Q': 10.0}
+[cnn_patient_relative_s2] epoch 1 train_loss 0.5160 heldout_macro_f1_info_only 0.4379 seconds 9.5000
+[cnn_patient_relative_s2] epoch 2 train_loss 0.2621 heldout_macro_f1_info_only 0.4622 seconds 3.0000
+[cnn_patient_relative_s2] epoch 3 train_loss 0.2066 heldout_macro_f1_info_only 0.4781 seconds 3.0000
+[cnn_patient_relative_s2] epoch 4 train_loss 0.1768 heldout_macro_f1_info_only 0.4674 seconds 2.8000
+[cnn_patient_relative_s2] epoch 5 train_loss 0.1708 heldout_macro_f1_info_only 0.4750 seconds 2.9000
+[cnn_patient_relative_s2] epoch 6 train_loss 0.1681 heldout_macro_f1_info_only 0.4439 seconds 2.9000
+[cnn_patient_relative_s2] epoch 7 train_loss 0.1474 heldout_macro_f1_info_only 0.4440 seconds 3.0000
+[cnn_patient_relative_s2] epoch 8 train_loss 0.1277 heldout_macro_f1_info_only 0.4556 seconds 3.0000
+[cnn_patient_relative_s2] epoch 9 train_loss 0.1376 heldout_macro_f1_info_only 0.4532 seconds 3.0000
+[cnn_patient_relative_s2] epoch 10 train_loss 0.1259 heldout_macro_f1_info_only 0.5235 seconds 3.0000
+[cnn_patient_relative_s2] epoch 11 train_loss 0.1228 heldout_macro_f1_info_only 0.5804 seconds 2.9000
+[cnn_patient_relative_s2] epoch 12 train_loss 0.1101 heldout_macro_f1_info_only 0.4514 seconds 2.4000
+[cnn_patient_relative_s2] fold 5: macro F1 0.4514 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.7114353484744987
+[cnn_patient_relative_s2] pooled OOF macro F1 0.3422; supported-class macro F1 0.4277; fold macro F1 0.3810 ± 0.0540; 194.1 s
+[cnn_window350_s2] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[cnn_window350_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=43751, class weights={'N': 0.218, 'S': 9.854, 'V': 3.176, 'F': 10.0, 'Q': 10.0}
+E:\ecg\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:882: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:164.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[cnn_window350_s2] epoch 1 train_loss 0.6146 heldout_macro_f1_info_only 0.3073 seconds 2.5000
+[cnn_window350_s2] epoch 2 train_loss 0.3634 heldout_macro_f1_info_only 0.3143 seconds 2.5000
+[cnn_window350_s2] epoch 3 train_loss 0.2867 heldout_macro_f1_info_only 0.2656 seconds 2.5000
+[cnn_window350_s2] epoch 4 train_loss 0.2729 heldout_macro_f1_info_only 0.2757 seconds 2.5000
+[cnn_window350_s2] epoch 5 train_loss 0.2537 heldout_macro_f1_info_only 0.2574 seconds 2.5000
+[cnn_window350_s2] epoch 6 train_loss 0.2116 heldout_macro_f1_info_only 0.2413 seconds 2.5000
+[cnn_window350_s2] epoch 7 train_loss 0.1975 heldout_macro_f1_info_only 0.3204 seconds 2.5000
+[cnn_window350_s2] epoch 8 train_loss 0.1954 heldout_macro_f1_info_only 0.2574 seconds 2.5000
+[cnn_window350_s2] epoch 9 train_loss 0.1884 heldout_macro_f1_info_only 0.2314 seconds 2.5000
+[cnn_window350_s2] epoch 10 train_loss 0.1784 heldout_macro_f1_info_only 0.2305 seconds 2.5000
+[cnn_window350_s2] epoch 11 train_loss 0.1674 heldout_macro_f1_info_only 0.2306 seconds 2.4000
+[cnn_window350_s2] epoch 12 train_loss 0.1528 heldout_macro_f1_info_only 0.3246 seconds 2.3000
+[cnn_window350_s2] fold 1: macro F1 0.3246 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.4057014502633752
+[cnn_window350_s2] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[cnn_window350_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=40256, class weights={'N': 0.224, 'S': 8.742, 'V': 2.663, 'F': 10.0, 'Q': 10.0}
+[cnn_window350_s2] epoch 1 train_loss 0.6471 heldout_macro_f1_info_only 0.3843 seconds 2.5000
+[cnn_window350_s2] epoch 2 train_loss 0.3656 heldout_macro_f1_info_only 0.4591 seconds 2.5000
+[cnn_window350_s2] epoch 3 train_loss 0.2821 heldout_macro_f1_info_only 0.3596 seconds 2.6000
+[cnn_window350_s2] epoch 4 train_loss 0.2496 heldout_macro_f1_info_only 0.3557 seconds 2.5000
+[cnn_window350_s2] epoch 5 train_loss 0.2280 heldout_macro_f1_info_only 0.4640 seconds 2.4000
+[cnn_window350_s2] epoch 6 train_loss 0.2093 heldout_macro_f1_info_only 0.4767 seconds 2.3000
+[cnn_window350_s2] epoch 7 train_loss 0.2026 heldout_macro_f1_info_only 0.4254 seconds 2.3000
+[cnn_window350_s2] epoch 8 train_loss 0.1759 heldout_macro_f1_info_only 0.4398 seconds 2.3000
+[cnn_window350_s2] epoch 9 train_loss 0.1684 heldout_macro_f1_info_only 0.4276 seconds 2.4000
+[cnn_window350_s2] epoch 10 train_loss 0.1695 heldout_macro_f1_info_only 0.4757 seconds 2.5000
+[cnn_window350_s2] epoch 11 train_loss 0.1679 heldout_macro_f1_info_only 0.4424 seconds 2.4000
+[cnn_window350_s2] epoch 12 train_loss 0.1483 heldout_macro_f1_info_only 0.4446 seconds 2.2000
+[cnn_window350_s2] fold 2: macro F1 0.4448 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.5637900079130787
+[cnn_window350_s2] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[cnn_window350_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=42947, class weights={'N': 0.222, 'S': 10.0, 'V': 2.807, 'F': 10.0, 'Q': 10.0}
+[cnn_window350_s2] epoch 1 train_loss 0.6438 heldout_macro_f1_info_only 0.4419 seconds 2.6000
+[cnn_window350_s2] epoch 2 train_loss 0.3601 heldout_macro_f1_info_only 0.3688 seconds 2.4000
+[cnn_window350_s2] epoch 3 train_loss 0.2835 heldout_macro_f1_info_only 0.4266 seconds 2.5000
+[cnn_window350_s2] epoch 4 train_loss 0.2632 heldout_macro_f1_info_only 0.4123 seconds 2.4000
+[cnn_window350_s2] epoch 5 train_loss 0.2362 heldout_macro_f1_info_only 0.4035 seconds 2.5000
+[cnn_window350_s2] epoch 6 train_loss 0.2246 heldout_macro_f1_info_only 0.4212 seconds 2.5000
+[cnn_window350_s2] epoch 7 train_loss 0.1986 heldout_macro_f1_info_only 0.5495 seconds 2.5000
+[cnn_window350_s2] epoch 8 train_loss 0.1909 heldout_macro_f1_info_only 0.3851 seconds 2.5000
+[cnn_window350_s2] epoch 9 train_loss 0.1780 heldout_macro_f1_info_only 0.3741 seconds 2.4000
+[cnn_window350_s2] epoch 10 train_loss 0.1690 heldout_macro_f1_info_only 0.3903 seconds 2.4000
+[cnn_window350_s2] epoch 11 train_loss 0.1728 heldout_macro_f1_info_only 0.4084 seconds 2.3000
+[cnn_window350_s2] epoch 12 train_loss 0.1544 heldout_macro_f1_info_only 0.3921 seconds 2.3000
+[cnn_window350_s2] fold 3: macro F1 0.3921 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.5165450108167814
+[cnn_window350_s2] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[cnn_window350_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=42976, class weights={'N': 0.222, 'S': 10.0, 'V': 2.593, 'F': 10.0, 'Q': 10.0}
+[cnn_window350_s2] epoch 1 train_loss 0.6946 heldout_macro_f1_info_only 0.2916 seconds 2.5000
+[cnn_window350_s2] epoch 2 train_loss 0.3597 heldout_macro_f1_info_only 0.3565 seconds 2.5000
+[cnn_window350_s2] epoch 3 train_loss 0.2869 heldout_macro_f1_info_only 0.3999 seconds 2.5000
+[cnn_window350_s2] epoch 4 train_loss 0.2402 heldout_macro_f1_info_only 0.3855 seconds 2.6000
+[cnn_window350_s2] epoch 5 train_loss 0.2276 heldout_macro_f1_info_only 0.4146 seconds 2.5000
+[cnn_window350_s2] epoch 6 train_loss 0.2161 heldout_macro_f1_info_only 0.3070 seconds 2.5000
+[cnn_window350_s2] epoch 7 train_loss 0.1945 heldout_macro_f1_info_only 0.3609 seconds 2.6000
+[cnn_window350_s2] epoch 8 train_loss 0.1678 heldout_macro_f1_info_only 0.3756 seconds 2.7000
+[cnn_window350_s2] epoch 9 train_loss 0.1684 heldout_macro_f1_info_only 0.3800 seconds 2.5000
+[cnn_window350_s2] epoch 10 train_loss 0.1490 heldout_macro_f1_info_only 0.3184 seconds 2.6000
+[cnn_window350_s2] epoch 11 train_loss 0.1446 heldout_macro_f1_info_only 0.3602 seconds 2.4000
+[cnn_window350_s2] epoch 12 train_loss 0.1426 heldout_macro_f1_info_only 0.3535 seconds 2.2000
+[cnn_window350_s2] fold 4: macro F1 0.3535 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5876691683742357
+[cnn_window350_s2] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[cnn_window350_s2] device=cuda, mode=waveform+rr, parameters=46933, train beats=42514, class weights={'N': 0.222, 'S': 10.0, 'V': 2.765, 'F': 10.0, 'Q': 10.0}
+[cnn_window350_s2] epoch 1 train_loss 0.6740 heldout_macro_f1_info_only 0.4321 seconds 2.5000
+[cnn_window350_s2] epoch 2 train_loss 0.3670 heldout_macro_f1_info_only 0.4271 seconds 2.5000
+[cnn_window350_s2] epoch 3 train_loss 0.2877 heldout_macro_f1_info_only 0.4062 seconds 2.5000
+[cnn_window350_s2] epoch 4 train_loss 0.2611 heldout_macro_f1_info_only 0.4068 seconds 2.5000
+[cnn_window350_s2] epoch 5 train_loss 0.2195 heldout_macro_f1_info_only 0.4109 seconds 2.5000
+[cnn_window350_s2] epoch 6 train_loss 0.2134 heldout_macro_f1_info_only 0.3765 seconds 2.5000
+[cnn_window350_s2] epoch 7 train_loss 0.2090 heldout_macro_f1_info_only 0.3660 seconds 2.4000
+[cnn_window350_s2] epoch 8 train_loss 0.1831 heldout_macro_f1_info_only 0.4039 seconds 2.5000
+[cnn_window350_s2] epoch 9 train_loss 0.1656 heldout_macro_f1_info_only 0.4200 seconds 2.4000
+[cnn_window350_s2] epoch 10 train_loss 0.1659 heldout_macro_f1_info_only 0.4105 seconds 2.5000
+[cnn_window350_s2] epoch 11 train_loss 0.1475 heldout_macro_f1_info_only 0.4134 seconds 2.5000
+[cnn_window350_s2] epoch 12 train_loss 0.1591 heldout_macro_f1_info_only 0.4224 seconds 2.0000
+[cnn_window350_s2] fold 5: macro F1 0.4224 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.672725934456997
+[cnn_window350_s2] pooled OOF macro F1 0.3513; supported-class macro F1 0.4392; fold macro F1 0.3875 ± 0.0491; 157.0 s
+[cnn_window350_no_post_rr_s2] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[cnn_window350_no_post_rr_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=43751, class weights={'N': 0.218, 'S': 9.854, 'V': 3.176, 'F': 10.0, 'Q': 10.0}
+E:\ecg\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:882: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:164.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[cnn_window350_no_post_rr_s2] epoch 1 train_loss 0.6109 heldout_macro_f1_info_only 0.2717 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 2 train_loss 0.3611 heldout_macro_f1_info_only 0.2756 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 3 train_loss 0.2759 heldout_macro_f1_info_only 0.2734 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 4 train_loss 0.2779 heldout_macro_f1_info_only 0.2476 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 5 train_loss 0.2445 heldout_macro_f1_info_only 0.2389 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 6 train_loss 0.2124 heldout_macro_f1_info_only 0.2281 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 7 train_loss 0.2140 heldout_macro_f1_info_only 0.2808 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 8 train_loss 0.1863 heldout_macro_f1_info_only 0.2262 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 9 train_loss 0.1882 heldout_macro_f1_info_only 0.2490 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 10 train_loss 0.1789 heldout_macro_f1_info_only 0.2095 seconds 2.7000
+[cnn_window350_no_post_rr_s2] epoch 11 train_loss 0.1618 heldout_macro_f1_info_only 0.2592 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 12 train_loss 0.1584 heldout_macro_f1_info_only 0.2630 seconds 2.5000
+[cnn_window350_no_post_rr_s2] fold 1: macro F1 0.2629 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.3286730991972149
+[cnn_window350_no_post_rr_s2] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[cnn_window350_no_post_rr_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=40256, class weights={'N': 0.224, 'S': 8.742, 'V': 2.663, 'F': 10.0, 'Q': 10.0}
+[cnn_window350_no_post_rr_s2] epoch 1 train_loss 0.6417 heldout_macro_f1_info_only 0.3602 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 2 train_loss 0.3723 heldout_macro_f1_info_only 0.4426 seconds 2.3000
+[cnn_window350_no_post_rr_s2] epoch 3 train_loss 0.2995 heldout_macro_f1_info_only 0.3382 seconds 2.3000
+[cnn_window350_no_post_rr_s2] epoch 4 train_loss 0.2532 heldout_macro_f1_info_only 0.3411 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 5 train_loss 0.2375 heldout_macro_f1_info_only 0.3386 seconds 2.3000
+[cnn_window350_no_post_rr_s2] epoch 6 train_loss 0.2281 heldout_macro_f1_info_only 0.3818 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 7 train_loss 0.1972 heldout_macro_f1_info_only 0.4059 seconds 2.3000
+[cnn_window350_no_post_rr_s2] epoch 8 train_loss 0.1863 heldout_macro_f1_info_only 0.4259 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 9 train_loss 0.1828 heldout_macro_f1_info_only 0.4219 seconds 2.3000
+[cnn_window350_no_post_rr_s2] epoch 10 train_loss 0.1626 heldout_macro_f1_info_only 0.4543 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 11 train_loss 0.1594 heldout_macro_f1_info_only 0.4172 seconds 2.1000
+[cnn_window350_no_post_rr_s2] epoch 12 train_loss 0.1449 heldout_macro_f1_info_only 0.3712 seconds 2.3000
+[cnn_window350_no_post_rr_s2] fold 2: macro F1 0.3710 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.43123717466290906
+[cnn_window350_no_post_rr_s2] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[cnn_window350_no_post_rr_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=42947, class weights={'N': 0.222, 'S': 10.0, 'V': 2.807, 'F': 10.0, 'Q': 10.0}
+[cnn_window350_no_post_rr_s2] epoch 1 train_loss 0.6673 heldout_macro_f1_info_only 0.3926 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 2 train_loss 0.3626 heldout_macro_f1_info_only 0.3636 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 3 train_loss 0.2974 heldout_macro_f1_info_only 0.3914 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 4 train_loss 0.2749 heldout_macro_f1_info_only 0.3675 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 5 train_loss 0.2199 heldout_macro_f1_info_only 0.3942 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 6 train_loss 0.2198 heldout_macro_f1_info_only 0.3595 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 7 train_loss 0.2025 heldout_macro_f1_info_only 0.3993 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 8 train_loss 0.1951 heldout_macro_f1_info_only 0.3681 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 9 train_loss 0.1744 heldout_macro_f1_info_only 0.3732 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 10 train_loss 0.1608 heldout_macro_f1_info_only 0.3879 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 11 train_loss 0.1641 heldout_macro_f1_info_only 0.3711 seconds 2.3000
+[cnn_window350_no_post_rr_s2] epoch 12 train_loss 0.1494 heldout_macro_f1_info_only 0.3515 seconds 2.6000
+[cnn_window350_no_post_rr_s2] fold 3: macro F1 0.3516 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.46795767469073607
+[cnn_window350_no_post_rr_s2] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[cnn_window350_no_post_rr_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=42976, class weights={'N': 0.222, 'S': 10.0, 'V': 2.593, 'F': 10.0, 'Q': 10.0}
+[cnn_window350_no_post_rr_s2] epoch 1 train_loss 0.6962 heldout_macro_f1_info_only 0.2878 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 2 train_loss 0.3946 heldout_macro_f1_info_only 0.3716 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 3 train_loss 0.3086 heldout_macro_f1_info_only 0.3441 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 4 train_loss 0.2414 heldout_macro_f1_info_only 0.3489 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 5 train_loss 0.2410 heldout_macro_f1_info_only 0.4044 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 6 train_loss 0.2022 heldout_macro_f1_info_only 0.3429 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 7 train_loss 0.1903 heldout_macro_f1_info_only 0.3450 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 8 train_loss 0.1644 heldout_macro_f1_info_only 0.3967 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 9 train_loss 0.1613 heldout_macro_f1_info_only 0.3633 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 10 train_loss 0.1582 heldout_macro_f1_info_only 0.3477 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 11 train_loss 0.1361 heldout_macro_f1_info_only 0.3827 seconds 2.2000
+[cnn_window350_no_post_rr_s2] epoch 12 train_loss 0.1361 heldout_macro_f1_info_only 0.3433 seconds 2.5000
+[cnn_window350_no_post_rr_s2] fold 4: macro F1 0.3433 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5693369837029081
+[cnn_window350_no_post_rr_s2] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[cnn_window350_no_post_rr_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=42514, class weights={'N': 0.222, 'S': 10.0, 'V': 2.765, 'F': 10.0, 'Q': 10.0}
+[cnn_window350_no_post_rr_s2] epoch 1 train_loss 0.6878 heldout_macro_f1_info_only 0.4292 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 2 train_loss 0.3616 heldout_macro_f1_info_only 0.4331 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 3 train_loss 0.2974 heldout_macro_f1_info_only 0.4205 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 4 train_loss 0.2701 heldout_macro_f1_info_only 0.4118 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 5 train_loss 0.2473 heldout_macro_f1_info_only 0.4071 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 6 train_loss 0.2055 heldout_macro_f1_info_only 0.4083 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 7 train_loss 0.1916 heldout_macro_f1_info_only 0.3766 seconds 2.5000
+[cnn_window350_no_post_rr_s2] epoch 8 train_loss 0.1919 heldout_macro_f1_info_only 0.4058 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 9 train_loss 0.1614 heldout_macro_f1_info_only 0.3883 seconds 2.6000
+[cnn_window350_no_post_rr_s2] epoch 10 train_loss 0.1694 heldout_macro_f1_info_only 0.3974 seconds 2.4000
+[cnn_window350_no_post_rr_s2] epoch 11 train_loss 0.1443 heldout_macro_f1_info_only 0.4060 seconds 2.1000
+[cnn_window350_no_post_rr_s2] epoch 12 train_loss 0.1479 heldout_macro_f1_info_only 0.4023 seconds 1.8000
+[cnn_window350_no_post_rr_s2] fold 5: macro F1 0.4023 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.6705817137607809
+[cnn_window350_no_post_rr_s2] pooled OOF macro F1 0.3157; supported-class macro F1 0.3947; fold macro F1 0.3463 ± 0.0518; 156.3 s
+[cnn_causal_s2] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[cnn_causal_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=43751, class weights={'N': 0.218, 'S': 9.854, 'V': 3.176, 'F': 10.0, 'Q': 10.0}
+E:\ecg\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:882: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:164.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[cnn_causal_s2] epoch 1 train_loss 0.6160 heldout_macro_f1_info_only 0.2633 seconds 2.4000
+[cnn_causal_s2] epoch 2 train_loss 0.3806 heldout_macro_f1_info_only 0.2659 seconds 2.5000
+[cnn_causal_s2] epoch 3 train_loss 0.2979 heldout_macro_f1_info_only 0.3022 seconds 2.5000
+[cnn_causal_s2] epoch 4 train_loss 0.2904 heldout_macro_f1_info_only 0.2863 seconds 2.5000
+[cnn_causal_s2] epoch 5 train_loss 0.2477 heldout_macro_f1_info_only 0.2319 seconds 2.6000
+[cnn_causal_s2] epoch 6 train_loss 0.2257 heldout_macro_f1_info_only 0.2302 seconds 2.6000
+[cnn_causal_s2] epoch 7 train_loss 0.2205 heldout_macro_f1_info_only 0.2823 seconds 2.6000
+[cnn_causal_s2] epoch 8 train_loss 0.1872 heldout_macro_f1_info_only 0.2500 seconds 2.6000
+[cnn_causal_s2] epoch 9 train_loss 0.1894 heldout_macro_f1_info_only 0.2605 seconds 2.6000
+[cnn_causal_s2] epoch 10 train_loss 0.1776 heldout_macro_f1_info_only 0.2370 seconds 2.5000
+[cnn_causal_s2] epoch 11 train_loss 0.1626 heldout_macro_f1_info_only 0.2780 seconds 2.3000
+[cnn_causal_s2] epoch 12 train_loss 0.1603 heldout_macro_f1_info_only 0.2731 seconds 2.6000
+[cnn_causal_s2] fold 1: macro F1 0.2731 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.3414119041505419
+[cnn_causal_s2] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[cnn_causal_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=40256, class weights={'N': 0.224, 'S': 8.742, 'V': 2.663, 'F': 10.0, 'Q': 10.0}
+[cnn_causal_s2] epoch 1 train_loss 0.6537 heldout_macro_f1_info_only 0.3225 seconds 2.4000
+[cnn_causal_s2] epoch 2 train_loss 0.3814 heldout_macro_f1_info_only 0.3976 seconds 2.4000
+[cnn_causal_s2] epoch 3 train_loss 0.3034 heldout_macro_f1_info_only 0.3663 seconds 2.4000
+[cnn_causal_s2] epoch 4 train_loss 0.2751 heldout_macro_f1_info_only 0.3561 seconds 2.5000
+[cnn_causal_s2] epoch 5 train_loss 0.2348 heldout_macro_f1_info_only 0.3352 seconds 2.4000
+[cnn_causal_s2] epoch 6 train_loss 0.2352 heldout_macro_f1_info_only 0.3732 seconds 2.4000
+[cnn_causal_s2] epoch 7 train_loss 0.1886 heldout_macro_f1_info_only 0.3762 seconds 2.4000
+[cnn_causal_s2] epoch 8 train_loss 0.1887 heldout_macro_f1_info_only 0.2747 seconds 2.4000
+[cnn_causal_s2] epoch 9 train_loss 0.1837 heldout_macro_f1_info_only 0.3663 seconds 2.4000
+[cnn_causal_s2] epoch 10 train_loss 0.1646 heldout_macro_f1_info_only 0.3168 seconds 2.3000
+[cnn_causal_s2] epoch 11 train_loss 0.1605 heldout_macro_f1_info_only 0.2962 seconds 2.2000
+[cnn_causal_s2] epoch 12 train_loss 0.1551 heldout_macro_f1_info_only 0.3121 seconds 2.5000
+[cnn_causal_s2] fold 2: macro F1 0.3120 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.404904597390388
+[cnn_causal_s2] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[cnn_causal_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=42947, class weights={'N': 0.222, 'S': 10.0, 'V': 2.807, 'F': 10.0, 'Q': 10.0}
+[cnn_causal_s2] epoch 1 train_loss 0.6939 heldout_macro_f1_info_only 0.3787 seconds 2.5000
+[cnn_causal_s2] epoch 2 train_loss 0.3810 heldout_macro_f1_info_only 0.3726 seconds 2.4000
+[cnn_causal_s2] epoch 3 train_loss 0.3089 heldout_macro_f1_info_only 0.3951 seconds 2.5000
+[cnn_causal_s2] epoch 4 train_loss 0.2808 heldout_macro_f1_info_only 0.3952 seconds 2.5000
+[cnn_causal_s2] epoch 5 train_loss 0.2308 heldout_macro_f1_info_only 0.4177 seconds 2.4000
+[cnn_causal_s2] epoch 6 train_loss 0.2249 heldout_macro_f1_info_only 0.4069 seconds 2.5000
+[cnn_causal_s2] epoch 7 train_loss 0.2043 heldout_macro_f1_info_only 0.4287 seconds 2.5000
+[cnn_causal_s2] epoch 8 train_loss 0.1958 heldout_macro_f1_info_only 0.3776 seconds 2.5000
+[cnn_causal_s2] epoch 9 train_loss 0.1718 heldout_macro_f1_info_only 0.3642 seconds 2.6000
+[cnn_causal_s2] epoch 10 train_loss 0.1610 heldout_macro_f1_info_only 0.3864 seconds 2.6000
+[cnn_causal_s2] epoch 11 train_loss 0.1714 heldout_macro_f1_info_only 0.3789 seconds 2.3000
+[cnn_causal_s2] epoch 12 train_loss 0.1518 heldout_macro_f1_info_only 0.3706 seconds 2.6000
+[cnn_causal_s2] fold 3: macro F1 0.3706 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.4933051551501138
+[cnn_causal_s2] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[cnn_causal_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=42976, class weights={'N': 0.222, 'S': 10.0, 'V': 2.593, 'F': 10.0, 'Q': 10.0}
+[cnn_causal_s2] epoch 1 train_loss 0.7180 heldout_macro_f1_info_only 0.3801 seconds 2.5000
+[cnn_causal_s2] epoch 2 train_loss 0.4105 heldout_macro_f1_info_only 0.3830 seconds 2.5000
+[cnn_causal_s2] epoch 3 train_loss 0.3158 heldout_macro_f1_info_only 0.3905 seconds 2.4000
+[cnn_causal_s2] epoch 4 train_loss 0.2501 heldout_macro_f1_info_only 0.3663 seconds 2.5000
+[cnn_causal_s2] epoch 5 train_loss 0.2448 heldout_macro_f1_info_only 0.4079 seconds 2.5000
+[cnn_causal_s2] epoch 6 train_loss 0.2037 heldout_macro_f1_info_only 0.3959 seconds 2.5000
+[cnn_causal_s2] epoch 7 train_loss 0.1943 heldout_macro_f1_info_only 0.3909 seconds 2.5000
+[cnn_causal_s2] epoch 8 train_loss 0.1815 heldout_macro_f1_info_only 0.3940 seconds 2.6000
+[cnn_causal_s2] epoch 9 train_loss 0.1642 heldout_macro_f1_info_only 0.3649 seconds 2.6000
+[cnn_causal_s2] epoch 10 train_loss 0.1639 heldout_macro_f1_info_only 0.3117 seconds 2.4000
+[cnn_causal_s2] epoch 11 train_loss 0.1508 heldout_macro_f1_info_only 0.3712 seconds 2.3000
+[cnn_causal_s2] epoch 12 train_loss 0.1371 heldout_macro_f1_info_only 0.3512 seconds 2.6000
+[cnn_causal_s2] fold 4: macro F1 0.3512 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5844271541237246
+[cnn_causal_s2] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[cnn_causal_s2] device=cuda, mode=waveform+rr, parameters=46741, train beats=42514, class weights={'N': 0.222, 'S': 10.0, 'V': 2.765, 'F': 10.0, 'Q': 10.0}
+[cnn_causal_s2] epoch 1 train_loss 0.7002 heldout_macro_f1_info_only 0.4349 seconds 2.6000
+[cnn_causal_s2] epoch 2 train_loss 0.3796 heldout_macro_f1_info_only 0.4234 seconds 2.5000
+[cnn_causal_s2] epoch 3 train_loss 0.3145 heldout_macro_f1_info_only 0.4295 seconds 2.5000
+[cnn_causal_s2] epoch 4 train_loss 0.2826 heldout_macro_f1_info_only 0.4229 seconds 2.4000
+[cnn_causal_s2] epoch 5 train_loss 0.2515 heldout_macro_f1_info_only 0.4190 seconds 2.4000
+[cnn_causal_s2] epoch 6 train_loss 0.2149 heldout_macro_f1_info_only 0.4301 seconds 2.5000
+[cnn_causal_s2] epoch 7 train_loss 0.1938 heldout_macro_f1_info_only 0.4130 seconds 2.5000
+[cnn_causal_s2] epoch 8 train_loss 0.1858 heldout_macro_f1_info_only 0.4259 seconds 2.5000
+[cnn_causal_s2] epoch 9 train_loss 0.1740 heldout_macro_f1_info_only 0.4029 seconds 2.5000
+[cnn_causal_s2] epoch 10 train_loss 0.1696 heldout_macro_f1_info_only 0.4079 seconds 2.4000
+[cnn_causal_s2] epoch 11 train_loss 0.1641 heldout_macro_f1_info_only 0.4169 seconds 2.0000
+[cnn_causal_s2] epoch 12 train_loss 0.1577 heldout_macro_f1_info_only 0.4040 seconds 1.9000
+[cnn_causal_s2] fold 5: macro F1 0.4040 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.6692493812403858
+[cnn_causal_s2] pooled OOF macro F1 0.3081; supported-class macro F1 0.3851; fold macro F1 0.3422 ± 0.0510; 157.9 s
+[cnn_causal_patient_relative_s2] fold 1/5 held-out subjects [np.str_('subject_114'), np.str_('subject_118'), np.str_('subject_208'), np.str_('subject_230')]: train beats 43751, held-out 9360
+[cnn_causal_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47365, train beats=43751, class weights={'N': 0.218, 'S': 9.854, 'V': 3.176, 'F': 10.0, 'Q': 10.0}
+E:\ecg\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:882: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:164.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[cnn_causal_patient_relative_s2] epoch 1 train_loss 0.5042 heldout_macro_f1_info_only 0.3495 seconds 2.8000
+[cnn_causal_patient_relative_s2] epoch 2 train_loss 0.2771 heldout_macro_f1_info_only 0.3317 seconds 2.7000
+[cnn_causal_patient_relative_s2] epoch 3 train_loss 0.2280 heldout_macro_f1_info_only 0.3654 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 4 train_loss 0.2001 heldout_macro_f1_info_only 0.3368 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 5 train_loss 0.1772 heldout_macro_f1_info_only 0.3183 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 6 train_loss 0.1627 heldout_macro_f1_info_only 0.3503 seconds 2.7000
+[cnn_causal_patient_relative_s2] epoch 7 train_loss 0.1540 heldout_macro_f1_info_only 0.3761 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 8 train_loss 0.1418 heldout_macro_f1_info_only 0.3750 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 9 train_loss 0.1351 heldout_macro_f1_info_only 0.3674 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 10 train_loss 0.1388 heldout_macro_f1_info_only 0.3710 seconds 2.3000
+[cnn_causal_patient_relative_s2] epoch 11 train_loss 0.1128 heldout_macro_f1_info_only 0.3953 seconds 2.3000
+[cnn_causal_patient_relative_s2] epoch 12 train_loss 0.1187 heldout_macro_f1_info_only 0.3067 seconds 2.6000
+[cnn_causal_patient_relative_s2] fold 1: macro F1 0.3067 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.38340047264990307
+[cnn_causal_patient_relative_s2] fold 2/5 held-out subjects [np.str_('subject_109'), np.str_('subject_115'), np.str_('subject_116'), np.str_('subject_215'), np.str_('subject_223')]: train beats 40256, held-out 12855
+[cnn_causal_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47365, train beats=40256, class weights={'N': 0.224, 'S': 8.742, 'V': 2.663, 'F': 10.0, 'Q': 10.0}
+[cnn_causal_patient_relative_s2] epoch 1 train_loss 0.5613 heldout_macro_f1_info_only 0.4509 seconds 2.3000
+[cnn_causal_patient_relative_s2] epoch 2 train_loss 0.2990 heldout_macro_f1_info_only 0.4347 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 3 train_loss 0.2500 heldout_macro_f1_info_only 0.3750 seconds 2.3000
+[cnn_causal_patient_relative_s2] epoch 4 train_loss 0.1907 heldout_macro_f1_info_only 0.3423 seconds 2.3000
+[cnn_causal_patient_relative_s2] epoch 5 train_loss 0.1784 heldout_macro_f1_info_only 0.4269 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 6 train_loss 0.1624 heldout_macro_f1_info_only 0.4293 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 7 train_loss 0.1576 heldout_macro_f1_info_only 0.3880 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 8 train_loss 0.1430 heldout_macro_f1_info_only 0.4372 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 9 train_loss 0.1390 heldout_macro_f1_info_only 0.4260 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 10 train_loss 0.1324 heldout_macro_f1_info_only 0.4387 seconds 2.1000
+[cnn_causal_patient_relative_s2] epoch 11 train_loss 0.1271 heldout_macro_f1_info_only 0.3769 seconds 2.2000
+[cnn_causal_patient_relative_s2] epoch 12 train_loss 0.1136 heldout_macro_f1_info_only 0.4590 seconds 2.4000
+[cnn_causal_patient_relative_s2] fold 2: macro F1 0.4590 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.6038311256592549
+[cnn_causal_patient_relative_s2] fold 3/5 held-out subjects [np.str_('subject_106'), np.str_('subject_108'), np.str_('subject_122'), np.str_('subject_207'), np.str_('subject_220')]: train beats 42947, held-out 10164
+[cnn_causal_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47365, train beats=42947, class weights={'N': 0.222, 'S': 10.0, 'V': 2.807, 'F': 10.0, 'Q': 10.0}
+[cnn_causal_patient_relative_s2] epoch 1 train_loss 0.5519 heldout_macro_f1_info_only 0.4635 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 2 train_loss 0.2867 heldout_macro_f1_info_only 0.4455 seconds 2.7000
+[cnn_causal_patient_relative_s2] epoch 3 train_loss 0.2367 heldout_macro_f1_info_only 0.4865 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 4 train_loss 0.2025 heldout_macro_f1_info_only 0.3916 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 5 train_loss 0.1972 heldout_macro_f1_info_only 0.3806 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 6 train_loss 0.1717 heldout_macro_f1_info_only 0.3987 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 7 train_loss 0.1574 heldout_macro_f1_info_only 0.3922 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 8 train_loss 0.1600 heldout_macro_f1_info_only 0.3836 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 9 train_loss 0.1485 heldout_macro_f1_info_only 0.4116 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 10 train_loss 0.1411 heldout_macro_f1_info_only 0.4129 seconds 2.0000
+[cnn_causal_patient_relative_s2] epoch 11 train_loss 0.1336 heldout_macro_f1_info_only 0.3678 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 12 train_loss 0.1340 heldout_macro_f1_info_only 0.4023 seconds 2.5000
+[cnn_causal_patient_relative_s2] fold 3: macro F1 0.4023 (present ['N', 'S', 'V', 'F']), supported-class macro F1 0.5345213956879559
+[cnn_causal_patient_relative_s2] fold 4/5 held-out subjects [np.str_('subject_112'), np.str_('subject_124'), np.str_('subject_203'), np.str_('subject_209')]: train beats 42976, held-out 10135
+[cnn_causal_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47365, train beats=42976, class weights={'N': 0.222, 'S': 10.0, 'V': 2.593, 'F': 10.0, 'Q': 10.0}
+[cnn_causal_patient_relative_s2] epoch 1 train_loss 0.5611 heldout_macro_f1_info_only 0.3807 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 2 train_loss 0.2635 heldout_macro_f1_info_only 0.3866 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 3 train_loss 0.2080 heldout_macro_f1_info_only 0.3570 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 4 train_loss 0.1829 heldout_macro_f1_info_only 0.3531 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 5 train_loss 0.1585 heldout_macro_f1_info_only 0.3850 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 6 train_loss 0.1399 heldout_macro_f1_info_only 0.3620 seconds 2.6000
+[cnn_causal_patient_relative_s2] epoch 7 train_loss 0.1449 heldout_macro_f1_info_only 0.3719 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 8 train_loss 0.1228 heldout_macro_f1_info_only 0.4025 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 9 train_loss 0.1218 heldout_macro_f1_info_only 0.3609 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 10 train_loss 0.1124 heldout_macro_f1_info_only 0.3647 seconds 2.0000
+[cnn_causal_patient_relative_s2] epoch 11 train_loss 0.1082 heldout_macro_f1_info_only 0.3921 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 12 train_loss 0.0952 heldout_macro_f1_info_only 0.3489 seconds 2.5000
+[cnn_causal_patient_relative_s2] fold 4: macro F1 0.3489 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.5814780162565883
+[cnn_causal_patient_relative_s2] fold 5/5 held-out subjects [np.str_('subject_101'), np.str_('subject_119'), np.str_('subject_201_202'), np.str_('subject_205')]: train beats 42514, held-out 10597
+[cnn_causal_patient_relative_s2] device=cuda, mode=waveform+rr, parameters=47365, train beats=42514, class weights={'N': 0.222, 'S': 10.0, 'V': 2.765, 'F': 10.0, 'Q': 10.0}
+[cnn_causal_patient_relative_s2] epoch 1 train_loss 0.5644 heldout_macro_f1_info_only 0.4963 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 2 train_loss 0.3013 heldout_macro_f1_info_only 0.5070 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 3 train_loss 0.2397 heldout_macro_f1_info_only 0.4643 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 4 train_loss 0.2128 heldout_macro_f1_info_only 0.4697 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 5 train_loss 0.1928 heldout_macro_f1_info_only 0.4604 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 6 train_loss 0.1815 heldout_macro_f1_info_only 0.4934 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 7 train_loss 0.1525 heldout_macro_f1_info_only 0.5029 seconds 2.5000
+[cnn_causal_patient_relative_s2] epoch 8 train_loss 0.1448 heldout_macro_f1_info_only 0.4947 seconds 2.4000
+[cnn_causal_patient_relative_s2] epoch 9 train_loss 0.1444 heldout_macro_f1_info_only 0.5299 seconds 2.3000
+[cnn_causal_patient_relative_s2] epoch 10 train_loss 0.1402 heldout_macro_f1_info_only 0.4811 seconds 2.0000
+[cnn_causal_patient_relative_s2] epoch 11 train_loss 0.1241 heldout_macro_f1_info_only 0.4883 seconds 1.9000
+[cnn_causal_patient_relative_s2] epoch 12 train_loss 0.1255 heldout_macro_f1_info_only 0.5731 seconds 1.9000
+[cnn_causal_patient_relative_s2] fold 5: macro F1 0.5731 (present ['N', 'S', 'V', 'F', 'Q']), supported-class macro F1 0.7003633668483298
+[cnn_causal_patient_relative_s2] pooled OOF macro F1 0.3589; supported-class macro F1 0.4249; fold macro F1 0.4180 ± 0.1038; 161.1 s
+exit=0

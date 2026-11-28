@@ -1,0 +1,10 @@
+{
+  "dataset": "MIT-BIH Arrhythmia Database",
+  "version": "1.0.0",
+  "url": "https://physionet.org/files/mitdb/1.0.0/",
+  "doi": "10.13026/C2F305",
+  "license": "Open Data Commons Attribution License v1.0",
+  "citation": "Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database. IEEE Eng Med Biol Mag 20(3):45-50 (2001).",
+  "physionet_citation": "Goldberger AL et al. PhysioBank, PhysioToolkit, and PhysioNet. Circulation 101(23):e215-e220 (2000).",
+  "download_validation": "Original .hea/.dat/.atr parsed with WFDB; SHA256 compared to official SHA256SUMS.txt"
+}

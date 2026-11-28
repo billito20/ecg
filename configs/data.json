@@ -1,0 +1,18 @@
+{
+  "database": "mitdb",
+  "version": "1.0.0",
+  "base_url": "https://physionet.org/files/mitdb/1.0.0/",
+  "landing_page": "https://physionet.org/content/mitdb/1.0.0/",
+  "doi": "10.13026/C2F305",
+  "license": "Open Data Commons Attribution License v1.0",
+  "raw_dir": "data/raw",
+  "expected_record_count": 48,
+  "expected_fs": 360,
+  "expected_samples": 650000,
+  "expected_channels": 2,
+  "lead": "MLII",
+  "paced_records": ["102", "104", "107", "217"],
+  "paced_policy": "Paced records are excluded entirely (AAMI EC57 recommendation, followed by de Chazal et al. 2004). Their paced/fusion-of-paced beats would dominate the Q group and are not representative of the intended non-paced use.",
+  "shared_subjects": {"201": "subject_201_202", "202": "subject_201_202"},
+  "shared_subjects_source": "PhysioNet MIT-BIH v1.0.0 page: 'Records 201 and 202 originate from the same subject.' All other records are treated as distinct subjects, as documented by PhysioNet."
+}

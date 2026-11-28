@@ -1,0 +1,11 @@
+{
+  "database": "svdb",
+  "version": "1.0.0",
+  "base_url": "https://physionet.org/files/svdb/1.0.0/",
+  "landing_page": "https://physionet.org/content/svdb/1.0.0/",
+  "doi": "10.13026/C2V30W",
+  "license": "Open Data Commons Attribution License v1.0",
+  "raw_dir": "phase9/data/svdb",
+  "expected_record_count": 78,
+  "purpose": "Phase 9 one-time EXTERNAL EVALUATION of the frozen Phase-7 model. Never used for training, tuning, calibration, threshold or model selection."
+}

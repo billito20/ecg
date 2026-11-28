@@ -1,0 +1,95 @@
+{
+  "version": "phase3-v2",
+  "created": "2026-11-17",
+  "purpose": "Generalisation experiments on DEVELOPMENT patients only (MIT-BIH train+validation, 22 subjects), using the existing 5-fold patient-grouped folds (data/splits/cv_folds.json). The frozen MIT-BIH test partition is not read. INCART is not used here at all.",
+  "beat_set": "Identical for every variant: exactly the development beats of the original pipeline (data/beats/{train,validation}.npz). Only the inputs computed for those beats change.",
+  "seeds": [
+    42,
+    1,
+    2
+  ],
+  "seed_note": "Logistic regression (lbfgs) is deterministic for fixed data, so its seed SD is 0 by construction; it is run once. The CNN is run with all three seeds.",
+  "cnn_fixed_epochs": 12,
+  "cnn_threads": 6,
+  "logreg_C": 0.1,
+  "causal_filter": {
+    "design": "Same Butterworth band-pass (order 2, 0.5-40 Hz) applied causally with scipy.signal.sosfilt; initial state = sosfilt_zi scaled by the first sample.",
+    "delay_compensation_samples": 2,
+    "delay_note": "Group delay of the causal filter is 2.4-2.5 samples (6.7-6.9 ms) between 10 and 20 Hz (scipy.signal.group_delay). Windows are centred on annotation + 2 samples. Design-derived constant, not fitted to data."
+  },
+  "patient_relative": {
+    "description": "Unsupervised running template of the patient's own dominant beat, built only from EARLIER beats of the same record, without expert labels.",
+    "history_beats": 20,
+    "min_beats_for_template": 3,
+    "correlation_threshold": 0.9,
+    "rr_gate": [
+      0.85,
+      1.2
+    ],
+    "reset_after_rejections": 50,
+    "statistic": "element-wise median of the accepted z-scored windows (and median peak-to-peak mV)",
+    "acceptance_rule": "Beat i is compared with the template built from beats < i. It is then added to the history only if pre_rr/local_rr is within rr_gate (not premature, not after a pause) AND its correlation with the current template >= correlation_threshold (during bootstrap, the RR gate alone). After reset_after_rejections consecutive rejections the history is cleared and re-bootstrapped.",
+    "not_ready": "Until min_beats_for_template beats are accepted, template_ready = 0 and the comparison features take neutral values (correlation 1, differences 0, ratios 1); the template channel is the beat itself. This affects only the first few beats of a record."
+  },
+  "variants": {
+    "original": {
+      "overrides": {},
+      "patient_relative": false,
+      "description": "Phase-1 configuration: zero-phase filter, window [-250, +461) ms, post-RR used. Logistic regression reused from reports/cv (CPU, deterministic). CNN re-run on the GPU in phase 3 for a same-device comparison.",
+      "reuse_cv": {
+        "logreg": [
+          "lr_waveform+rr"
+        ]
+      },
+      "cpu_reference_cnn": [
+        "cnn_waveform+rr",
+        "cnn_waveform+rr_seed1",
+        "cnn_waveform+rr_seed2"
+      ]
+    },
+    "patient_relative": {
+      "overrides": {},
+      "patient_relative": true,
+      "description": "Original + patient-relative template channel and comparison features."
+    },
+    "window350": {
+      "overrides": {
+        "window.post_samples": 126
+      },
+      "patient_relative": false,
+      "description": "Window ends at +350 ms (126 samples) instead of +461 ms; everything else original (zero-phase filter, post-RR)."
+    },
+    "window350_no_post_rr": {
+      "overrides": {
+        "window.post_samples": 126,
+        "rr.use_post_rr": false
+      },
+      "patient_relative": false,
+      "description": "Window +350 ms and no post-RR features (no information from the next beat); still zero-phase filter. Isolates the RR change from the filter change."
+    },
+    "causal": {
+      "overrides": {
+        "window.post_samples": 126,
+        "rr.use_post_rr": false,
+        "filter.zero_phase": false
+      },
+      "patient_relative": false,
+      "description": "Fully causal inputs: causal filter (delay-compensated), window +350 ms, no post-RR."
+    },
+    "causal_patient_relative": {
+      "overrides": {
+        "window.post_samples": 126,
+        "rr.use_post_rr": false,
+        "filter.zero_phase": false
+      },
+      "patient_relative": true,
+      "description": "Combined: causal inputs + patient-relative template features."
+    }
+  },
+  "history": [
+    "phase3-v1 (configs/phase3_v1.json): CNN on CPU; original CNN results reused from reports/cv (CPU).",
+    "phase3-v2: at the user's request all phase-3 CNN runs use the GPU (RTX 3050, torch 2.12.0+cu130 in .venv-gpu). Because GPU and CPU training are not numerically identical, the original configuration is re-run on the GPU so every CNN comparison uses one device; the CPU original runs are kept as a device-effect reference. No thresholds, features, folds or hyper-parameters changed."
+  ],
+  "cnn_device": "cuda",
+  "gpu_determinism": "Seeded; cuDNN deterministic; torch.use_deterministic_algorithms(True, warn_only=True) because adaptive average pooling has no deterministic CUDA backward. GPU runs are not guaranteed bit-identical."
+}

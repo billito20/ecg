@@ -1,0 +1,16 @@
+{
+  "_note": "Defaults merged under every Phase-4 experiment config. Changing this file changes every experiment: do not edit after results exist; add a new experiment instead.",
+  "data": {"filter": "causal", "pre_samples": 90, "post_samples": 126, "use_post_rr": false, "delay_compensation_samples": 2},
+  "template_v1": {"history_beats": 20, "min_beats_for_template": 3, "correlation_threshold": 0.9, "rr_gate": [0.85, 1.2],
+                  "reset_after_rejections": 50},
+  "template_v2": {"history_beats": 20, "correlation_threshold": 0.95, "rr_gate_current": [0.88, 1.15],
+                  "rr_gate_previous": [0.85, 1.2], "bootstrap_candidates": 8, "bootstrap_min": 5,
+                  "reset_after_rejections": 50, "stale_limit": 30, "min_consistency": 0.9},
+  "rr_v2": {"base_beats": 32, "min_beats": 4, "irregularity_beats": 16, "premature_ratio": 0.85, "mad_floor_s": 0.02,
+            "default_rr_s": 0.8},
+  "inputs": {"channels": ["beat"], "side_blocks": ["timing_v1", "amplitude"], "legacy_phase3": false},
+  "model": {"type": "cnn", "arch": "compact", "C": 0.1, "morphology_points": 32},
+  "training": {"epochs": 12, "device": "cuda", "threads": 6, "learning_rate": 0.001, "weight_decay": 0.0001,
+               "batch_size": 256, "class_weight_cap": 10.0, "focal_gamma": 0.0, "patient_balance_alpha": 0, "f_weight": null},
+  "seeds": [42, 1, 2]
+}

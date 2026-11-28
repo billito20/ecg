@@ -1,0 +1,12 @@
+{
+  "cycle": 1,
+  "parent": "R-C0",
+  "hypothesis": "Causal RR intelligence: adding rr_v2 (slow robust RR baseline from previous intervals only, RR z-score vs patient variability, previous-interval ratios, irregularity, premature-run count) to the causal no-template CNN raises S recall (runs in 209 no longer look normal) and lowers false S in irregular-but-normal rhythms (115).",
+  "inputs": {
+    "side_blocks": [
+      "timing_v1",
+      "amplitude",
+      "rr_v2"
+    ]
+  }
+}

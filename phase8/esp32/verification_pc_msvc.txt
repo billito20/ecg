@@ -1,0 +1,8 @@
+P6-T2 member 0: 600 beats, max|dp| 5.36e-07, argmax agreement 1.0000
+P6-T2 member 1: 600 beats, max|dp| 4.47e-07, argmax agreement 1.0000
+P6-T2 member 2: 600 beats, max|dp| 3.58e-07, argmax agreement 1.0000
+RR features (record 209, 3003 beats): max relative |d| 1.88e-07
+RR-only member 0: max|dp| 2.98e-07, argmax agreement 1.0000
+RR-only member 1: max|dp| 2.98e-07, argmax agreement 1.0000
+RR-only member 2: max|dp| 4.17e-07, argmax agreement 1.0000
+VERIFICATION PASSED

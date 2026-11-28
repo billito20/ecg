@@ -1,0 +1,12 @@
+{
+  "desktop_acceptance": "completed",
+  "focused_checks": 8,
+  "checks_passed": 8,
+  "demo_app_test": "waveform, scores, pause/resume, record selection, PPG rejection passed",
+  "demo_health": "HTTP 200 ok",
+  "demo_url": "http://127.0.0.1:8501",
+  "browser_visual_check": "unavailable: browser access host is unavailable",
+  "dependency_check": "No broken requirements found",
+  "embedded_hardware_validated": false,
+  "export": "verified"
+}

@@ -1,0 +1,19 @@
+{
+  "cycle": 2,
+  "parent": "P6-T2",
+  "hypothesis": "Amendment 1: add rr_ref (pre-RR over a reference baseline that abrupt premature intervals cannot update, and the length of the current non-reference run). S beats deep in sustained SVT runs (209, 207) stay premature instead of looking on time. Risk: higher N->S in AF/flutter.",
+  "template_v3": {
+    "history_beats": 20,
+    "correlation_threshold": 0.95,
+    "rr_gate_current": [0.88, 1.15],
+    "rr_gate_previous": [0.85, 1.2],
+    "bootstrap_candidates": 8,
+    "bootstrap_min": 5,
+    "reset_after_rejections": 50,
+    "stale_limit": 30,
+    "min_consistency": 0.9,
+    "quarantine": {"post_gate": [0.85, 1.2], "next_corr": 0.9}
+  },
+  "inputs": {"channels": ["diff_v3"], "side_blocks": ["timing_v1", "amplitude", "pr_v3", "rr_v2", "rr_ref"]},
+  "seeds": [42, 1, 2]
+}

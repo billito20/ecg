@@ -1,0 +1,282 @@
+{
+  "variant": "causal_patient_relative",
+  "config": {
+    "overrides": {
+      "window.post_samples": 126,
+      "rr.use_post_rr": false,
+      "filter.zero_phase": false
+    },
+    "patient_relative": true,
+    "description": "Combined: causal inputs + patient-relative template features."
+  },
+  "preprocess": {
+    "fs": 360,
+    "lead": "MLII",
+    "filter": {
+      "type": "butterworth_bandpass",
+      "low_hz": 0.5,
+      "high_hz": 40.0,
+      "order": 2,
+      "zero_phase": false,
+      "note": "Applied to the whole record with scipy.signal.sosfiltfilt (non-causal, offline). Fixed design, nothing learned from data.",
+      "delay_compensation_samples": 2
+    },
+    "window": {
+      "pre_samples": 90,
+      "post_samples": 126,
+      "note": "Window = [beat-90, beat+166) samples = [-250 ms, +461 ms), 256 samples at 360 Hz, centred on the reference annotation sample."
+    },
+    "normalization": "Per-beat z-score of the filtered window (mean/std of that window only, std floor 1e-3 mV, clipped to [-10, 10]). Parameter-free, so no leakage.",
+    "rr": {
+      "local_beats": 10,
+      "average_seconds": 300,
+      "use_post_rr": false,
+      "note": "pre_rr, post_rr, local_rr (mean of last 10 pre-RR incl. current), avg_rr (mean pre-RR within preceding 300 s). post_rr needs the NEXT beat: decision latency = max(post_rr, window post 461 ms)."
+    },
+    "invalid_samples": "Non-finite samples are linearly interpolated before filtering; any beat whose window touches an originally non-finite sample is excluded and counted.",
+    "boundary": "Beats whose window crosses the record start/end, or without a previous AND next beat (RR undefined), are excluded and counted."
+  },
+  "beats": 53111,
+  "window_samples": 216,
+  "decision_latency_ms_after_beat": 355.55555555555554,
+  "template_audit": {
+    "accepted_beats": 41162,
+    "by_reference_class": {
+      "N": 40460,
+      "S": 331,
+      "V": 302,
+      "F": 68,
+      "Q": 1
+    },
+    "abnormal_share": 0.017054564889947037,
+    "per_record_abnormal_share": {
+      "101": 0.0005414185165132648,
+      "106": 0.0,
+      "109": 0.0,
+      "112": 0.0003952569169960474,
+      "115": 0.0,
+      "116": 0.0,
+      "118": 0.003771805752003772,
+      "119": 0.0009074410163339383,
+      "122": 0.0,
+      "124": 0.020012911555842477,
+      "201": 0.0,
+      "202": 0.0,
+      "203": 0.0012360939431396785,
+      "208": 0.28733997155049784,
+      "209": 0.07270693512304251,
+      "215": 0.0,
+      "220": 0.003663003663003663,
+      "230": 0.0,
+      "108": 0.0,
+      "114": 0.002243409983174425,
+      "205": 0.0027559055118110236,
+      "207": 0.07929226736566186,
+      "223": 0.06412930135557873
+    },
+    "records": {
+      "101": {
+        "beats": 1865,
+        "accepted_into_template": 1847,
+        "accepted_by_reference_class": {
+          "N": 1846,
+          "S": 1
+        },
+        "not_ready_beats": 4
+      },
+      "106": {
+        "beats": 2027,
+        "accepted_into_template": 1043,
+        "accepted_by_reference_class": {
+          "N": 1043
+        },
+        "not_ready_beats": 290
+      },
+      "109": {
+        "beats": 2532,
+        "accepted_into_template": 2469,
+        "accepted_by_reference_class": {
+          "N": 2469
+        },
+        "not_ready_beats": 4
+      },
+      "112": {
+        "beats": 2539,
+        "accepted_into_template": 2530,
+        "accepted_by_reference_class": {
+          "N": 2529,
+          "S": 1
+        },
+        "not_ready_beats": 4
+      },
+      "115": {
+        "beats": 1953,
+        "accepted_into_template": 1899,
+        "accepted_by_reference_class": {
+          "N": 1899
+        },
+        "not_ready_beats": 4
+      },
+      "116": {
+        "beats": 2412,
+        "accepted_into_template": 2158,
+        "accepted_by_reference_class": {
+          "N": 2158
+        },
+        "not_ready_beats": 4
+      },
+      "118": {
+        "beats": 2278,
+        "accepted_into_template": 2121,
+        "accepted_by_reference_class": {
+          "N": 2113,
+          "S": 8
+        },
+        "not_ready_beats": 4
+      },
+      "119": {
+        "beats": 1987,
+        "accepted_into_template": 1102,
+        "accepted_by_reference_class": {
+          "V": 1,
+          "N": 1101
+        },
+        "not_ready_beats": 5
+      },
+      "122": {
+        "beats": 2476,
+        "accepted_into_template": 2473,
+        "accepted_by_reference_class": {
+          "N": 2473
+        },
+        "not_ready_beats": 4
+      },
+      "124": {
+        "beats": 1619,
+        "accepted_into_template": 1549,
+        "accepted_by_reference_class": {
+          "N": 1518,
+          "S": 30,
+          "F": 1
+        },
+        "not_ready_beats": 4
+      },
+      "201": {
+        "beats": 1963,
+        "accepted_into_template": 1068,
+        "accepted_by_reference_class": {
+          "N": 1068
+        },
+        "not_ready_beats": 4
+      },
+      "202": {
+        "beats": 2136,
+        "accepted_into_template": 1617,
+        "accepted_by_reference_class": {
+          "N": 1617
+        },
+        "not_ready_beats": 4
+      },
+      "203": {
+        "beats": 2980,
+        "accepted_into_template": 809,
+        "accepted_by_reference_class": {
+          "N": 808,
+          "Q": 1
+        },
+        "not_ready_beats": 33
+      },
+      "208": {
+        "beats": 2955,
+        "accepted_into_template": 703,
+        "accepted_by_reference_class": {
+          "V": 154,
+          "F": 48,
+          "N": 501
+        },
+        "not_ready_beats": 17
+      },
+      "209": {
+        "beats": 3005,
+        "accepted_into_template": 2682,
+        "accepted_by_reference_class": {
+          "N": 2487,
+          "S": 195
+        },
+        "not_ready_beats": 4
+      },
+      "215": {
+        "beats": 3363,
+        "accepted_into_template": 3068,
+        "accepted_by_reference_class": {
+          "N": 3068
+        },
+        "not_ready_beats": 4
+      },
+      "220": {
+        "beats": 2048,
+        "accepted_into_template": 1911,
+        "accepted_by_reference_class": {
+          "N": 1904,
+          "S": 7
+        },
+        "not_ready_beats": 4
+      },
+      "230": {
+        "beats": 2256,
+        "accepted_into_template": 1313,
+        "accepted_by_reference_class": {
+          "N": 1313
+        },
+        "not_ready_beats": 19
+      },
+      "108": {
+        "beats": 1763,
+        "accepted_into_template": 1033,
+        "accepted_by_reference_class": {
+          "N": 1033
+        },
+        "not_ready_beats": 19
+      },
+      "114": {
+        "beats": 1879,
+        "accepted_into_template": 1783,
+        "accepted_by_reference_class": {
+          "N": 1779,
+          "S": 4
+        },
+        "not_ready_beats": 4
+      },
+      "205": {
+        "beats": 2656,
+        "accepted_into_template": 2540,
+        "accepted_by_reference_class": {
+          "N": 2533,
+          "F": 7
+        },
+        "not_ready_beats": 4
+      },
+      "207": {
+        "beats": 1860,
+        "accepted_into_template": 1526,
+        "accepted_by_reference_class": {
+          "V": 60,
+          "N": 1405,
+          "S": 61
+        },
+        "not_ready_beats": 130
+      },
+      "223": {
+        "beats": 2605,
+        "accepted_into_template": 1918,
+        "accepted_by_reference_class": {
+          "N": 1795,
+          "V": 87,
+          "F": 12,
+          "S": 24
+        },
+        "not_ready_beats": 147
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "classes": ["N", "S", "V", "F", "Q"],
+  "class_names": {
+    "N": "Non-ectopic (normal, bundle branch block, escape)",
+    "S": "Supraventricular ectopic",
+    "V": "Ventricular ectopic",
+    "F": "Fusion of ventricular and normal",
+    "Q": "Unknown / unclassifiable (incl. paced)"
+  },
+  "groups": {
+    "N": ["N", "L", "R", "e", "j"],
+    "S": ["A", "a", "J", "S"],
+    "V": ["V", "E"],
+    "F": ["F"],
+    "Q": ["/", "f", "Q"]
+  },
+  "mapping_source": "ANSI/AAMI EC57 heartbeat classes as applied to MIT-BIH symbols in de Chazal P, O'Dwyer M, Reilly RB. IEEE Trans Biomed Eng 51(7):1196-1206, 2004 (doi:10.1109/TBME.2004.827359), Table I. Symbol meanings verified against the PhysioNet annotation-code table (https://archive.physionet.org/physiobank/annotations.shtml).",
+  "excluded_symbols": {
+    "!": "Ventricular flutter wave. PhysioNet lists it as a NON-beat annotation; de Chazal Table I does not map it. Some papers assign it to V; we exclude it and report its count.",
+    "x": "Non-conducted P-wave (blocked APC): no QRS complex, non-beat.",
+    "|": "Isolated QRS-like artifact: non-beat.",
+    "~": "Change in signal quality: non-beat.",
+    "+": "Rhythm change: non-beat.",
+    "\"": "Comment annotation: non-beat.",
+    "[": "Start of ventricular flutter/fibrillation: non-beat.",
+    "]": "End of ventricular flutter/fibrillation: non-beat.",
+    "^": "Non-captured pacemaker artifact: non-beat.",
+    "=": "Measurement annotation: non-beat.",
+    "p": "P-wave peak: non-beat.", "t": "T-wave peak: non-beat.", "u": "U-wave peak: non-beat.",
+    "s": "ST change: non-beat.", "T": "T-wave change: non-beat.", "*": "Systole: non-beat.", "D": "Diastole: non-beat.",
+    "(": "Waveform onset: non-beat.", ")": "Waveform end: non-beat.", "`": "PQ junction: non-beat.", "'": "J-point: non-beat.", "@": "Link to external data: non-beat."
+  },
+  "rr_reference_symbols_note": "Timing (RR) features use the positions of every annotation that is a beat in the mapping above (any class), never the label itself. Excluded symbols are not treated as beats.",
+  "unmapped_policy": "Any symbol in neither 'groups' nor 'excluded_symbols' is excluded, counted, and reported as 'unmapped'; it is never silently assigned to a class.",
+  "insufficient_support_threshold": 50
+}

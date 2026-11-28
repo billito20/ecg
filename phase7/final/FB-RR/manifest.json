@@ -1,0 +1,264 @@
+{
+ "name": "FB-RR",
+ "status": "research prototype; retained as experimental (Phase 7); not promoted, not a medical device",
+ "decision_rule": "per beat: mean softmax of the 3 P6-T2 members if the quarantine template is valid (computed from earlier beats), else mean softmax of the 3 RR-only members",
+ "t2_members": [
+  {
+   "seed": 42,
+   "weights": "phase6/final/P6-T2/s42.pt",
+   "meta": "phase6/final/P6-T2/s42.json"
+  },
+  {
+   "seed": 1,
+   "weights": "phase6/final/P6-T2/s1.pt",
+   "meta": "phase6/final/P6-T2/s1.json"
+  },
+  {
+   "seed": 2,
+   "weights": "phase6/final/P6-T2/s2.pt",
+   "meta": "phase6/final/P6-T2/s2.json"
+  }
+ ],
+ "rr_members": [
+  {
+   "seed": 42,
+   "weights": "phase7/final/FB-RR/rr_s42.pt",
+   "meta": "phase7/final/FB-RR/rr_s42.json"
+  },
+  {
+   "seed": 1,
+   "weights": "phase7/final/FB-RR/rr_s1.pt",
+   "meta": "phase7/final/FB-RR/rr_s1.json"
+  },
+  {
+   "seed": 2,
+   "weights": "phase7/final/FB-RR/rr_s2.pt",
+   "meta": "phase7/final/FB-RR/rr_s2.json"
+  }
+ ],
+ "checksums": {
+  "phase6/final/P6-T2/s42.pt": "564b1528eb6954ea6a50dfb15970deae403e4ac1b958561ffd863b14d4a655cd",
+  "phase6/final/P6-T2/s42.json": "bc848480a8ef6cb3c8530852d0e3f65119e8097b5b2bdb6f27f0d15f5585bb8c",
+  "phase6/final/P6-T2/s1.pt": "eb6baa32137b3278b13549c482ca4d29a4308072671954b6771487f330f2e6c7",
+  "phase6/final/P6-T2/s1.json": "162bc4942c3fbcb1e864e0563e95668b9e03d6085cf78878273191ae11aadaa3",
+  "phase6/final/P6-T2/s2.pt": "43256b01dbc26cd01f4616b300c366b968b214099a767d6fefbbf1b4914be1b5",
+  "phase6/final/P6-T2/s2.json": "6db1d4ac4026345b6b8aad9756279d20d9277a52671bd5285977c92238ce0407",
+  "phase7/final/FB-RR/rr_s42.pt": "6657d789b00946092901e6d59304bd06d140461cbf83561f9977221dc3986b00",
+  "phase7/final/FB-RR/rr_s42.json": "c8be6121b7910aad1aae7f07315ce8d5093a12acc2889f82c2bc51a761e708bb",
+  "phase7/final/FB-RR/rr_s1.pt": "8f07eb867796c782a21be641685ee6d5b4356b05c2567d1048e968c057898e83",
+  "phase7/final/FB-RR/rr_s1.json": "dc8c10d4568d7f335de2e1bda08b51fe0f903133e0a87bcaf3320d28da53944b",
+  "phase7/final/FB-RR/rr_s2.pt": "a0b3c664bddfc77270a35b3ffe3ea317f7d03bdc8f7f4354ea0863edc5cda2b2",
+  "phase7/final/FB-RR/rr_s2.json": "8ac032f14ff65e18596e429b84c0f5ea3abc99022f9d09a9a7e362ba7ce6cc1c"
+ },
+ "t2_config": {
+  "_note": "Defaults merged under every Phase-4 experiment config. Changing this file changes every experiment: do not edit after results exist; add a new experiment instead.",
+  "data": {
+   "filter": "causal",
+   "pre_samples": 90,
+   "post_samples": 126,
+   "use_post_rr": false,
+   "delay_compensation_samples": 2
+  },
+  "template_v1": {
+   "history_beats": 20,
+   "min_beats_for_template": 3,
+   "correlation_threshold": 0.9,
+   "rr_gate": [
+    0.85,
+    1.2
+   ],
+   "reset_after_rejections": 50
+  },
+  "template_v2": {
+   "history_beats": 20,
+   "correlation_threshold": 0.95,
+   "rr_gate_current": [
+    0.88,
+    1.15
+   ],
+   "rr_gate_previous": [
+    0.85,
+    1.2
+   ],
+   "bootstrap_candidates": 8,
+   "bootstrap_min": 5,
+   "reset_after_rejections": 50,
+   "stale_limit": 30,
+   "min_consistency": 0.9
+  },
+  "rr_v2": {
+   "base_beats": 32,
+   "min_beats": 4,
+   "irregularity_beats": 16,
+   "premature_ratio": 0.85,
+   "mad_floor_s": 0.02,
+   "default_rr_s": 0.8
+  },
+  "inputs": {
+   "channels": [
+    "diff_v3"
+   ],
+   "side_blocks": [
+    "timing_v1",
+    "amplitude",
+    "pr_v3",
+    "rr_v2"
+   ],
+   "legacy_phase3": false
+  },
+  "model": {
+   "type": "cnn",
+   "arch": "compact",
+   "C": 0.1,
+   "morphology_points": 32
+  },
+  "training": {
+   "epochs": 12,
+   "device": "cuda",
+   "threads": 6,
+   "learning_rate": 0.001,
+   "weight_decay": 0.0001,
+   "batch_size": 256,
+   "class_weight_cap": 10.0,
+   "focal_gamma": 0.0,
+   "patient_balance_alpha": 0,
+   "f_weight": null
+  },
+  "seeds": [
+   42,
+   1,
+   2
+  ],
+  "cycle": 1,
+  "parent": "P6-R0",
+  "hypothesis": "C quarantine: a candidate is admitted only after the next beat shows no compensatory pause (next interval 0.85-1.2 x baseline) and similar morphology (corr >= 0.9); premature V followed by a pause can no longer enter the template.",
+  "template_v3": {
+   "history_beats": 20,
+   "correlation_threshold": 0.95,
+   "rr_gate_current": [
+    0.88,
+    1.15
+   ],
+   "rr_gate_previous": [
+    0.85,
+    1.2
+   ],
+   "bootstrap_candidates": 8,
+   "bootstrap_min": 5,
+   "reset_after_rejections": 50,
+   "stale_limit": 30,
+   "min_consistency": 0.9,
+   "quarantine": {
+    "post_gate": [
+     0.85,
+     1.2
+    ],
+    "next_corr": 0.9
+   }
+  },
+  "id": "P6-T2",
+  "flags": {
+   "causal_inputs": true,
+   "future_information": false,
+   "rr_history": true,
+   "morphology_history": false
+  }
+ },
+ "adaptation": {
+  "packaged_mode": "gain",
+  "reference_ptp_mv": [
+   1.2183721899986266,
+   3.105699098110199
+  ],
+  "evaluation": "phase7/results/round3_adaptation.json",
+  "adoption": {
+   "gain": {
+    "safe_on_nominal": true,
+    "helps_a_stress_condition": true,
+    "adopted": true
+   },
+   "pol": {
+    "safe_on_nominal": false,
+    "helps_a_stress_condition": false,
+    "adopted": false
+   },
+   "gain+pol": {
+    "safe_on_nominal": false,
+    "helps_a_stress_condition": false,
+    "adopted": false
+   }
+  }
+ },
+ "input_contract": "one MLII-like lead, calibrated mV, 360 Hz, beat positions supplied; window -250..+350 ms; causal processing",
+ "development_cv_estimate": {
+  "confirmation": {
+   "macro_f1_supported": 0.5077504111493357,
+   "macro_f1_NSV": 0.6657575647379793,
+   "N_precision": 0.9866130334316989,
+   "N_recall": 0.91243934869021,
+   "S_precision": 0.22907411753168735,
+   "S_recall": 0.5404141616566466,
+   "V_precision": 0.6313415626170532,
+   "V_recall": 0.8588564924262324,
+   "F_precision": 0.022733264686917293,
+   "F_recall": 0.06586345381526104,
+   "N_to_S_rate": 0.03214780471844566,
+   "N_to_V_rate": 0.03075552214077369,
+   "N_to_F_rate": 0.0233555402404472,
+   "N_f1": 0.948070131190348,
+   "S_f1": 0.3215483624715403,
+   "V_f1": 0.7276542005520498,
+   "F_f1": 0.033728950383405024,
+   "macro_f1_supported_sd": 0.004243657057404978,
+   "ci_supported": [
+    0.43843442296810436,
+    0.5773215911640811
+   ],
+   "ci_NSV": [
+    0.577731289669345,
+    0.7521671974738727
+   ],
+   "patient_macro_recall_median": 0.8361844904151942,
+   "patient_macro_recall_q25": 0.6897399382770995,
+   "patient_macro_recall_q75": 0.9577469051514498,
+   "patient_macro_recall_min": 0.5501197769239763
+  },
+  "selection": {
+   "macro_f1_supported": 0.5088941739892396,
+   "macro_f1_NSV": 0.6644287151286722,
+   "N_precision": 0.9873103209414055,
+   "N_recall": 0.9100585454823911,
+   "S_precision": 0.20753546030444345,
+   "S_recall": 0.5848363393453574,
+   "V_precision": 0.6578734592758849,
+   "V_recall": 0.8453725593205498,
+   "F_precision": 0.028167814999604024,
+   "F_recall": 0.08514056224899598,
+   "N_to_S_rate": 0.03987497302452506,
+   "N_to_V_rate": 0.026724864078413357,
+   "N_to_F_rate": 0.023014431008917566,
+   "N_f1": 0.9471058193351493,
+   "S_f1": 0.30634531428547845,
+   "V_f1": 0.7398350117653886,
+   "F_f1": 0.042290550570942075,
+   "macro_f1_supported_sd": 0.0005727416163904466,
+   "ci_supported": [
+    0.4411257475124944,
+    0.5763640386905965
+   ],
+   "ci_NSV": [
+    0.5807679518782808,
+    0.7490897594560616
+   ],
+   "patient_macro_recall_median": 0.8222880450316239,
+   "patient_macro_recall_q25": 0.6973854615604509,
+   "patient_macro_recall_q75": 0.9646156501341759,
+   "patient_macro_recall_min": 0.5746469523211318
+  }
+ },
+ "not_used": [
+  "frozen MIT-BIH test partition",
+  "INCART",
+  "reserved SVDB"
+ ]
+}
