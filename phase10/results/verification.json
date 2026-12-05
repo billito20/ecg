@@ -539,7 +539,7 @@
       "ventricular_missed": 76,
       "sensitivity": 0.9951976496732519,
       "precision": 0.992338315931796,
-      "desktop_batch_samples_per_second": 14588566.798644712
+      "desktop_batch_samples_per_second": 15928617.63148986
     },
     "record_106_xqrs": {
       "tp": 1937,
@@ -595,6 +595,8 @@
     "106": {
       "samples": 43200,
       "matched_pvc_markers": 20,
+      "matched_pvc_alerts": 1,
+      "matched_af_alerts": 0,
       "matched_status_updates": 19,
       "last_status": {
         "type": "status",
@@ -616,6 +618,8 @@
     "201": {
       "samples": 43200,
       "matched_pvc_markers": 0,
+      "matched_pvc_alerts": 0,
+      "matched_af_alerts": 1,
       "matched_status_updates": 19,
       "last_status": {
         "type": "status",
@@ -637,6 +641,8 @@
     "122": {
       "samples": 133200,
       "matched_pvc_markers": 0,
+      "matched_pvc_alerts": 0,
+      "matched_af_alerts": 0,
       "matched_status_updates": 69,
       "last_status": {
         "type": "status",

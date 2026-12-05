@@ -15,7 +15,7 @@ Both files use UTF-8 JSON Lines, with one object per line. Each `session` starts
 | `samples` | `first_sample`, `sample_values_mv` and `lead_off` as zero-based offsets within the packet. Invalid sample values are `null`. |
 | `beat` | `peak_sample`, `available_sample`, `status` and `label` of `PVC` or `null` |
 | `status` | `sample`, `rhythm` of `NSR`, `AFib` or `null`, `signal_quality`, `heart_rate_bpm` and the `hrv` object |
-| `alert` | `label`, `sample` and `state` of `occurrence` for PVC, or `start` and `end` for AFib. These are research alert outputs. |
+| `alert` | `label`, `sample` and `state` of `occurrence` for PVC, or `start` and `end` for AFib. These are research alert outputs. A PVC cluster notifies once, at its first confident flag or its second flag. A low-confidence isolated PVC keeps its `beat` marker without an alert. AFib starts after four confirming windows and ends after 60 s of non-AFib windows. Unavailable windows hold the AFib state for up to 120 s. See the [alert policy pre-registration](ALERT_POLICY_PREREGISTRATION.md). |
 | `stream_state` | Sequence gap, malformed input or serial timeout. Clear stale values and wait for the following session. |
 
 The HRV object reports `rmssd_ms`, `sdnn_ms`, `pnn50_pct`, a 300-second window, an NN interval count and a successive-pair count. Show an unavailable state when an HRV value is `null`. The runtime requires adequate signal and five minutes of eligible NSR status updates before it estimates HRV.

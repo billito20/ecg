@@ -14,6 +14,7 @@ import torch
 
 from ecgml.common import ROOT, load_json, save_json, sha256
 from ecgml.cnn import pick_device
+from ecgml.phase10.alerts import PVC_ALERT_PROB
 from ecgml.phase10.evaluation import score, summarize
 from ecgml.phase10.features import Inputs
 from ecgml.phase10.models import (
@@ -70,8 +71,8 @@ def subsets(records):
                                  for dataset in ('mitdb', 'ltafdb')}}
 
 
-def metrics(records, models, threshold):
-    scored = [score(data, models, threshold) for data in records]
+def metrics(records, models, threshold, pvc_alert_prob=PVC_ALERT_PROB['cnn']):
+    scored = [score(data, models, threshold, pvc_alert_prob) for data in records]
     return {name: summarize(rows) for name, rows in subsets(scored).items()}
 
 

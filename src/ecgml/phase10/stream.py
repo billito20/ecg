@@ -4,7 +4,7 @@ from collections import deque
 
 import numpy as np
 
-from .alerts import Alerts
+from .alerts import PVC_ALERT_PROB, Alerts
 from .features import BeatTemplate, Inputs, beat_inputs, qrs_change, rhythm_row, rr_inputs
 from .frontend import FS, POST, PRE, RHYTHM_SAMPLES, RHYTHM_STEP, Frontend
 from .hrv import WINDOW_S, heart_rate, measurements, unavailable
@@ -28,12 +28,12 @@ def sample_packet(first, mv, off):
 
 
 class Stream:
-    def __init__(self, models, threshold, first_sample=0):
+    def __init__(self, models, threshold, first_sample=0, pvc_alert_prob=PVC_ALERT_PROB['cnn']):
         self.models, self.threshold = models, threshold
         self.offset = first_sample
         self.frontend = Frontend()
         self.template = BeatTemplate()
-        self.alerts = Alerts()
+        self.alerts = Alerts(pvc_prob=pvc_alert_prob)
         self.filtered = np.empty(0, np.float32)
         self.bad = np.empty(0, bool)
         self.off = np.empty(0, bool)
@@ -52,13 +52,16 @@ class Stream:
         candidates = np.arange(self.processed - context_start, available - context_start)
         good = np.array([b >= PRE and not self.bad[b-PRE:b+POST].any() for b in context[candidates]], dtype=bool)
         labels = np.full(len(candidates), -1, dtype=np.int8)
+        pvc_prob = np.zeros(len(candidates), dtype=np.float32)
         if good.any():
             inputs = beat_inputs(self.filtered, context, rr_inputs(context), candidates[good])
             inputs = self.template.augment(inputs, context[candidates[good]] + self.start)
-            labels[good] = beat_decisions(self.models['beat'].scores(inputs), self.threshold)
+            scores = self.models['beat'].scores(inputs)
+            labels[good] = beat_decisions(scores, self.threshold)
+            pvc_prob[good] = scores[:, 1]
 
         messages = []
-        for i, code in zip(range(self.processed, available), labels):
+        for i, code, probability in zip(range(self.processed, available), labels, pvc_prob):
             peak = int(self.peaks[i, 0])
             time = int(ready[i])
             self.history.append((peak, time, int(code)))
@@ -67,7 +70,7 @@ class Stream:
             messages.append({'type': 'beat', 'peak_sample': peak, 'available_sample': time,
                              'label': 'PVC' if code == 1 else None,
                              'status': 'ok' if code >= 0 else 'unreliable'})
-            if code == 1 and self.alerts.pvc(peak):
+            if code == 1 and self.alerts.pvc(peak, float(probability)):
                 messages.append({'type': 'alert', 'label': 'PVC', 'state': 'occurrence', 'sample': time,
                                  'peak_sample': peak})
         self.processed = available
@@ -76,26 +79,27 @@ class Stream:
     def _rhythm(self, end):
         stop = end - self.start
         if self.off[max(0, stop-FS):stop].any():
-            return None, 'lead_off'
+            return None, 'lead_off', None
         if self.bad[max(0, stop-FS):stop].any():
-            return None, 'unreliable'
+            return None, 'unreliable', None
         if end < RHYTHM_SAMPLES:
-            return None, 'warming_up'
+            return None, 'warming_up', None
         if self.bad[stop-RHYTHM_SAMPLES:stop].any():
-            return None, 'warming_up'
+            return None, 'warming_up', None
         first = np.searchsorted(self.peaks[:, 0], end-RHYTHM_SAMPLES)
         last = np.searchsorted(self.peaks[:, 0], end)
         peaks = self.peaks[first:last]
         change = qrs_change(self.filtered[:stop], peaks[:, 0] - self.start)
         prepared = rhythm_row(peaks[:, 0], peaks[:, 1], change, end)
         if prepared is None:
-            return None, 'insufficient_beats'
+            return None, 'insufficient_beats', None
         series, side = prepared
-        code = self.models['rhythm'].scores(Inputs(series[None, :], side[None, :]))[0].argmax()
-        return (RHYTHMS[code] if code < 2 else None), 'ok'
+        scores = self.models['rhythm'].scores(Inputs(series[None, :], side[None, :]))[0]
+        code = scores.argmax()
+        return (RHYTHMS[code] if code < 2 else None), 'ok', float(scores[1])
 
     def _status(self, end):
-        label, quality = self._rhythm(end)
+        label, quality, af_prob = self._rhythm(end)
         self.rhythms.append(label)
         while self.history and self.history[0][0] < end - WINDOW_S * FS:
             self.history.popleft()
@@ -116,7 +120,7 @@ class Stream:
         when = end + self.offset
         messages = [{'type': 'status', 'sample': when, 'rhythm': label, 'signal_quality': quality,
                      'heart_rate_bpm': rate, 'hrv': hrv}]
-        event = self.alerts.rhythm(label)
+        event = self.alerts.rhythm(label, af_prob, available=quality == 'ok')
         if event:
             messages.append({'type': 'alert', 'label': 'AFib', 'state': event, 'sample': when})
         return messages

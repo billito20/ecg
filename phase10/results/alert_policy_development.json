@@ -1,0 +1,900 @@
+{
+  "policy": {
+    "pvc_gap_s": 5.0,
+    "pvc_alert_probability": {
+      "cnn": 0.95,
+      "svm": 0.0
+    },
+    "af_confirm_windows": 4,
+    "af_confirm_mean_probability": 0.7,
+    "af_clear_windows": 12,
+    "af_hold_unavailable_windows": 24,
+    "legacy_af": {
+      "af_confirm": 2,
+      "af_clear": 3,
+      "af_prob": 0.0,
+      "af_hold": null
+    }
+  },
+  "alerts_sha256": "10f5712cc3750efa7df844c0b7dac60499370a6a4db678fa10482defab971ff4",
+  "evaluation_sha256": "fe2ca8f0df980df1dce19827af57053de501c8be016b055e67f6669f5501f633",
+  "selection_sha256": "83b5fcc8fdb3213319ad1834d96788ff7c3ec1fdb81f51ce0e3e7e5ebee6f204",
+  "families": {
+    "svm": {
+      "train": {
+        "pooled": {
+          "pvc_true_clusters": {
+            "first_report_policy": 1343,
+            "revised_policy": 1343
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 2.4789311408016443,
+            "revised_policy": 2.4789311408016443
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 1.775950668036999,
+            "revised_policy": 0.3699897225077081
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 108,
+            "revised_policy": 2
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 29,
+            "revised_policy": 15
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 228,
+            "revised_policy": 229
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 84,
+            "revised_policy": 85
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 1.738951695786228,
+            "revised_policy": 0.3329907502569373
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.868872650733393,
+            "revised_policy": 0.973380195045794
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.8702727476845356,
+            "revised_policy": 0.8772519319157533
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 29.344444444444445,
+            "revised_policy": 41.041666666666664
+          },
+          "af_reference_episodes": 238,
+          "af_reference_episodes_at_least_30s": 88,
+          "pvc_reference_clusters": 1437,
+          "hours": 27.02777777777778,
+          "records": 30
+        },
+        "mitdb": {
+          "pvc_true_clusters": {
+            "first_report_policy": 554,
+            "revised_policy": 554
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 3.655384615384615,
+            "revised_policy": 3.655384615384615
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 2.9907692307692306,
+            "revised_policy": 0.7753846153846153
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 2,
+            "revised_policy": 0
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 14,
+            "revised_policy": 5
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 23,
+            "revised_policy": 22
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 19,
+            "revised_policy": 18
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 2.88,
+            "revised_policy": 0.6646153846153846
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.7542966397118853,
+            "revised_policy": 0.8448980748283758
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.666428703875394,
+            "revised_policy": 0.7072637034434294
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 31.18472222222222,
+            "revised_policy": 41.041666666666664
+          },
+          "af_reference_episodes": 28,
+          "af_reference_episodes_at_least_30s": 21,
+          "pvc_reference_clusters": 583,
+          "hours": 9.027777777777779,
+          "records": 18
+        },
+        "ltafdb": {
+          "pvc_true_clusters": {
+            "first_report_policy": 789,
+            "revised_policy": 789
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 1.8888888888888888,
+            "revised_policy": 1.8888888888888888
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 1.1666666666666667,
+            "revised_policy": 0.16666666666666666
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 106,
+            "revised_policy": 2
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 15,
+            "revised_policy": 10
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 205,
+            "revised_policy": 207
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 65,
+            "revised_policy": 67
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 1.1666666666666667,
+            "revised_policy": 0.16666666666666666
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.8753368781131309,
+            "revised_policy": 0.9806289867597969
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.8834097535909754,
+            "revised_policy": 0.8876221557720545
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 29.344444444444445,
+            "revised_policy": 42.3625
+          },
+          "af_reference_episodes": 210,
+          "af_reference_episodes_at_least_30s": 67,
+          "pvc_reference_clusters": 854,
+          "hours": 18.0,
+          "records": 12
+        },
+        "bootstrap": {
+          "unit": "recording",
+          "resamples": 10000,
+          "seed": 42,
+          "statistics": {
+            "pvc_false_alerts_per_hour": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "pvc_true_clusters": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_false_alerts_per_hour": {
+              "difference_revised_minus_first": -1.4059609455292907,
+              "ci95": [
+                -2.995578185716199,
+                -0.3330763299922899
+              ],
+              "ci_includes_zero": false
+            },
+            "af_duplicate_alerts": {
+              "difference_revised_minus_first": -106.0,
+              "ci95": [
+                -233.0,
+                -5.0
+              ],
+              "ci_includes_zero": false
+            },
+            "af_episodes_overlap": {
+              "difference_revised_minus_first": 1.0,
+              "ci95": [
+                -3.0,
+                6.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_overlap_at_least_30s": {
+              "difference_revised_minus_first": 1.0,
+              "ci95": [
+                -3.0,
+                6.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_start_in_episode": {
+              "difference_revised_minus_first": -14.0,
+              "ci95": [
+                -29.0,
+                -3.0
+              ],
+              "ci_includes_zero": false
+            }
+          }
+        }
+      },
+      "validation": {
+        "pooled": {
+          "pvc_true_clusters": {
+            "first_report_policy": 463,
+            "revised_policy": 463
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 8.59336931380108,
+            "revised_policy": 8.59336931380108
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 2.0983808789514264,
+            "revised_policy": 0.5995373939861218
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 25,
+            "revised_policy": 4
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 4,
+            "revised_policy": 4
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 5,
+            "revised_policy": 5
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 5,
+            "revised_policy": 5
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 2.0983808789514264,
+            "revised_policy": 0.5995373939861218
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.8238908998491029,
+            "revised_policy": 0.913328037971484
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.949310991422302,
+            "revised_policy": 0.9681940977829981
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 78.03888888888889,
+            "revised_policy": 88.03888888888889
+          },
+          "af_reference_episodes": 6,
+          "af_reference_episodes_at_least_30s": 5,
+          "pvc_reference_clusters": 581,
+          "hours": 10.007716049382715,
+          "records": 10
+        },
+        "mitdb": {
+          "pvc_true_clusters": {
+            "first_report_policy": 107,
+            "revised_policy": 107
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 12.760615384615384,
+            "revised_policy": 12.760615384615384
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 5.582769230769231,
+            "revised_policy": 1.595076923076923
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 0,
+            "revised_policy": 0
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 0,
+            "revised_policy": 0
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 0,
+            "revised_policy": 0
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 0,
+            "revised_policy": 0
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 5.582769230769231,
+            "revised_policy": 1.595076923076923
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.0,
+            "revised_policy": 0.0
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.0,
+            "revised_policy": 0.0
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": null,
+            "revised_policy": null
+          },
+          "af_reference_episodes": 0,
+          "af_reference_episodes_at_least_30s": 0,
+          "pvc_reference_clusters": 129,
+          "hours": 2.507716049382716,
+          "records": 5
+        },
+        "ltafdb": {
+          "pvc_true_clusters": {
+            "first_report_policy": 356,
+            "revised_policy": 356
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 7.2,
+            "revised_policy": 7.2
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 0.9333333333333333,
+            "revised_policy": 0.26666666666666666
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 25,
+            "revised_policy": 4
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 4,
+            "revised_policy": 4
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 5,
+            "revised_policy": 5
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 5,
+            "revised_policy": 5
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 0.9333333333333333,
+            "revised_policy": 0.26666666666666666
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.8238908998491029,
+            "revised_policy": 0.913328037971484
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.9817419647646161,
+            "revised_policy": 0.9888094167041536
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 78.03888888888889,
+            "revised_policy": 88.03888888888889
+          },
+          "af_reference_episodes": 6,
+          "af_reference_episodes_at_least_30s": 5,
+          "pvc_reference_clusters": 452,
+          "hours": 7.5,
+          "records": 5
+        },
+        "bootstrap": {
+          "unit": "recording",
+          "resamples": 10000,
+          "seed": 42,
+          "statistics": {
+            "pvc_false_alerts_per_hour": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "pvc_true_clusters": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_false_alerts_per_hour": {
+              "difference_revised_minus_first": -1.4988434849653047,
+              "ci95": [
+                -2.852112676056338,
+                -0.583108368684921
+              ],
+              "ci_includes_zero": false
+            },
+            "af_duplicate_alerts": {
+              "difference_revised_minus_first": -21.0,
+              "ci95": [
+                -63.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_overlap": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_overlap_at_least_30s": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_start_in_episode": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            }
+          }
+        }
+      }
+    },
+    "cnn": {
+      "train": {
+        "pooled": {
+          "pvc_true_clusters": {
+            "first_report_policy": 1286,
+            "revised_policy": 1266
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 1.553956834532374,
+            "revised_policy": 1.4059609455292907
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 1.9239465570400822,
+            "revised_policy": 0.8139773895169579
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 111,
+            "revised_policy": 2
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 42,
+            "revised_policy": 18
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 176,
+            "revised_policy": 196
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 82,
+            "revised_policy": 83
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 1.775950668036999,
+            "revised_policy": 0.7399794450154162
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.850404627244776,
+            "revised_policy": 0.9635980348702207
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.854951940412873,
+            "revised_policy": 0.8520819168442441
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 26.82638888888889,
+            "revised_policy": 37.78888888888889
+          },
+          "af_reference_episodes": 238,
+          "af_reference_episodes_at_least_30s": 88,
+          "pvc_reference_clusters": 1437,
+          "hours": 27.02777777777778,
+          "records": 30
+        },
+        "mitdb": {
+          "pvc_true_clusters": {
+            "first_report_policy": 544,
+            "revised_policy": 542
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 0.9969230769230768,
+            "revised_policy": 0.8861538461538461
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 4.209230769230769,
+            "revised_policy": 2.215384615384615
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 3,
+            "revised_policy": 0
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 13,
+            "revised_policy": 6
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 20,
+            "revised_policy": 20
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 18,
+            "revised_policy": 17
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 4.209230769230769,
+            "revised_policy": 2.1046153846153843
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.6819762548874342,
+            "revised_policy": 0.7923960652875165
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.5491735676863275,
+            "revised_policy": 0.48748676565526144
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 39.96111111111111,
+            "revised_policy": 56.36944444444445
+          },
+          "af_reference_episodes": 28,
+          "af_reference_episodes_at_least_30s": 21,
+          "pvc_reference_clusters": 583,
+          "hours": 9.027777777777779,
+          "records": 18
+        },
+        "ltafdb": {
+          "pvc_true_clusters": {
+            "first_report_policy": 742,
+            "revised_policy": 724
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 1.8333333333333333,
+            "revised_policy": 1.6666666666666667
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 0.7777777777777778,
+            "revised_policy": 0.1111111111111111
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 108,
+            "revised_policy": 2
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 29,
+            "revised_policy": 12
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 156,
+            "revised_policy": 176
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 64,
+            "revised_policy": 66
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 0.5555555555555556,
+            "revised_policy": 0.05555555555555555
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.8599071338027381,
+            "revised_policy": 0.9732570241243833
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.8767961534282299,
+            "revised_policy": 0.8823963499731615
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 21.280555555555555,
+            "revised_policy": 33.24583333333334
+          },
+          "af_reference_episodes": 210,
+          "af_reference_episodes_at_least_30s": 67,
+          "pvc_reference_clusters": 854,
+          "hours": 18.0,
+          "records": 12
+        },
+        "bootstrap": {
+          "unit": "recording",
+          "resamples": 10000,
+          "seed": 42,
+          "statistics": {
+            "pvc_false_alerts_per_hour": {
+              "difference_revised_minus_first": -0.14799588900308325,
+              "ci95": [
+                -0.2901203860312407,
+                -0.03568085457849235
+              ],
+              "ci_includes_zero": false
+            },
+            "pvc_true_clusters": {
+              "difference_revised_minus_first": -20.0,
+              "ci95": [
+                -35.0,
+                -8.0
+              ],
+              "ci_includes_zero": false
+            },
+            "af_false_alerts_per_hour": {
+              "difference_revised_minus_first": -1.1099691675231242,
+              "ci95": [
+                -2.132922473562574,
+                -0.33299075025693725
+              ],
+              "ci_includes_zero": false
+            },
+            "af_duplicate_alerts": {
+              "difference_revised_minus_first": -109.0,
+              "ci95": [
+                -237.0,
+                -8.0
+              ],
+              "ci_includes_zero": false
+            },
+            "af_episodes_overlap": {
+              "difference_revised_minus_first": 20.0,
+              "ci95": [
+                -1.0,
+                58.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_overlap_at_least_30s": {
+              "difference_revised_minus_first": 1.0,
+              "ci95": [
+                -3.0,
+                6.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_start_in_episode": {
+              "difference_revised_minus_first": -24.0,
+              "ci95": [
+                -57.0,
+                -3.0
+              ],
+              "ci_includes_zero": false
+            }
+          }
+        }
+      },
+      "validation": {
+        "pooled": {
+          "pvc_true_clusters": {
+            "first_report_policy": 473,
+            "revised_policy": 468
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 7.094525828835776,
+            "revised_policy": 5.595682343870471
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 3.7970701619121052,
+            "revised_policy": 1.2989976869699307
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 26,
+            "revised_policy": 4
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 4,
+            "revised_policy": 4
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 5,
+            "revised_policy": 5
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 5,
+            "revised_policy": 5
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 3.7970701619121052,
+            "revised_policy": 1.2989976869699307
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.824202527508066,
+            "revised_policy": 0.913328037971484
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.8810230216892442,
+            "revised_policy": 0.8743239749411648
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 78.03888888888889,
+            "revised_policy": 88.03888888888889
+          },
+          "af_reference_episodes": 6,
+          "af_reference_episodes_at_least_30s": 5,
+          "pvc_reference_clusters": 581,
+          "hours": 10.007716049382715,
+          "records": 10
+        },
+        "mitdb": {
+          "pvc_true_clusters": {
+            "first_report_policy": 104,
+            "revised_policy": 103
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 8.374153846153847,
+            "revised_policy": 6.380307692307692
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 6.380307692307692,
+            "revised_policy": 2.7913846153846156
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 0,
+            "revised_policy": 0
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 0,
+            "revised_policy": 0
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 0,
+            "revised_policy": 0
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 0,
+            "revised_policy": 0
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 6.380307692307692,
+            "revised_policy": 2.7913846153846156
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.0,
+            "revised_policy": 0.0
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.0,
+            "revised_policy": 0.0
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": null,
+            "revised_policy": null
+          },
+          "af_reference_episodes": 0,
+          "af_reference_episodes_at_least_30s": 0,
+          "pvc_reference_clusters": 129,
+          "hours": 2.507716049382716,
+          "records": 5
+        },
+        "ltafdb": {
+          "pvc_true_clusters": {
+            "first_report_policy": 369,
+            "revised_policy": 365
+          },
+          "pvc_false_alerts_per_hour": {
+            "first_report_policy": 6.666666666666667,
+            "revised_policy": 5.333333333333333
+          },
+          "af_false_alerts_per_hour": {
+            "first_report_policy": 2.933333333333333,
+            "revised_policy": 0.8
+          },
+          "af_duplicate_alerts": {
+            "first_report_policy": 26,
+            "revised_policy": 4
+          },
+          "af_episodes_start_in_episode": {
+            "first_report_policy": 4,
+            "revised_policy": 4
+          },
+          "af_episodes_overlap": {
+            "first_report_policy": 5,
+            "revised_policy": 5
+          },
+          "af_episodes_overlap_at_least_30s": {
+            "first_report_policy": 5,
+            "revised_policy": 5
+          },
+          "af_overlap_false_alerts_per_hour": {
+            "first_report_policy": 2.933333333333333,
+            "revised_policy": 0.8
+          },
+          "af_duration_sensitivity": {
+            "first_report_policy": 0.824202527508066,
+            "revised_policy": 0.913328037971484
+          },
+          "af_duration_precision": {
+            "first_report_policy": 0.9123253229082825,
+            "revised_policy": 0.9118951808061951
+          },
+          "af_median_onset_delay_s": {
+            "first_report_policy": 78.03888888888889,
+            "revised_policy": 88.03888888888889
+          },
+          "af_reference_episodes": 6,
+          "af_reference_episodes_at_least_30s": 5,
+          "pvc_reference_clusters": 452,
+          "hours": 7.5,
+          "records": 5
+        },
+        "bootstrap": {
+          "unit": "recording",
+          "resamples": 10000,
+          "seed": 42,
+          "statistics": {
+            "pvc_false_alerts_per_hour": {
+              "difference_revised_minus_first": -1.4988434849653052,
+              "ci95": [
+                -3.0976098689282967,
+                -0.33299075025693714
+              ],
+              "ci_includes_zero": false
+            },
+            "pvc_true_clusters": {
+              "difference_revised_minus_first": -5.0,
+              "ci95": [
+                -12.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_false_alerts_per_hour": {
+              "difference_revised_minus_first": -2.4980724749421745,
+              "ci95": [
+                -4.55087358684481,
+                -0.7489886341745327
+              ],
+              "ci_includes_zero": false
+            },
+            "af_duplicate_alerts": {
+              "difference_revised_minus_first": -22.0,
+              "ci95": [
+                -66.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_overlap": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_overlap_at_least_30s": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            },
+            "af_episodes_start_in_episode": {
+              "difference_revised_minus_first": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "ci_includes_zero": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

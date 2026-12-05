@@ -57,6 +57,39 @@ The PVC policy emits an alert at the first flag and groups further flags while t
 
 Confirmation missed additional AFib episodes. The results support evaluation of this alert policy in replay and leave the live-alert requirement open. Phase 9's 441 and 228 per hour count individual false AAMI beat outputs on a different test set. The Phase 10 values above count PVC flags, grouped PVC alerts and AFib episodes with the stated denominators.
 
+### Alert policy revision, 2026-12-05
+
+The table above is the first policy and stays as recorded. A revised notification policy was chosen on training and validation records only and [pre-registered](../ALERT_POLICY_PREREGISTRATION.md) before it was scored on the held-out records. The models, beat markers and rhythm windows are unchanged. The held-out records had already been scored once with the first policy, so this is a second look at a seen set. The decision was **PASS**: all seven pre-registered gates were met, and the first-policy counts were reproduced exactly. [Full results](held_out_alert_policy.json) · [Development results](alert_policy_development.json)
+
+The revision targets two causes found on development records. First, a rhythm window becomes unavailable when any of its samples is quality flagged, and the first policy ended an AFib alert after 15 s of unavailable or non-AFib windows. Each later AFib window then started a new alert inside the same episode. Second, the episode measure credits only alert starts. Long Term AF annotations split long AF into fragments separated by a few seconds of other rhythm. An alert that stays active through the whole AF run is therefore credited for one fragment only.
+
+- **AFib.** An alert starts after four available AFib windows with a mean AFib probability of at least 0.7. It ends after 12 available non-AFib windows (60 s) or 24 unavailable windows (120 s). Unavailable windows neither confirm nor clear.
+- **PVC, CNN.** A cluster notifies at its first flag with a PVC probability of at least 0.95, otherwise at its second flag within the cluster. A low-confidence isolated flag still appears as a PVC marker without a notification. The SVM keeps the first policy because its probabilities use another scale.
+- **Overlap measure, added.** An episode is detected when an alert is active during it, as in the ANSI/AAMI EC57 episode convention. The start-in-episode measure is still reported beside it.
+
+CNN, 29 held-out recordings, 22.53 h. The intervals come from a paired bootstrap with the recording as the resampling unit.
+
+| Measure | First policy | Revised | Revised minus first, 95% CI |
+|---|---:|---:|---|
+| AFib false alerts per hour, start-in-episode | 4.84 | **1.33** | −3.51 [−5.48, −1.79] |
+| AFib duplicate alerts | 37 | **2** | −35 [−97, 0] |
+| AFib episodes with an active alert (overlap) | 75 / 82 | **78 / 82** | +3 [0, +8] |
+| AFib episodes of at least 30 s, overlap | 31 / 31 | 31 / 31 | 0 |
+| AFib episodes alerted at onset (start-in-episode) | 17 / 82 | 8 / 82 | −9 [−20, −1] |
+| AFib time covered by an alert | 89.5% | 94.5% | |
+| Alert time inside annotated AFib | 69.5% | 67.1% | |
+| Median AFib onset delay, start-in-episode | 27.4 s | 41.2 s | |
+| PVC false cluster alerts per hour | 3.51 | **2.71** | −0.80 [−1.53, −0.27] |
+| PVC reference clusters notified | 1,099 / 1,309 | 1,087 / 1,309 | −12 [−30, −1] |
+| PVC beat sensitivity, AFib and NSR window sensitivity | 80.33%, 87.29%, 92.00% | unchanged | |
+
+- The first policy already had an alert active during 75 of the 82 episodes. The 17 / 82 figure mainly reflected the start-only credit and the fragmented annotations. Under the revised policy the start-in-episode count fell to 8 / 82, as pre-registered. Most remaining episodes are continuations already covered by an open alert.
+- The overlap gain of three episodes cannot be distinguished from zero. Alerts now stay open up to 60 s after AFib stops, and up to 120 s through unavailable windows. This lingering can cover a nearby short episode and lowered the share of alert time inside annotated AFib from 69.5% to 67.1%.
+- The confirmation costs about 14 s of median onset delay. The PVC gate removed 12 true cluster notifications, a 1.1% loss whose interval excludes zero, in exchange for a 23% drop in false cluster alerts. The 98% retention gate was met.
+- With the SVM's outputs, the revised AFib policy lowered false alerts from 4.04 to 0.84 per hour and duplicates from 13 to 0. Overlap episodes went from 77 to 78 of 82. The SVM had no gates.
+
+The held-out recordings are now consumed for alert-policy work. A further policy change needs new recordings.
+
 ## Causal DSP, Record 106 and HRV
 
 - The shared C front end uses persistent state for a 0.5–40 Hz Butterworth bandpass and a 50 Hz notch with Q = 30. A 60 Hz build setting is also supported. The Pan–Tompkins adaptation uses a 5–15 Hz detection band, derivative, squaring, 150 ms integration, adaptive thresholds, search-back and refractory and T-wave rules. Local maximum confirmation takes up to 100 ms after the integrated peak. [Pan and Tompkins](https://pubmed.ncbi.nlm.nih.gov/3997178/)

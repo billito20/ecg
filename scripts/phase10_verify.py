@@ -13,7 +13,8 @@ from wfdb import processing
 
 from ecgml.common import ROOT, save_json
 from ecgml.p8qrs import add_noise, match
-from ecgml.phase10.evaluation import score
+from ecgml.phase10.alerts import Alerts
+from ecgml.phase10.evaluation import AF_POLICIES, _af_alerts, score
 from ecgml.phase10.features import Inputs
 from ecgml.phase10.frontend import FS, HOST, FloatArray, Frontend, WARMUP
 from ecgml.phase10.hrv import WINDOW_S, measurements
@@ -176,7 +177,18 @@ def replay(models, threshold, ref):
     assert np.array_equal(actual_pvc, prepared.beat_samples[expected.beats == 1])
     assert [row['rhythm'] for row in actual_rhythm] == [
         RHYTHMS[code] if 0 <= code < 2 else None for code in expected.rhythms]
+    # The app's notifications must equal the offline alert policy on the same decisions.
+    gate = Alerts()
+    flagged = np.flatnonzero(expected.beats == 1)
+    pvc_alerts = [int(prepared.beat_samples[i]) for i in flagged
+                  if gate.pvc(int(prepared.beat_samples[i]), float(expected.pvc_prob[i]))]
+    intervals = _af_alerts(prepared.rhythm_ends, expected.rhythms, expected.af_prob, AF_POLICIES['revised'], len(ref.mv))
+    af_alerts = sorted([('start', a) for a, _ in intervals] + [('end', b) for _, b in intervals if b < len(ref.mv)])
+    alerts = [row for row in packets if row['type'] == 'alert']
+    assert [row['peak_sample'] for row in alerts if row['label'] == 'PVC'] == pvc_alerts
+    assert sorted((row['state'], row['sample']) for row in alerts if row['label'] == 'AFib') == af_alerts
     return prepared, {'samples': len(ref.mv), 'matched_pvc_markers': len(actual_pvc),
+                      'matched_pvc_alerts': len(pvc_alerts), 'matched_af_alerts': len(af_alerts),
                       'matched_status_updates': len(actual_rhythm),
                       'last_status': actual_rhythm[-1]}
 
