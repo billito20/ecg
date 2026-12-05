@@ -1,0 +1,778 @@
+{
+  "dsp": {
+    "50": {
+      "attenuation_vs_bandpass_only_db": -133.25576393731166,
+      "scipy_max_abs_mv": 5.6885951060792195e-08
+    },
+    "60": {
+      "attenuation_vs_bandpass_only_db": -131.29157627085235,
+      "scipy_max_abs_mv": 5.892967513965175e-08
+    },
+    "packet_and_sample_parity": true,
+    "lead_off_and_two_second_recovery": true
+  },
+  "detector": {
+    "mitdb_development": {
+      "101": {
+        "tp": 1861,
+        "fp": 4,
+        "fn": 1,
+        "ventricular_reference": 0,
+        "ventricular_missed": 0,
+        "missed_samples": [
+          63315
+        ],
+        "missed_symbols": [
+          "N"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 241.66666666666666
+      },
+      "106": {
+        "tp": 2024,
+        "fp": 0,
+        "fn": 2,
+        "ventricular_reference": 520,
+        "ventricular_missed": 2,
+        "missed_samples": [
+          310326,
+          438974
+        ],
+        "missed_symbols": [
+          "V",
+          "V"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 219.44444444444446
+      },
+      "109": {
+        "tp": 2523,
+        "fp": 0,
+        "fn": 6,
+        "ventricular_reference": 38,
+        "ventricular_missed": 5,
+        "missed_samples": [
+          84823,
+          219757,
+          304544,
+          411350,
+          420372,
+          649931
+        ],
+        "missed_symbols": [
+          "V",
+          "V",
+          "V",
+          "V",
+          "V",
+          "L"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 263.8888888888889
+      },
+      "112": {
+        "tp": 2536,
+        "fp": 0,
+        "fn": 0,
+        "ventricular_reference": 0,
+        "ventricular_missed": 0,
+        "missed_samples": [],
+        "missed_symbols": [],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 238.88888888888889
+      },
+      "115": {
+        "tp": 1950,
+        "fp": 0,
+        "fn": 1,
+        "ventricular_reference": 0,
+        "ventricular_missed": 0,
+        "missed_samples": [
+          649955
+        ],
+        "missed_symbols": [
+          "N"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 236.11111111111111
+      },
+      "116": {
+        "tp": 2380,
+        "fp": 0,
+        "fn": 30,
+        "ventricular_reference": 109,
+        "ventricular_missed": 1,
+        "missed_samples": [
+          360550,
+          360826,
+          361094,
+          361356,
+          361630,
+          487855,
+          488126,
+          488388,
+          488586,
+          488923,
+          489191,
+          489452,
+          489720,
+          489988,
+          490260
+        ],
+        "missed_symbols": [
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "V",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N"
+        ],
+        "unavailable_fraction": 0.005986153846153846,
+        "median_detector_delay_ms": 230.55555555555554
+      },
+      "118": {
+        "tp": 2275,
+        "fp": 0,
+        "fn": 0,
+        "ventricular_reference": 16,
+        "ventricular_missed": 0,
+        "missed_samples": [],
+        "missed_symbols": [],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 233.33333333333334
+      },
+      "119": {
+        "tp": 1985,
+        "fp": 0,
+        "fn": 0,
+        "ventricular_reference": 443,
+        "ventricular_missed": 0,
+        "missed_samples": [],
+        "missed_symbols": [],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 236.11111111111111
+      },
+      "122": {
+        "tp": 2473,
+        "fp": 0,
+        "fn": 0,
+        "ventricular_reference": 0,
+        "ventricular_missed": 0,
+        "missed_samples": [],
+        "missed_symbols": [],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 227.77777777777777
+      },
+      "124": {
+        "tp": 1611,
+        "fp": 0,
+        "fn": 6,
+        "ventricular_reference": 47,
+        "ventricular_missed": 6,
+        "missed_samples": [
+          219980,
+          296152,
+          359214,
+          375925,
+          378427,
+          379617
+        ],
+        "missed_symbols": [
+          "V",
+          "V",
+          "V",
+          "V",
+          "V",
+          "V"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 238.88888888888889
+      },
+      "201": {
+        "tp": 1907,
+        "fp": 0,
+        "fn": 53,
+        "ventricular_reference": 198,
+        "ventricular_missed": 0,
+        "missed_samples": [
+          17553,
+          140913,
+          154408,
+          155188,
+          158083,
+          161905,
+          168513,
+          172064,
+          172235,
+          172633,
+          172769,
+          174321,
+          181732,
+          183388,
+          208519
+        ],
+        "missed_symbols": [
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "unavailable_fraction": 0.009084615384615385,
+        "median_detector_delay_ms": 230.55555555555554
+      },
+      "202": {
+        "tp": 2127,
+        "fp": 0,
+        "fn": 8,
+        "ventricular_reference": 19,
+        "ventricular_missed": 3,
+        "missed_samples": [
+          218534,
+          222462,
+          228542,
+          265365,
+          275152,
+          276949,
+          482023,
+          605015
+        ],
+        "missed_symbols": [
+          "V",
+          "V",
+          "V",
+          "A",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 227.77777777777777
+      },
+      "203": {
+        "tp": 2887,
+        "fp": 17,
+        "fn": 90,
+        "ventricular_reference": 444,
+        "ventricular_missed": 38,
+        "missed_samples": [
+          16069,
+          26449,
+          26590,
+          27972,
+          33269,
+          36556,
+          36678,
+          39655,
+          44758,
+          91766,
+          97019,
+          100444,
+          108616,
+          108858,
+          111996
+        ],
+        "missed_symbols": [
+          "V",
+          "V",
+          "V",
+          "V",
+          "V",
+          "N",
+          "V",
+          "N",
+          "N",
+          "V",
+          "V",
+          "V",
+          "V",
+          "V",
+          "V"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 219.44444444444446
+      },
+      "208": {
+        "tp": 2932,
+        "fp": 2,
+        "fn": 19,
+        "ventricular_reference": 991,
+        "ventricular_missed": 7,
+        "missed_samples": [
+          75407,
+          75607,
+          75815,
+          138560,
+          141360,
+          142674,
+          438292,
+          438464,
+          438697,
+          498195,
+          498442,
+          498665,
+          498864,
+          499084,
+          499292
+        ],
+        "missed_symbols": [
+          "N",
+          "V",
+          "N",
+          "V",
+          "V",
+          "V",
+          "N",
+          "F",
+          "N",
+          "V",
+          "N",
+          "N",
+          "V",
+          "N",
+          "N"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 236.11111111111111
+      },
+      "209": {
+        "tp": 3002,
+        "fp": 1,
+        "fn": 0,
+        "ventricular_reference": 1,
+        "ventricular_missed": 0,
+        "missed_samples": [],
+        "missed_symbols": [],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 236.11111111111111
+      },
+      "215": {
+        "tp": 3358,
+        "fp": 0,
+        "fn": 1,
+        "ventricular_reference": 164,
+        "ventricular_missed": 1,
+        "missed_samples": [
+          364285
+        ],
+        "missed_symbols": [
+          "V"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 236.11111111111111
+      },
+      "220": {
+        "tp": 2045,
+        "fp": 0,
+        "fn": 0,
+        "ventricular_reference": 0,
+        "ventricular_missed": 0,
+        "missed_samples": [],
+        "missed_symbols": [],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 230.55555555555554
+      },
+      "230": {
+        "tp": 2253,
+        "fp": 0,
+        "fn": 0,
+        "ventricular_reference": 1,
+        "ventricular_missed": 0,
+        "missed_samples": [],
+        "missed_symbols": [],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 236.11111111111111
+      },
+      "108": {
+        "tp": 1739,
+        "fp": 34,
+        "fn": 22,
+        "ventricular_reference": 17,
+        "ventricular_missed": 0,
+        "missed_samples": [
+          335334,
+          438399,
+          595416,
+          595738,
+          604307,
+          607101,
+          607453,
+          608439,
+          609738,
+          614419,
+          616278,
+          616601,
+          616909,
+          619643,
+          619930
+        ],
+        "missed_symbols": [
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N"
+        ],
+        "unavailable_fraction": 0.0011153846153846153,
+        "median_detector_delay_ms": 216.66666666666666
+      },
+      "114": {
+        "tp": 1877,
+        "fp": 0,
+        "fn": 1,
+        "ventricular_reference": 43,
+        "ventricular_missed": 0,
+        "missed_samples": [
+          637648
+        ],
+        "missed_symbols": [
+          "A"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 225.0
+      },
+      "205": {
+        "tp": 2649,
+        "fp": 0,
+        "fn": 4,
+        "ventricular_reference": 71,
+        "ventricular_missed": 2,
+        "missed_samples": [
+          156415,
+          156647,
+          348540,
+          526612
+        ],
+        "missed_symbols": [
+          "N",
+          "N",
+          "V",
+          "V"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 236.11111111111111
+      },
+      "207": {
+        "tp": 1854,
+        "fp": 350,
+        "fn": 4,
+        "ventricular_reference": 104,
+        "ventricular_missed": 4,
+        "missed_samples": [
+          22513,
+          29115,
+          74943,
+          101715
+        ],
+        "missed_symbols": [
+          "V",
+          "V",
+          "V",
+          "V"
+        ],
+        "unavailable_fraction": 0.0014784615384615385,
+        "median_detector_delay_ms": 219.44444444444446
+      },
+      "223": {
+        "tp": 2596,
+        "fp": 0,
+        "fn": 7,
+        "ventricular_reference": 473,
+        "ventricular_missed": 7,
+        "missed_samples": [
+          8490,
+          22251,
+          49943,
+          67740,
+          101044,
+          154491,
+          552370
+        ],
+        "missed_symbols": [
+          "V",
+          "V",
+          "V",
+          "V",
+          "V",
+          "V",
+          "V"
+        ],
+        "unavailable_fraction": 0.0011076923076923078,
+        "median_detector_delay_ms": 227.77777777777777
+      }
+    },
+    "pooled": {
+      "tp": 52844,
+      "fp": 408,
+      "fn": 255,
+      "ventricular_reference": 3699,
+      "ventricular_missed": 76,
+      "sensitivity": 0.9951976496732519,
+      "precision": 0.992338315931796,
+      "desktop_batch_samples_per_second": 14588566.798644712
+    },
+    "record_106_xqrs": {
+      "tp": 1937,
+      "fp": 1,
+      "fn": 89,
+      "ventricular_reference": 520,
+      "ventricular_missed": 89,
+      "missed_samples": [
+        33045,
+        33820,
+        35638,
+        37123,
+        38267,
+        39118,
+        40255,
+        41395,
+        42798,
+        44867,
+        46323,
+        47780,
+        48568,
+        49374,
+        50773
+      ],
+      "missed_symbols": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    },
+    "record_106_xqrs_diagnosis": {
+      "wfdb_version": "4.3.1",
+      "misses_with_candidate_within_150ms": 89,
+      "misses_with_candidate_above_forward_threshold": 0,
+      "median_max_neighbor_energy_over_forward_threshold": 0.3134807281785789,
+      "misses_revisited_in_backsearch": 73,
+      "misses_with_any_candidate_passing_energy_and_refractory": 0
+    }
+  },
+  "replays": {
+    "106": {
+      "samples": 43200,
+      "matched_pvc_markers": 20,
+      "matched_status_updates": 19,
+      "last_status": {
+        "type": "status",
+        "sample": 43200,
+        "rhythm": "NSR",
+        "signal_quality": "ok",
+        "heart_rate_bpm": 82.12927756653993,
+        "hrv": {
+          "status": "warming_up",
+          "window_s": 300,
+          "nn_intervals": 0,
+          "successive_pairs": 0,
+          "rmssd_ms": null,
+          "sdnn_ms": null,
+          "pnn50_pct": null
+        }
+      }
+    },
+    "201": {
+      "samples": 43200,
+      "matched_pvc_markers": 0,
+      "matched_status_updates": 19,
+      "last_status": {
+        "type": "status",
+        "sample": 43200,
+        "rhythm": "AFib",
+        "signal_quality": "ok",
+        "heart_rate_bpm": 93.36214881136154,
+        "hrv": {
+          "status": "warming_up",
+          "window_s": 300,
+          "nn_intervals": 0,
+          "successive_pairs": 0,
+          "rmssd_ms": null,
+          "sdnn_ms": null,
+          "pnn50_pct": null
+        }
+      }
+    },
+    "122": {
+      "samples": 133200,
+      "matched_pvc_markers": 0,
+      "matched_status_updates": 69,
+      "last_status": {
+        "type": "status",
+        "sample": 133200,
+        "rhythm": "NSR",
+        "signal_quality": "ok",
+        "heart_rate_bpm": 84.68033775633293,
+        "hrv": {
+          "status": "ok",
+          "window_s": 300,
+          "nn_intervals": 414,
+          "successive_pairs": 412,
+          "rmssd_ms": 19.45311102900254,
+          "sdnn_ms": 36.87336201326153,
+          "pnn50_pct": 0.48543689320388345
+        }
+      }
+    }
+  },
+  "portable_cnn": {
+    "workspace_bytes": 10960,
+    "startup_vector_passed_on_pc": true,
+    "beat": {
+      "vectors": 436,
+      "max_score_error": 1.1920928955078125e-07,
+      "agreement": 1.0
+    },
+    "rhythm": {
+      "vectors": 104,
+      "max_score_error": 2.384185791015625e-07,
+      "agreement": 1.0
+    }
+  },
+  "record_122_reference_hrv": {
+    "status": "ok",
+    "window_s": 300,
+    "nn_intervals": 416,
+    "successive_pairs": 415,
+    "rmssd_ms": 19.110733628475213,
+    "sdnn_ms": 36.78457124806887,
+    "pnn50_pct": 0.48192771084337355
+  },
+  "record_106_interference": {
+    "CLEAN": {
+      "tp": 2024,
+      "fp": 0,
+      "fn": 2,
+      "ventricular_reference": 520,
+      "ventricular_missed": 2,
+      "missed_samples": [
+        310326,
+        438974
+      ],
+      "missed_symbols": [
+        "V",
+        "V"
+      ]
+    },
+    "MAINS": {
+      "tp": 2024,
+      "fp": 0,
+      "fn": 2,
+      "ventricular_reference": 520,
+      "ventricular_missed": 2,
+      "missed_samples": [
+        310326,
+        438974
+      ],
+      "missed_symbols": [
+        "V",
+        "V"
+      ]
+    },
+    "EMG": {
+      "tp": 2020,
+      "fp": 7,
+      "fn": 6,
+      "ventricular_reference": 520,
+      "ventricular_missed": 6,
+      "missed_samples": [
+        63864,
+        310326,
+        312048,
+        312815,
+        359769,
+        438974
+      ],
+      "missed_symbols": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    },
+    "LEADOFF": {
+      "tp": 1853,
+      "fp": 1,
+      "fn": 173,
+      "ventricular_reference": 520,
+      "ventricular_missed": 50,
+      "missed_samples": [
+        10885,
+        11244,
+        11588,
+        11935,
+        12287,
+        32667,
+        32867,
+        33045,
+        33476,
+        33653,
+        33820,
+        54074,
+        54253,
+        54716,
+        54888
+      ],
+      "missed_symbols": [
+        "N",
+        "N",
+        "N",
+        "N",
+        "N",
+        "N",
+        "V",
+        "V",
+        "N",
+        "V",
+        "V",
+        "V",
+        "V",
+        "N",
+        "V"
+      ]
+    }
+  }
+}

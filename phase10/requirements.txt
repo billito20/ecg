@@ -1,0 +1,3 @@
+# Install alongside the repository's ECG and PyTorch dependencies.
+PyWavelets==1.10.0
+pyserial==3.5

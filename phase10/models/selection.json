@@ -1,0 +1,326 @@
+{
+  "selected": "cnn",
+  "selection": "highest validation mean F1 for NSR, PVC and AFib",
+  "seed": 42,
+  "families": {
+    "svm": {
+      "tasks": {
+        "beat": {
+          "filename": "beat_svm.joblib",
+          "sha256": "1e4696291050f4caddc4a23b66b029d1239d170b8265c5d9201561496aced1e6",
+          "fit_seconds": 16.305724400001054,
+          "history": [],
+          "compute": {
+            "file_bytes": 91277,
+            "cpu_batch1_p50_ms": 1.13025,
+            "cpu_batch1_p95_ms": 1.3930899999999997,
+            "model_float32_bytes": 98540,
+            "rbf_evaluations": 192,
+            "rbf_squared_distance_terms": 23808,
+            "linear_mac": 576
+          }
+        },
+        "rhythm": {
+          "filename": "rhythm_svm.joblib",
+          "sha256": "7e4f00be73620319e9cd219c222e34bdb6144ce4fd46821f00b8118340854ccd",
+          "fit_seconds": 1.0419614999991609,
+          "history": [],
+          "compute": {
+            "file_bytes": 12085,
+            "cpu_batch1_p50_ms": 0.0582,
+            "cpu_batch1_p95_ms": 0.10112499999999999,
+            "model_float32_bytes": 13956,
+            "rbf_evaluations": 192,
+            "rbf_squared_distance_terms": 2880,
+            "linear_mac": 576
+          }
+        }
+      },
+      "pvc_threshold": 0.46323251724243164,
+      "validation_target_mean_f1": 0.8542446007532739
+    },
+    "cnn": {
+      "tasks": {
+        "beat": {
+          "filename": "beat_cnn.pt",
+          "sha256": "7743472492dc416175e8cb5dbddfe6fde8edfbc13ce292054e4dd18ef372b77d",
+          "fit_seconds": 27.777570899999773,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 0.31075182354265407,
+              "validation_pvc_f1": 0.7498171177761521
+            },
+            {
+              "epoch": 2,
+              "train_loss": 0.1322267647646246,
+              "validation_pvc_f1": 0.7949526813880127
+            },
+            {
+              "epoch": 3,
+              "train_loss": 0.10032592254137551,
+              "validation_pvc_f1": 0.769394261424017
+            },
+            {
+              "epoch": 4,
+              "train_loss": 0.08679131699732559,
+              "validation_pvc_f1": 0.7814710042432814
+            },
+            {
+              "epoch": 5,
+              "train_loss": 0.07917630265329026,
+              "validation_pvc_f1": 0.8178585539312525
+            },
+            {
+              "epoch": 6,
+              "train_loss": 0.07482416890052024,
+              "validation_pvc_f1": 0.7952434039390561
+            },
+            {
+              "epoch": 7,
+              "train_loss": 0.06758738211341785,
+              "validation_pvc_f1": 0.7883636363636364
+            },
+            {
+              "epoch": 8,
+              "train_loss": 0.06552135456253377,
+              "validation_pvc_f1": 0.7899891186071817
+            },
+            {
+              "epoch": 9,
+              "train_loss": 0.06322651462342523,
+              "validation_pvc_f1": 0.8014981273408239
+            },
+            {
+              "epoch": 10,
+              "train_loss": 0.06029597126177819,
+              "validation_pvc_f1": 0.8104008667388949
+            }
+          ],
+          "compute": {
+            "file_bytes": 23173,
+            "cpu_batch1_p50_ms": 0.52785,
+            "cpu_batch1_p95_ms": 0.87659,
+            "model_float32_bytes": 16684,
+            "approximate_mac": 194712
+          }
+        },
+        "rhythm": {
+          "filename": "rhythm_cnn.pt",
+          "sha256": "c79959c210f328eb2404244542aac2f070bad4701cfa9db9804f82200a844455",
+          "fit_seconds": 3.9582371000014973,
+          "history": [
+            {
+              "epoch": 1,
+              "train_loss": 0.8271943745627243,
+              "validation_macro_f1": 0.764371496648239
+            },
+            {
+              "epoch": 2,
+              "train_loss": 0.5457737927711636,
+              "validation_macro_f1": 0.8321690510951306
+            },
+            {
+              "epoch": 3,
+              "train_loss": 0.36452708335715556,
+              "validation_macro_f1": 0.8385006528701225
+            },
+            {
+              "epoch": 4,
+              "train_loss": 0.29674695470809803,
+              "validation_macro_f1": 0.8564438431335187
+            },
+            {
+              "epoch": 5,
+              "train_loss": 0.2636906517449472,
+              "validation_macro_f1": 0.8648639543001962
+            },
+            {
+              "epoch": 6,
+              "train_loss": 0.22984164770953322,
+              "validation_macro_f1": 0.8776081144923603
+            },
+            {
+              "epoch": 7,
+              "train_loss": 0.2132330537936859,
+              "validation_macro_f1": 0.8800342686239446
+            },
+            {
+              "epoch": 8,
+              "train_loss": 0.1851112970649392,
+              "validation_macro_f1": 0.8863760069439338
+            },
+            {
+              "epoch": 9,
+              "train_loss": 0.18181244342271044,
+              "validation_macro_f1": 0.8167091132344116
+            },
+            {
+              "epoch": 10,
+              "train_loss": 0.17316136051221154,
+              "validation_macro_f1": 0.897687686929812
+            },
+            {
+              "epoch": 11,
+              "train_loss": 0.15368171893646929,
+              "validation_macro_f1": 0.8799853612032403
+            },
+            {
+              "epoch": 12,
+              "train_loss": 0.15468514425302093,
+              "validation_macro_f1": 0.8610721940023455
+            },
+            {
+              "epoch": 13,
+              "train_loss": 0.14959471798063512,
+              "validation_macro_f1": 0.8854279028797228
+            },
+            {
+              "epoch": 14,
+              "train_loss": 0.1495260704616317,
+              "validation_macro_f1": 0.8770589412383698
+            },
+            {
+              "epoch": 15,
+              "train_loss": 0.14672698862169226,
+              "validation_macro_f1": 0.8869110364875001
+            }
+          ],
+          "compute": {
+            "file_bytes": 24373,
+            "cpu_batch1_p50_ms": 0.41415,
+            "cpu_batch1_p95_ms": 0.6666449999999999,
+            "model_float32_bytes": 17836,
+            "approximate_mac": 92688
+          }
+        }
+      },
+      "pvc_threshold": 0.9350764155387878,
+      "validation_target_mean_f1": 0.8670741893111514
+    }
+  },
+  "class_counts": {
+    "beat": {
+      "train": [
+        119445,
+        5066,
+        7523
+      ],
+      "validation": [
+        46622,
+        1402,
+        2326
+      ]
+    },
+    "rhythm": {
+      "train": [
+        6021,
+        7943,
+        195
+      ],
+      "validation": [
+        3563,
+        2630,
+        85
+      ]
+    }
+  },
+  "db4_ablation": {
+    "db4_and_timing": {
+      "pvc_f1": 0.713436385255648,
+      "three_beat_class_macro_f1": 0.591316407889282
+    },
+    "without_wavelet_coefficients": {
+      "pvc_f1": 0.6138735420503376,
+      "three_beat_class_macro_f1": 0.47860135174109425
+    }
+  },
+  "mitdb_split": {
+    "train": [
+      "101",
+      "106",
+      "109",
+      "112",
+      "115",
+      "116",
+      "118",
+      "119",
+      "122",
+      "124",
+      "201",
+      "202",
+      "203",
+      "208",
+      "209",
+      "215",
+      "220",
+      "230"
+    ],
+    "validation": [
+      "108",
+      "114",
+      "205",
+      "207",
+      "223"
+    ],
+    "test": [
+      "100",
+      "103",
+      "105",
+      "111",
+      "113",
+      "117",
+      "121",
+      "123",
+      "200",
+      "210",
+      "212",
+      "213",
+      "214",
+      "219",
+      "221",
+      "222",
+      "228",
+      "231",
+      "232",
+      "233",
+      "234"
+    ]
+  },
+  "ltafdb_split": {
+    "train": [
+      "65",
+      "44",
+      "25",
+      "42",
+      "12",
+      "203",
+      "33",
+      "102",
+      "64",
+      "38",
+      "10",
+      "201"
+    ],
+    "validation": [
+      "19",
+      "49",
+      "117",
+      "43",
+      "100"
+    ],
+    "test": [
+      "122",
+      "114",
+      "120",
+      "208",
+      "54",
+      "22",
+      "111",
+      "16"
+    ]
+  },
+  "training_device": "cuda",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_version": "2.12.0+cu130"
+}

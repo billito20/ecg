@@ -1,5 +1,9 @@
 # Smart ECG Monitoring and Arrhythmia Detection System — ECG beat-classification ML pipeline
 
+For the proposal-aligned NSR, PVC and AFib pipeline, see [Phase 10](phase10/README.md).
+The [mobile replay fixture](phase10/app_data/reference_replay.ndjson) contains annotated ECG waveforms,
+PVC markers, rhythm labels and HRV examples.
+
 This repository part trains and evaluates **ECG heartbeat classifiers** (AAMI classes N, S, V, F, Q) on the original
 **MIT-BIH Arrhythmia Database v1.0.0** (PhysioNet). It is the machine-learning component of a graduation project.
 

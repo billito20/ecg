@@ -1,0 +1,1845 @@
+{
+  "pooled": {
+    "hours": 10.007716049382715,
+    "records": 10,
+    "beat_confusion": {
+      "reference": [
+        "Normal beat",
+        "PVC",
+        "Other beat",
+        "No reference beat"
+      ],
+      "prediction": [
+        "Normal beat",
+        "PVC",
+        "Other beat",
+        "Unavailable"
+      ],
+      "counts": [
+        [
+          43364,
+          52,
+          3206,
+          475
+        ],
+        [
+          314,
+          1034,
+          54,
+          17
+        ],
+        [
+          2219,
+          42,
+          65,
+          4
+        ],
+        [
+          451,
+          79,
+          33,
+          0
+        ]
+      ]
+    },
+    "rhythm_confusion": {
+      "reference": [
+        "NSR",
+        "AFib",
+        "Other"
+      ],
+      "prediction": [
+        "NSR",
+        "AFib",
+        "Other",
+        "Unavailable"
+      ],
+      "counts": [
+        [
+          3285,
+          276,
+          2,
+          13
+        ],
+        [
+          13,
+          2617,
+          0,
+          550
+        ],
+        [
+          19,
+          9,
+          57,
+          14
+        ]
+      ]
+    },
+    "NSR": {
+      "support": 3576,
+      "tp": 3285,
+      "fp": 32,
+      "fn": 291,
+      "tn": 3247,
+      "sensitivity": 0.9186241610738255,
+      "specificity": 0.9902409271119244,
+      "precision": 0.9903527283690081,
+      "f1": 0.9531408675467866
+    },
+    "PVC": {
+      "support": 1419,
+      "tp": 1034,
+      "fp": 173,
+      "fn": 385,
+      "tn": 49817,
+      "sensitivity": 0.7286821705426356,
+      "specificity": 0.9965393078615723,
+      "precision": 0.8566694283347142,
+      "f1": 0.7875095201827875
+    },
+    "AFib": {
+      "support": 3180,
+      "tp": 2617,
+      "fp": 285,
+      "fn": 563,
+      "tn": 3390,
+      "sensitivity": 0.8229559748427673,
+      "specificity": 0.9224489795918367,
+      "precision": 0.9017918676774638,
+      "f1": 0.8605721802038803
+    },
+    "per_record": [
+      {
+        "record": "mitdb/108",
+        "quality_unavailable_fraction": 0.0011153846153846153,
+        "rhythm_reference_transition_or_missing_windows": 1,
+        "PVC": {
+          "support": 17,
+          "tp": 6,
+          "fp": 9,
+          "fn": 11,
+          "tn": 1769,
+          "sensitivity": 0.35294117647058826,
+          "specificity": 0.9949381327334084,
+          "precision": 0.4,
+          "f1": 0.375
+        },
+        "NSR": {
+          "support": 355,
+          "tp": 314,
+          "fp": 0,
+          "fn": 41,
+          "tn": 0,
+          "sensitivity": 0.8845070422535212,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 0.9387144992526159
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 33,
+          "fn": 0,
+          "tn": 322,
+          "sensitivity": null,
+          "specificity": 0.9070422535211268,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 17,
+            "true_beats": 6,
+            "false_beat_flags": 9,
+            "reference_clusters": 17,
+            "true_clusters": 6,
+            "false_alerts": 5
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 33,
+            "one_window": {
+              "alerts": 12,
+              "true_events": 0,
+              "false_alerts": 12,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 5,
+              "true_events": 0,
+              "false_alerts": 5,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "mitdb/114",
+        "quality_unavailable_fraction": 0.0011076923076923078,
+        "rhythm_reference_transition_or_missing_windows": 8,
+        "PVC": {
+          "support": 43,
+          "tp": 43,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1831,
+          "sensitivity": 1.0,
+          "specificity": 0.9978201634877384,
+          "precision": 0.9148936170212766,
+          "f1": 0.9555555555555556
+        },
+        "NSR": {
+          "support": 348,
+          "tp": 348,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 348,
+          "sensitivity": null,
+          "specificity": 1.0,
+          "precision": null,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 43,
+            "true_beats": 43,
+            "false_beat_flags": 4,
+            "reference_clusters": 40,
+            "true_clusters": 40,
+            "false_alerts": 3
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 0,
+              "true_events": 0,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 0,
+              "true_events": 0,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "mitdb/205",
+        "quality_unavailable_fraction": 0.0011076923076923078,
+        "rhythm_reference_transition_or_missing_windows": 24,
+        "PVC": {
+          "support": 71,
+          "tp": 67,
+          "fp": 0,
+          "fn": 4,
+          "tn": 2582,
+          "sensitivity": 0.9436619718309859,
+          "specificity": 1.0,
+          "precision": 1.0,
+          "f1": 0.9710144927536232
+        },
+        "NSR": {
+          "support": 332,
+          "tp": 332,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 332,
+          "sensitivity": null,
+          "specificity": 1.0,
+          "precision": null,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 71,
+            "true_beats": 67,
+            "false_beat_flags": 0,
+            "reference_clusters": 21,
+            "true_clusters": 20,
+            "false_alerts": 0
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 0,
+              "true_events": 0,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 0,
+              "true_events": 0,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "mitdb/207",
+        "quality_unavailable_fraction": 0.0014784615384615385,
+        "rhythm_reference_transition_or_missing_windows": 47,
+        "PVC": {
+          "support": 104,
+          "tp": 9,
+          "fp": 69,
+          "fn": 95,
+          "tn": 2035,
+          "sensitivity": 0.08653846153846154,
+          "specificity": 0.9672053231939164,
+          "precision": 0.11538461538461539,
+          "f1": 0.0989010989010989
+        },
+        "NSR": {
+          "support": 249,
+          "tp": 249,
+          "fp": 14,
+          "fn": 0,
+          "tn": 46,
+          "sensitivity": 1.0,
+          "specificity": 0.7666666666666667,
+          "precision": 0.9467680608365019,
+          "f1": 0.97265625
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "tn": 301,
+          "sensitivity": null,
+          "specificity": 0.9741100323624595,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 104,
+            "true_beats": 9,
+            "false_beat_flags": 69,
+            "reference_clusters": 9,
+            "true_clusters": 6,
+            "false_alerts": 12
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 16,
+            "one_window": {
+              "alerts": 8,
+              "true_events": 0,
+              "false_alerts": 8,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 3,
+              "true_events": 0,
+              "false_alerts": 3,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "mitdb/223",
+        "quality_unavailable_fraction": 0.0011076923076923078,
+        "rhythm_reference_transition_or_missing_windows": 101,
+        "PVC": {
+          "support": 473,
+          "tp": 327,
+          "fp": 5,
+          "fn": 146,
+          "tn": 2125,
+          "sensitivity": 0.6913319238900634,
+          "specificity": 0.9976525821596244,
+          "precision": 0.9849397590361446,
+          "f1": 0.8124223602484472
+        },
+        "NSR": {
+          "support": 216,
+          "tp": 198,
+          "fp": 5,
+          "fn": 18,
+          "tn": 34,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.8717948717948718,
+          "precision": 0.9753694581280788,
+          "f1": 0.9451073985680191
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 19,
+          "fn": 0,
+          "tn": 236,
+          "sensitivity": null,
+          "specificity": 0.9254901960784314,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 473,
+            "true_beats": 327,
+            "false_beat_flags": 5,
+            "reference_clusters": 42,
+            "true_clusters": 32,
+            "false_alerts": 1
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 45,
+            "one_window": {
+              "alerts": 11,
+              "true_events": 0,
+              "false_alerts": 11,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 8,
+              "true_events": 0,
+              "false_alerts": 8,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/19",
+        "quality_unavailable_fraction": 0.0033482510288065843,
+        "rhythm_reference_transition_or_missing_windows": 4,
+        "PVC": {
+          "support": 0,
+          "tp": 0,
+          "fp": 38,
+          "fn": 0,
+          "tn": 7081,
+          "sensitivity": null,
+          "specificity": 0.994662171653322,
+          "precision": 0.0,
+          "f1": null
+        },
+        "NSR": {
+          "support": 1071,
+          "tp": 1033,
+          "fp": 0,
+          "fn": 38,
+          "tn": 0,
+          "sensitivity": 0.9645191409897292,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 0.9819391634980988
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 38,
+          "fn": 0,
+          "tn": 1033,
+          "sensitivity": null,
+          "specificity": 0.9645191409897292,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 0,
+            "true_beats": 0,
+            "false_beat_flags": 38,
+            "reference_clusters": 0,
+            "true_clusters": 0,
+            "false_alerts": 26
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 38,
+            "one_window": {
+              "alerts": 14,
+              "true_events": 0,
+              "false_alerts": 14,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 7,
+              "true_events": 0,
+              "false_alerts": 7,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/49",
+        "quality_unavailable_fraction": 0.02667335390946502,
+        "rhythm_reference_transition_or_missing_windows": 21,
+        "PVC": {
+          "support": 25,
+          "tp": 7,
+          "fp": 1,
+          "fn": 18,
+          "tn": 6000,
+          "sensitivity": 0.28,
+          "specificity": 0.9998333611064822,
+          "precision": 0.875,
+          "f1": 0.42424242424242425
+        },
+        "NSR": {
+          "support": 0,
+          "tp": 0,
+          "fp": 13,
+          "fn": 0,
+          "tn": 1041,
+          "sensitivity": null,
+          "specificity": 0.9876660341555977,
+          "precision": 0.0,
+          "f1": null
+        },
+        "AFib": {
+          "support": 1054,
+          "tp": 491,
+          "fp": 0,
+          "fn": 563,
+          "tn": 0,
+          "sensitivity": 0.4658444022770398,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 0.6355987055016181
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 25,
+            "true_beats": 7,
+            "false_beat_flags": 1,
+            "reference_clusters": 17,
+            "true_clusters": 7,
+            "false_alerts": 1
+          },
+          "afib": {
+            "reference_events": 3,
+            "reference_events_at_least_30s": 2,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 39,
+              "true_events": 2,
+              "false_alerts": 0,
+              "duplicate_alerts": 37,
+              "true_events_at_least_30s": 2,
+              "onset_delay_s": [
+                117.74166666666666,
+                116.06111111111112
+              ]
+            },
+            "confirmed": {
+              "alerts": 28,
+              "true_events": 2,
+              "false_alerts": 0,
+              "duplicate_alerts": 26,
+              "true_events_at_least_30s": 2,
+              "onset_delay_s": [
+                157.74166666666667,
+                121.06111111111112
+              ]
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/117",
+        "quality_unavailable_fraction": 0.011763374485596707,
+        "rhythm_reference_transition_or_missing_windows": 19,
+        "PVC": {
+          "support": 82,
+          "tp": 6,
+          "fp": 3,
+          "fn": 76,
+          "tn": 13080,
+          "sensitivity": 0.07317073170731707,
+          "specificity": 0.9997706947947719,
+          "precision": 0.6666666666666666,
+          "f1": 0.13186813186813187
+        },
+        "NSR": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1056,
+          "sensitivity": null,
+          "specificity": 1.0,
+          "precision": null,
+          "f1": null
+        },
+        "AFib": {
+          "support": 1056,
+          "tp": 1056,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 82,
+            "true_beats": 6,
+            "false_beat_flags": 3,
+            "reference_clusters": 64,
+            "true_clusters": 6,
+            "false_alerts": 3
+          },
+          "afib": {
+            "reference_events": 2,
+            "reference_events_at_least_30s": 2,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 1,
+              "true_events": 1,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 1,
+              "onset_delay_s": [
+                30.016666666666666
+              ]
+            },
+            "confirmed": {
+              "alerts": 1,
+              "true_events": 1,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 1,
+              "onset_delay_s": [
+                35.016666666666666
+              ]
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/43",
+        "quality_unavailable_fraction": 0.0019387860082304526,
+        "rhythm_reference_transition_or_missing_windows": 5,
+        "PVC": {
+          "support": 554,
+          "tp": 527,
+          "fp": 12,
+          "fn": 27,
+          "tn": 6988,
+          "sensitivity": 0.9512635379061372,
+          "specificity": 0.9982857142857143,
+          "precision": 0.9777365491651205,
+          "f1": 0.9643183897529735
+        },
+        "NSR": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1070,
+          "sensitivity": null,
+          "specificity": 1.0,
+          "precision": null,
+          "f1": null
+        },
+        "AFib": {
+          "support": 1070,
+          "tp": 1070,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 554,
+            "true_beats": 527,
+            "false_beat_flags": 12,
+            "reference_clusters": 347,
+            "true_clusters": 335,
+            "false_alerts": 0
+          },
+          "afib": {
+            "reference_events": 1,
+            "reference_events_at_least_30s": 1,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 1,
+              "true_events": 1,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 1,
+              "onset_delay_s": [
+                20.125
+              ]
+            },
+            "confirmed": {
+              "alerts": 1,
+              "true_events": 1,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 1,
+              "onset_delay_s": [
+                25.125
+              ]
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/100",
+        "quality_unavailable_fraction": 0.0391954732510288,
+        "rhythm_reference_transition_or_missing_windows": 70,
+        "PVC": {
+          "support": 50,
+          "tp": 42,
+          "fp": 32,
+          "fn": 8,
+          "tn": 6326,
+          "sensitivity": 0.84,
+          "specificity": 0.9949669707455174,
+          "precision": 0.5675675675675675,
+          "f1": 0.6774193548387096
+        },
+        "NSR": {
+          "support": 1005,
+          "tp": 811,
+          "fp": 0,
+          "fn": 194,
+          "tn": 0,
+          "sensitivity": 0.8069651741293532,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 0.8931718061674009
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 187,
+          "fn": 0,
+          "tn": 818,
+          "sensitivity": null,
+          "specificity": 0.8139303482587065,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 50,
+            "true_beats": 42,
+            "false_beat_flags": 32,
+            "reference_clusters": 24,
+            "true_clusters": 21,
+            "false_alerts": 20
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 193,
+            "one_window": {
+              "alerts": 25,
+              "true_events": 0,
+              "false_alerts": 25,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 15,
+              "true_events": 0,
+              "false_alerts": 15,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      }
+    ],
+    "pvc_events": {
+      "reference_beats": 1419,
+      "true_beats": 1034,
+      "false_beat_flags": 173,
+      "reference_clusters": 581,
+      "true_clusters": 473,
+      "false_alerts": 71,
+      "false_beat_flags_per_hour": 17.286661526599847,
+      "false_alerts_per_hour": 7.094525828835776
+    },
+    "afib_events": {
+      "reference_events": 6,
+      "reference_events_at_least_30s": 5,
+      "false_positive_windows": 325,
+      "one_window": {
+        "alerts": 111,
+        "true_events": 4,
+        "false_alerts": 70,
+        "duplicate_alerts": 37,
+        "true_events_at_least_30s": 4,
+        "median_onset_delay_s": 73.03888888888889,
+        "false_alerts_per_hour": 6.994602929838089
+      },
+      "confirmed": {
+        "alerts": 68,
+        "true_events": 4,
+        "false_alerts": 38,
+        "duplicate_alerts": 26,
+        "true_events_at_least_30s": 4,
+        "median_onset_delay_s": 78.03888888888889,
+        "false_alerts_per_hour": 3.7970701619121052
+      }
+    }
+  },
+  "mitdb": {
+    "hours": 2.507716049382716,
+    "records": 5,
+    "beat_confusion": {
+      "reference": [
+        "Normal beat",
+        "PVC",
+        "Other beat",
+        "No reference beat"
+      ],
+      "prediction": [
+        "Normal beat",
+        "PVC",
+        "Other beat",
+        "Unavailable"
+      ],
+      "counts": [
+        [
+          5618,
+          8,
+          2495,
+          30
+        ],
+        [
+          197,
+          452,
+          46,
+          13
+        ],
+        [
+          1788,
+          40,
+          62,
+          4
+        ],
+        [
+          343,
+          39,
+          2,
+          0
+        ]
+      ]
+    },
+    "rhythm_confusion": {
+      "reference": [
+        "NSR",
+        "AFib",
+        "Other"
+      ],
+      "prediction": [
+        "NSR",
+        "AFib",
+        "Other",
+        "Unavailable"
+      ],
+      "counts": [
+        [
+          1441,
+          51,
+          2,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          19,
+          9,
+          57,
+          14
+        ]
+      ]
+    },
+    "NSR": {
+      "support": 1500,
+      "tp": 1441,
+      "fp": 19,
+      "fn": 59,
+      "tn": 80,
+      "sensitivity": 0.9606666666666667,
+      "specificity": 0.8080808080808081,
+      "precision": 0.986986301369863,
+      "f1": 0.9736486486486486
+    },
+    "PVC": {
+      "support": 708,
+      "tp": 452,
+      "fp": 87,
+      "fn": 256,
+      "tn": 10342,
+      "sensitivity": 0.6384180790960452,
+      "specificity": 0.9916578770735449,
+      "precision": 0.8385899814471243,
+      "f1": 0.7249398556535686
+    },
+    "AFib": {
+      "support": 0,
+      "tp": 0,
+      "fp": 60,
+      "fn": 0,
+      "tn": 1539,
+      "sensitivity": null,
+      "specificity": 0.9624765478424016,
+      "precision": 0.0,
+      "f1": null
+    },
+    "per_record": [
+      {
+        "record": "mitdb/108",
+        "quality_unavailable_fraction": 0.0011153846153846153,
+        "rhythm_reference_transition_or_missing_windows": 1,
+        "PVC": {
+          "support": 17,
+          "tp": 6,
+          "fp": 9,
+          "fn": 11,
+          "tn": 1769,
+          "sensitivity": 0.35294117647058826,
+          "specificity": 0.9949381327334084,
+          "precision": 0.4,
+          "f1": 0.375
+        },
+        "NSR": {
+          "support": 355,
+          "tp": 314,
+          "fp": 0,
+          "fn": 41,
+          "tn": 0,
+          "sensitivity": 0.8845070422535212,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 0.9387144992526159
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 33,
+          "fn": 0,
+          "tn": 322,
+          "sensitivity": null,
+          "specificity": 0.9070422535211268,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 17,
+            "true_beats": 6,
+            "false_beat_flags": 9,
+            "reference_clusters": 17,
+            "true_clusters": 6,
+            "false_alerts": 5
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 33,
+            "one_window": {
+              "alerts": 12,
+              "true_events": 0,
+              "false_alerts": 12,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 5,
+              "true_events": 0,
+              "false_alerts": 5,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "mitdb/114",
+        "quality_unavailable_fraction": 0.0011076923076923078,
+        "rhythm_reference_transition_or_missing_windows": 8,
+        "PVC": {
+          "support": 43,
+          "tp": 43,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1831,
+          "sensitivity": 1.0,
+          "specificity": 0.9978201634877384,
+          "precision": 0.9148936170212766,
+          "f1": 0.9555555555555556
+        },
+        "NSR": {
+          "support": 348,
+          "tp": 348,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 348,
+          "sensitivity": null,
+          "specificity": 1.0,
+          "precision": null,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 43,
+            "true_beats": 43,
+            "false_beat_flags": 4,
+            "reference_clusters": 40,
+            "true_clusters": 40,
+            "false_alerts": 3
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 0,
+              "true_events": 0,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 0,
+              "true_events": 0,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "mitdb/205",
+        "quality_unavailable_fraction": 0.0011076923076923078,
+        "rhythm_reference_transition_or_missing_windows": 24,
+        "PVC": {
+          "support": 71,
+          "tp": 67,
+          "fp": 0,
+          "fn": 4,
+          "tn": 2582,
+          "sensitivity": 0.9436619718309859,
+          "specificity": 1.0,
+          "precision": 1.0,
+          "f1": 0.9710144927536232
+        },
+        "NSR": {
+          "support": 332,
+          "tp": 332,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 332,
+          "sensitivity": null,
+          "specificity": 1.0,
+          "precision": null,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 71,
+            "true_beats": 67,
+            "false_beat_flags": 0,
+            "reference_clusters": 21,
+            "true_clusters": 20,
+            "false_alerts": 0
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 0,
+              "true_events": 0,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 0,
+              "true_events": 0,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "mitdb/207",
+        "quality_unavailable_fraction": 0.0014784615384615385,
+        "rhythm_reference_transition_or_missing_windows": 47,
+        "PVC": {
+          "support": 104,
+          "tp": 9,
+          "fp": 69,
+          "fn": 95,
+          "tn": 2035,
+          "sensitivity": 0.08653846153846154,
+          "specificity": 0.9672053231939164,
+          "precision": 0.11538461538461539,
+          "f1": 0.0989010989010989
+        },
+        "NSR": {
+          "support": 249,
+          "tp": 249,
+          "fp": 14,
+          "fn": 0,
+          "tn": 46,
+          "sensitivity": 1.0,
+          "specificity": 0.7666666666666667,
+          "precision": 0.9467680608365019,
+          "f1": 0.97265625
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "tn": 301,
+          "sensitivity": null,
+          "specificity": 0.9741100323624595,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 104,
+            "true_beats": 9,
+            "false_beat_flags": 69,
+            "reference_clusters": 9,
+            "true_clusters": 6,
+            "false_alerts": 12
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 16,
+            "one_window": {
+              "alerts": 8,
+              "true_events": 0,
+              "false_alerts": 8,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 3,
+              "true_events": 0,
+              "false_alerts": 3,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "mitdb/223",
+        "quality_unavailable_fraction": 0.0011076923076923078,
+        "rhythm_reference_transition_or_missing_windows": 101,
+        "PVC": {
+          "support": 473,
+          "tp": 327,
+          "fp": 5,
+          "fn": 146,
+          "tn": 2125,
+          "sensitivity": 0.6913319238900634,
+          "specificity": 0.9976525821596244,
+          "precision": 0.9849397590361446,
+          "f1": 0.8124223602484472
+        },
+        "NSR": {
+          "support": 216,
+          "tp": 198,
+          "fp": 5,
+          "fn": 18,
+          "tn": 34,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.8717948717948718,
+          "precision": 0.9753694581280788,
+          "f1": 0.9451073985680191
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 19,
+          "fn": 0,
+          "tn": 236,
+          "sensitivity": null,
+          "specificity": 0.9254901960784314,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 473,
+            "true_beats": 327,
+            "false_beat_flags": 5,
+            "reference_clusters": 42,
+            "true_clusters": 32,
+            "false_alerts": 1
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 45,
+            "one_window": {
+              "alerts": 11,
+              "true_events": 0,
+              "false_alerts": 11,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 8,
+              "true_events": 0,
+              "false_alerts": 8,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      }
+    ],
+    "pvc_events": {
+      "reference_beats": 708,
+      "true_beats": 452,
+      "false_beat_flags": 87,
+      "reference_clusters": 129,
+      "true_clusters": 104,
+      "false_alerts": 21,
+      "false_beat_flags_per_hour": 34.69292307692308,
+      "false_alerts_per_hour": 8.374153846153847
+    },
+    "afib_events": {
+      "reference_events": 0,
+      "reference_events_at_least_30s": 0,
+      "false_positive_windows": 94,
+      "one_window": {
+        "alerts": 31,
+        "true_events": 0,
+        "false_alerts": 31,
+        "duplicate_alerts": 0,
+        "true_events_at_least_30s": 0,
+        "median_onset_delay_s": null,
+        "false_alerts_per_hour": 12.361846153846153
+      },
+      "confirmed": {
+        "alerts": 16,
+        "true_events": 0,
+        "false_alerts": 16,
+        "duplicate_alerts": 0,
+        "true_events_at_least_30s": 0,
+        "median_onset_delay_s": null,
+        "false_alerts_per_hour": 6.380307692307692
+      }
+    }
+  },
+  "ltafdb": {
+    "hours": 7.5,
+    "records": 5,
+    "beat_confusion": {
+      "reference": [
+        "Normal beat",
+        "PVC",
+        "Other beat",
+        "No reference beat"
+      ],
+      "prediction": [
+        "Normal beat",
+        "PVC",
+        "Other beat",
+        "Unavailable"
+      ],
+      "counts": [
+        [
+          37746,
+          44,
+          711,
+          445
+        ],
+        [
+          117,
+          582,
+          8,
+          4
+        ],
+        [
+          431,
+          2,
+          3,
+          0
+        ],
+        [
+          108,
+          40,
+          31,
+          0
+        ]
+      ]
+    },
+    "rhythm_confusion": {
+      "reference": [
+        "NSR",
+        "AFib",
+        "Other"
+      ],
+      "prediction": [
+        "NSR",
+        "AFib",
+        "Other",
+        "Unavailable"
+      ],
+      "counts": [
+        [
+          1844,
+          225,
+          0,
+          7
+        ],
+        [
+          13,
+          2617,
+          0,
+          550
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "NSR": {
+      "support": 2076,
+      "tp": 1844,
+      "fp": 13,
+      "fn": 232,
+      "tn": 3167,
+      "sensitivity": 0.8882466281310212,
+      "specificity": 0.9959119496855345,
+      "precision": 0.9929994614970382,
+      "f1": 0.9377065853038393
+    },
+    "PVC": {
+      "support": 711,
+      "tp": 582,
+      "fp": 86,
+      "fn": 129,
+      "tn": 39475,
+      "sensitivity": 0.8185654008438819,
+      "specificity": 0.9978261419074341,
+      "precision": 0.8712574850299402,
+      "f1": 0.8440899202320522
+    },
+    "AFib": {
+      "support": 3180,
+      "tp": 2617,
+      "fp": 225,
+      "fn": 563,
+      "tn": 1851,
+      "sensitivity": 0.8229559748427673,
+      "specificity": 0.8916184971098265,
+      "precision": 0.9208304011259676,
+      "f1": 0.8691464629691132
+    },
+    "per_record": [
+      {
+        "record": "ltafdb/19",
+        "quality_unavailable_fraction": 0.0033482510288065843,
+        "rhythm_reference_transition_or_missing_windows": 4,
+        "PVC": {
+          "support": 0,
+          "tp": 0,
+          "fp": 38,
+          "fn": 0,
+          "tn": 7081,
+          "sensitivity": null,
+          "specificity": 0.994662171653322,
+          "precision": 0.0,
+          "f1": null
+        },
+        "NSR": {
+          "support": 1071,
+          "tp": 1033,
+          "fp": 0,
+          "fn": 38,
+          "tn": 0,
+          "sensitivity": 0.9645191409897292,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 0.9819391634980988
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 38,
+          "fn": 0,
+          "tn": 1033,
+          "sensitivity": null,
+          "specificity": 0.9645191409897292,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 0,
+            "true_beats": 0,
+            "false_beat_flags": 38,
+            "reference_clusters": 0,
+            "true_clusters": 0,
+            "false_alerts": 26
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 38,
+            "one_window": {
+              "alerts": 14,
+              "true_events": 0,
+              "false_alerts": 14,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 7,
+              "true_events": 0,
+              "false_alerts": 7,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/49",
+        "quality_unavailable_fraction": 0.02667335390946502,
+        "rhythm_reference_transition_or_missing_windows": 21,
+        "PVC": {
+          "support": 25,
+          "tp": 7,
+          "fp": 1,
+          "fn": 18,
+          "tn": 6000,
+          "sensitivity": 0.28,
+          "specificity": 0.9998333611064822,
+          "precision": 0.875,
+          "f1": 0.42424242424242425
+        },
+        "NSR": {
+          "support": 0,
+          "tp": 0,
+          "fp": 13,
+          "fn": 0,
+          "tn": 1041,
+          "sensitivity": null,
+          "specificity": 0.9876660341555977,
+          "precision": 0.0,
+          "f1": null
+        },
+        "AFib": {
+          "support": 1054,
+          "tp": 491,
+          "fp": 0,
+          "fn": 563,
+          "tn": 0,
+          "sensitivity": 0.4658444022770398,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 0.6355987055016181
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 25,
+            "true_beats": 7,
+            "false_beat_flags": 1,
+            "reference_clusters": 17,
+            "true_clusters": 7,
+            "false_alerts": 1
+          },
+          "afib": {
+            "reference_events": 3,
+            "reference_events_at_least_30s": 2,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 39,
+              "true_events": 2,
+              "false_alerts": 0,
+              "duplicate_alerts": 37,
+              "true_events_at_least_30s": 2,
+              "onset_delay_s": [
+                117.74166666666666,
+                116.06111111111112
+              ]
+            },
+            "confirmed": {
+              "alerts": 28,
+              "true_events": 2,
+              "false_alerts": 0,
+              "duplicate_alerts": 26,
+              "true_events_at_least_30s": 2,
+              "onset_delay_s": [
+                157.74166666666667,
+                121.06111111111112
+              ]
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/117",
+        "quality_unavailable_fraction": 0.011763374485596707,
+        "rhythm_reference_transition_or_missing_windows": 19,
+        "PVC": {
+          "support": 82,
+          "tp": 6,
+          "fp": 3,
+          "fn": 76,
+          "tn": 13080,
+          "sensitivity": 0.07317073170731707,
+          "specificity": 0.9997706947947719,
+          "precision": 0.6666666666666666,
+          "f1": 0.13186813186813187
+        },
+        "NSR": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1056,
+          "sensitivity": null,
+          "specificity": 1.0,
+          "precision": null,
+          "f1": null
+        },
+        "AFib": {
+          "support": 1056,
+          "tp": 1056,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 82,
+            "true_beats": 6,
+            "false_beat_flags": 3,
+            "reference_clusters": 64,
+            "true_clusters": 6,
+            "false_alerts": 3
+          },
+          "afib": {
+            "reference_events": 2,
+            "reference_events_at_least_30s": 2,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 1,
+              "true_events": 1,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 1,
+              "onset_delay_s": [
+                30.016666666666666
+              ]
+            },
+            "confirmed": {
+              "alerts": 1,
+              "true_events": 1,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 1,
+              "onset_delay_s": [
+                35.016666666666666
+              ]
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/43",
+        "quality_unavailable_fraction": 0.0019387860082304526,
+        "rhythm_reference_transition_or_missing_windows": 5,
+        "PVC": {
+          "support": 554,
+          "tp": 527,
+          "fp": 12,
+          "fn": 27,
+          "tn": 6988,
+          "sensitivity": 0.9512635379061372,
+          "specificity": 0.9982857142857143,
+          "precision": 0.9777365491651205,
+          "f1": 0.9643183897529735
+        },
+        "NSR": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1070,
+          "sensitivity": null,
+          "specificity": 1.0,
+          "precision": null,
+          "f1": null
+        },
+        "AFib": {
+          "support": 1070,
+          "tp": 1070,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 554,
+            "true_beats": 527,
+            "false_beat_flags": 12,
+            "reference_clusters": 347,
+            "true_clusters": 335,
+            "false_alerts": 0
+          },
+          "afib": {
+            "reference_events": 1,
+            "reference_events_at_least_30s": 1,
+            "false_positive_windows": 0,
+            "one_window": {
+              "alerts": 1,
+              "true_events": 1,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 1,
+              "onset_delay_s": [
+                20.125
+              ]
+            },
+            "confirmed": {
+              "alerts": 1,
+              "true_events": 1,
+              "false_alerts": 0,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 1,
+              "onset_delay_s": [
+                25.125
+              ]
+            }
+          }
+        }
+      },
+      {
+        "record": "ltafdb/100",
+        "quality_unavailable_fraction": 0.0391954732510288,
+        "rhythm_reference_transition_or_missing_windows": 70,
+        "PVC": {
+          "support": 50,
+          "tp": 42,
+          "fp": 32,
+          "fn": 8,
+          "tn": 6326,
+          "sensitivity": 0.84,
+          "specificity": 0.9949669707455174,
+          "precision": 0.5675675675675675,
+          "f1": 0.6774193548387096
+        },
+        "NSR": {
+          "support": 1005,
+          "tp": 811,
+          "fp": 0,
+          "fn": 194,
+          "tn": 0,
+          "sensitivity": 0.8069651741293532,
+          "specificity": null,
+          "precision": 1.0,
+          "f1": 0.8931718061674009
+        },
+        "AFib": {
+          "support": 0,
+          "tp": 0,
+          "fp": 187,
+          "fn": 0,
+          "tn": 818,
+          "sensitivity": null,
+          "specificity": 0.8139303482587065,
+          "precision": 0.0,
+          "f1": null
+        },
+        "events": {
+          "pvc": {
+            "reference_beats": 50,
+            "true_beats": 42,
+            "false_beat_flags": 32,
+            "reference_clusters": 24,
+            "true_clusters": 21,
+            "false_alerts": 20
+          },
+          "afib": {
+            "reference_events": 0,
+            "reference_events_at_least_30s": 0,
+            "false_positive_windows": 193,
+            "one_window": {
+              "alerts": 25,
+              "true_events": 0,
+              "false_alerts": 25,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            },
+            "confirmed": {
+              "alerts": 15,
+              "true_events": 0,
+              "false_alerts": 15,
+              "duplicate_alerts": 0,
+              "true_events_at_least_30s": 0,
+              "onset_delay_s": []
+            }
+          }
+        }
+      }
+    ],
+    "pvc_events": {
+      "reference_beats": 711,
+      "true_beats": 582,
+      "false_beat_flags": 86,
+      "reference_clusters": 452,
+      "true_clusters": 369,
+      "false_alerts": 50,
+      "false_beat_flags_per_hour": 11.466666666666667,
+      "false_alerts_per_hour": 6.666666666666667
+    },
+    "afib_events": {
+      "reference_events": 6,
+      "reference_events_at_least_30s": 5,
+      "false_positive_windows": 231,
+      "one_window": {
+        "alerts": 80,
+        "true_events": 4,
+        "false_alerts": 39,
+        "duplicate_alerts": 37,
+        "true_events_at_least_30s": 4,
+        "median_onset_delay_s": 73.03888888888889,
+        "false_alerts_per_hour": 5.2
+      },
+      "confirmed": {
+        "alerts": 52,
+        "true_events": 4,
+        "false_alerts": 22,
+        "duplicate_alerts": 26,
+        "true_events_at_least_30s": 4,
+        "median_onset_delay_s": 78.03888888888889,
+        "false_alerts_per_hour": 2.933333333333333
+      }
+    }
+  }
+}
