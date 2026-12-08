@@ -27,6 +27,7 @@ models/     baseline/, cnn/, cnn_smoke/ (smoke-test only), selected/ (weights + 
 reports/    data audit, validation reports, selection, held-out test results, figures, inference verification
 logs/       console output of the training runs
 legacy_prototype/  earlier broader prototype documents (not part of this pipeline)
+firmware/   ESP32 + AD8232 acquisition firmware (OLED, buzzer, 360 Hz JSON-lines stream for ecg.serial_adapter) — see firmware/README.md
 ```
 
 ## Commands (Windows PowerShell; on Linux/macOS use `python3 -m venv` and `.venv-ml/bin/python`)
