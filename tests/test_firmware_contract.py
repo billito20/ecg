@@ -62,3 +62,25 @@ def test_simulated_capture_passes_serial_adapter():
         previous = packet['timestamp_s']
     peak = max(json.loads(line)['sample_value'] for line in lines)
     assert 0.5 < peak < 5.0, 'R-peak should be a plausible input-referred mV amplitude'
+
+
+def _pin_block(source, target):
+    match = re.search(r'#(?:el)?if defined\(CONFIG_IDF_TARGET_' + target + r'\)(.*?)#(?:elif|else)', source, re.S)
+    assert match, f'no pin block for {target}'
+    return {name: int(value) for name, value in re.findall(r'#define\s+(\w+_PIN|LO_PLUS|LO_MINUS)\s+(\d+)', match.group(1))}
+
+
+def test_firmware_supports_esp32_and_esp32s3(source):
+    for target in ('ESP32S3', 'ESP32'):
+        pins = _pin_block(source, target)
+        assert set(pins) == {'ECG_PIN', 'LO_PLUS', 'LO_MINUS', 'BUZZER_PIN', 'SDA_PIN', 'SCL_PIN'}
+        assert len(set(pins.values())) == len(pins), f'{target}: two signals share a pin'
+
+
+def test_esp32s3_n8r8_pins_are_safe(source):
+    pins = _pin_block(source, 'ESP32S3')
+    octal_psram_and_flash = set(range(26, 33)) | {35, 36, 37}
+    strapping, usb, uart0, rgb_led = {0, 3, 45, 46}, {19, 20}, {43, 44}, {48}
+    forbidden = octal_psram_and_flash | strapping | usb | uart0 | rgb_led
+    assert not (set(pins.values()) & forbidden), f'ESP32-S3 N8R8 uses a reserved pin: {set(pins.values()) & forbidden}'
+    assert 1 <= pins['ECG_PIN'] <= 10, 'ECG must be on an ADC1 pin (GPIO1-10) so it still works with Wi-Fi/BLE on'

@@ -1,11 +1,22 @@
-// Smart ECG Monitoring & Arrhythmia Detection - ESP32 acquisition firmware
-// ESP32 DevKitC + AD8232 ECG module + 128x64 I2C OLED (SSD1306) + piezo buzzer
+// Smart ECG Monitoring & Arrhythmia Detection - ESP32 / ESP32-S3 acquisition firmware
+// AD8232 ECG module + 128x64 I2C OLED (SSD1306) + piezo buzzer
+// Builds for either board; the pins are chosen automatically from the build target:
 //
-// Wiring:
-//   AD8232 OUTPUT -> GPIO34 (ADC1, input only)   AD8232 LO+ -> GPIO32   AD8232 LO- -> GPIO33
-//   AD8232 3.3V   -> 3V3                          AD8232 GND -> GND
-//   OLED SDA -> GPIO21   OLED SCK/SCL -> GPIO22   OLED VDD -> 3V3   OLED GND -> GND
-//   Buzzer +  -> GPIO18  Buzzer -  -> GND
+//                     ESP32 DevKitC ("ESP32 Dev Module")   ESP32-S3 DevKitC-1 N8R8 ("ESP32S3 Dev Module")
+//   AD8232 OUTPUT     GPIO34 (ADC1)                        GPIO4  (ADC1_CH3)
+//   AD8232 LO+        GPIO32                               GPIO5
+//   AD8232 LO-        GPIO33                               GPIO6
+//   OLED SDA          GPIO21                               GPIO8
+//   OLED SCK/SCL      GPIO22                               GPIO9
+//   Buzzer +          GPIO18                               GPIO7
+//   AD8232 3.3V, OLED VDD -> 3V3;  all GND -> GND;  TP4056 OUT+ -> 5V
+//
+// ESP32-S3 N8R8 notes: GPIO35/36/37 are used by the octal PSRAM and GPIO26-32 by flash/PSRAM, so they
+// are not used here; GPIO0/3/45/46 (strapping), 19/20 (USB), 43/44 (UART0) and 48 (RGB LED) are avoided.
+// Only ADC1 pins (GPIO1-10) are used for the ECG so the reading keeps working when Wi-Fi/BLE is on.
+// Arduino IDE settings for N8R8: Board "ESP32S3 Dev Module", Flash Size 8MB, PSRAM "OPI PSRAM".
+// Connect the USB port labelled UART/COM for the 921600-baud stream (or enable "USB CDC On Boot"
+// and use the native USB port, where the baud setting is ignored).
 //
 // What it does
 //   * Samples the ECG at exactly 360 Hz (hardware esp_timer), the rate the ML model was trained on.
@@ -20,7 +31,7 @@
 // Sampling and beat detection run in their own FreeRTOS task, so the slow OLED refresh (~25 ms over I2C)
 // can never delay a sample or make the BPM counter miss a beat.
 //
-// Libraries: Adafruit SSD1306, Adafruit GFX Library (Arduino Library Manager). Board: "ESP32 Dev Module".
+// Libraries: Adafruit SSD1306, Adafruit GFX Library (Arduino Library Manager). Board: "ESP32 Dev Module" or "ESP32S3 Dev Module".
 
 #include <Wire.h>
 #include <Adafruit_GFX.h>
@@ -39,12 +50,25 @@
 #define SERIAL_BAUD 921600   // 360 JSON lines/s (~36 kB/s) does not fit in 115200 baud
 
 // ------------------------------- pins -------------------------------
-#define ECG_PIN     34
-#define LO_PLUS     32
-#define LO_MINUS    33
-#define BUZZER_PIN  18
-#define SDA_PIN     21
-#define SCL_PIN     22
+#if defined(CONFIG_IDF_TARGET_ESP32S3)
+  #define BOARD_NAME  "ESP32-S3"
+  #define ECG_PIN     4      // ADC1_CH3
+  #define LO_PLUS     5
+  #define LO_MINUS    6
+  #define BUZZER_PIN  7
+  #define SDA_PIN     8
+  #define SCL_PIN     9
+#elif defined(CONFIG_IDF_TARGET_ESP32)
+  #define BOARD_NAME  "ESP32"
+  #define ECG_PIN     34     // ADC1_CH6, input only
+  #define LO_PLUS     32
+  #define LO_MINUS    33
+  #define BUZZER_PIN  18
+  #define SDA_PIN     21
+  #define SCL_PIN     22
+#else
+  #error "Unsupported board: build for ESP32 Dev Module or ESP32S3 Dev Module"
+#endif
 
 // ------------------------------- CALIBRATION -------------------------------
 // input_mV = (pin_mV - AD8232_REF_MV) / AD8232_GAIN * 1000
@@ -234,7 +258,7 @@ void setup() {
   display.display();
 
   tone(BUZZER_PIN, 2000, 150);   // buzzer self-test
-  statusMsg("OK: OLED found, buzzer test done, ECG monitor running");
+  statusMsg("OK (" BOARD_NAME "): OLED found, buzzer test done, ECG monitor running");
 #if SIMULATE_ECG
   statusMsg("NOTE: SIMULATE_ECG=1, synthetic ECG (set to 0 for the real AD8232)");
 #endif
