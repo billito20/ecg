@@ -1,0 +1,59 @@
+name: Firmware
+
+on:
+  push:
+    paths:
+      - 'firmware/**'
+      - 'ecg/serial_adapter.py'
+      - 'ecg/core.py'
+      - 'config.json'
+      - 'tests/test_firmware_contract.py'
+      - '.github/workflows/firmware.yml'
+  pull_request:
+    paths:
+      - 'firmware/**'
+      - 'ecg/serial_adapter.py'
+      - 'ecg/core.py'
+      - 'config.json'
+      - 'tests/test_firmware_contract.py'
+      - '.github/workflows/firmware.yml'
+  workflow_dispatch:
+
+jobs:
+  compile:
+    name: Compile for ${{ matrix.board }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - board: ESP32 Dev Module
+            fqbn: esp32:esp32:esp32
+          - board: ESP32-S3 N8R8 (8MB flash, OPI PSRAM)
+            fqbn: esp32:esp32:esp32s3:FlashSize=8M,PSRAM=opi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/compile-sketches@v1
+        with:
+          fqbn: ${{ matrix.fqbn }}
+          platforms: |
+            - name: esp32:esp32
+              source-url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          libraries: |
+            - name: Adafruit SSD1306
+            - name: Adafruit GFX Library
+            - name: Adafruit BusIO
+          sketch-paths: |
+            - firmware/smart_ecg_monitor
+          enable-warnings-report: true
+
+  contract:
+    name: Serial contract tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install numpy scipy pytest
+      - run: python -m pytest -q tests/test_firmware_contract.py

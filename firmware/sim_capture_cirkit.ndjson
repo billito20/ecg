@@ -1,0 +1,8 @@
+{"timestamp_s":0.222413,"sample_value":-0.0273,"sampling_rate_hz":360,"signal_type":"ECG","units":"mV","lead":"MLII"}
+{"timestamp_s":0.225156,"sample_value":0.0588,"sampling_rate_hz":360,"signal_type":"ECG","units":"mV","lead":"MLII"}
+{"timestamp_s":0.22796,"sample_value":0.1447,"sampling_rate_hz":360,"signal_type":"ECG","units":"mV","lead":"MLII"}
+{"timestamp_s":0.230736,"sample_value":0.3333,"sampling_rate_hz":360,"signal_type":"ECG","units":"mV","lead":"MLII"}
+{"timestamp_s":0.233476,"sample_value":0.5865,"sampling_rate_hz":360,"signal_type":"ECG","units":"mV","lead":"MLII"}
+{"timestamp_s":0.236264,"sample_value":0.8404,"sampling_rate_hz":360,"signal_type":"ECG","units":"mV","lead":"MLII"}
+{"timestamp_s":0.239041,"sample_value":0.989,"sampling_rate_hz":360,"signal_type":"ECG","units":"mV","lead":"MLII"}
+{"timestamp_s":0.241818,"sample_value":0.9885,"sampling_rate_hz":360,"signal_type":"ECG","units":"mV","lead":"MLII"}
