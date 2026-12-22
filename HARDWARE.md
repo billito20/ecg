@@ -2,6 +2,8 @@
 
 The local demo replays MIT-BIH ECG. No AD8232, ESP32-S3, serial device or optical sensor has been validated with this model.
 
+Device firmware that produces this stream (ESP32 DevKitC + AD8232, 360 Hz, input-referred mV, 921600 baud) is in [`firmware/`](firmware/README.md). It has been compiled and contract-tested in an ESP32 simulator with a synthetic ECG only; it has **not** been validated on real hardware or electrodes, and none of the requirements below are met by it yet.
+
 ## Serial JSON lines
 
 UTF-8, one JSON object and newline per sample, default 115200 baud:
