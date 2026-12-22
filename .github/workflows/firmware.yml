@@ -29,6 +29,8 @@ jobs:
         include:
           - board: ESP32 Dev Module
             fqbn: esp32:esp32:esp32
+          - board: ESP32-S3 N16R8 (16MB flash, OPI PSRAM)
+            fqbn: esp32:esp32:esp32s3:FlashSize=16M,PSRAM=opi
           - board: ESP32-S3 N8R8 (8MB flash, OPI PSRAM)
             fqbn: esp32:esp32:esp32s3:FlashSize=8M,PSRAM=opi
     steps:

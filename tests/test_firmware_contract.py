@@ -77,10 +77,20 @@ def test_firmware_supports_esp32_and_esp32s3(source):
         assert len(set(pins.values())) == len(pins), f'{target}: two signals share a pin'
 
 
-def test_esp32s3_n8r8_pins_are_safe(source):
+def test_esp32s3_octal_psram_pins_are_safe(source):
+    """Valid for N16R8 and N8R8 (octal PSRAM) boards."""
     pins = _pin_block(source, 'ESP32S3')
     octal_psram_and_flash = set(range(26, 33)) | {35, 36, 37}
-    strapping, usb, uart0, rgb_led = {0, 3, 45, 46}, {19, 20}, {43, 44}, {48}
-    forbidden = octal_psram_and_flash | strapping | usb | uart0 | rgb_led
-    assert not (set(pins.values()) & forbidden), f'ESP32-S3 N8R8 uses a reserved pin: {set(pins.values()) & forbidden}'
+    usb, uart0, rgb_led = {19, 20}, {43, 44}, {48}
+    forbidden = octal_psram_and_flash | usb | uart0 | rgb_led | {0, 3, 45}
+    assert not (set(pins.values()) & forbidden), f'ESP32-S3 uses a reserved pin: {set(pins.values()) & forbidden}'
+    # GPIO46 (strapping, default LOW) is only acceptable as the buzzer output, which pulls it low via the buzzer.
+    others = {k: v for k, v in pins.items() if k != 'BUZZER_PIN'}
+    assert 46 not in others.values(), 'GPIO46 is a strapping pin: only the buzzer output may use it'
     assert 1 <= pins['ECG_PIN'] <= 10, 'ECG must be on an ADC1 pin (GPIO1-10) so it still works with Wi-Fi/BLE on'
+
+
+def test_oled_is_optional(source):
+    assert 'while (true)' not in source.split('void setup()')[1].split('void loop()')[0], \
+        'setup() must not halt when the OLED is missing (the team build has no OLED yet)'
+    assert 'hasOled' in source

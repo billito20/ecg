@@ -1,6 +1,6 @@
 # ESP32 / ESP32-S3 acquisition firmware
 
-Firmware for the device side of the Smart ECG Monitoring and Arrhythmia Detection System: an ESP32 DevKitC **or an ESP32-S3 DevKitC-1 N8R8** reads an AD8232 ECG module, shows the live trace and heart rate on an OLED, sounds a buzzer on alarms, and streams samples to the PC in the JSON-lines format defined in [`../HARDWARE.md`](../HARDWARE.md), so the Python side (`ecg/serial_adapter.py`) can consume them.
+Firmware for the device side of the Smart ECG Monitoring and Arrhythmia Detection System: an ESP32 DevKitC **or an ESP32-S3 N16R8 / N8R8** reads an AD8232 ECG module, shows the live trace and heart rate on an OLED, sounds a buzzer on alarms, and streams samples to the PC in the JSON-lines format defined in [`../HARDWARE.md`](../HARDWARE.md), so the Python side (`ecg/serial_adapter.py`) can consume them.
 
 Status: **compiled and tested in the Cirkit Designer ESP32 simulator with a synthetic ECG. Not yet validated on real hardware or with real electrodes.** See `HARDWARE.md` for everything that must be done before live ML inference.
 
@@ -8,25 +8,32 @@ Status: **compiled and tested in the Cirkit Designer ESP32 simulator with a synt
 
 One sketch builds for both boards; it picks the pins from the build target (`CONFIG_IDF_TARGET_ESP32` / `CONFIG_IDF_TARGET_ESP32S3`).
 
-| Part | ESP32 DevKitC | ESP32-S3 DevKitC-1 N8R8 |
+| Part | ESP32 DevKitC | ESP32-S3 N16R8 / N8R8 (team build) |
 |---|---|---|
-| AD8232 OUTPUT | GPIO34 (ADC1) | GPIO4 (ADC1_CH3) |
-| AD8232 LO+ / LO- | GPIO32 / GPIO33 | GPIO5 / GPIO6 |
-| 128x64 I2C OLED (SSD1306, 0x3C) SDA / SCL | GPIO21 / GPIO22 | GPIO8 / GPIO9 |
-| Passive piezo buzzer + | GPIO18 | GPIO7 |
-| AD8232 3.3V, OLED VDD | 3V3 | 3V3 |
-| All grounds | GND | GND |
-| TP4056 OUT+ / OUT- (3.7 V Li-ion on B+ / B-) | 5V / GND | 5V / GND |
+| AD8232 OUTPUT | GPIO34 (ADC1) | GPIO4 (ADC1_CH3), orange wire |
+| AD8232 LO+ / LO- | GPIO32 / GPIO33 | GPIO6 / GPIO5, black / red wires |
+| Buzzer + (through a series resistor, about 220 ohm) | GPIO18 | GPIO46, green wire |
+| 128x64 I2C OLED (SSD1306, 0x3C) SDA / SCL, **optional** | GPIO21 / GPIO22 | GPIO8 / GPIO9 (not fitted yet) |
+| AD8232 3.3V, OLED VDD | 3V3 | 3V3, blue wire |
+| All grounds | GND | GND rail |
+| TP4056 OUT+ / OUT- (3.7 V Li-ion on B+ / B-) | 5V / GND | + rail to 5Vin / GND rail to GND |
 
-ESP32-S3 N8R8 pin choices:
+The ESP32-S3 column matches the team's breadboard (ESP32-S3-N16R8 board, checked against photos on 22 Dec 2026). The N16R8 and N8R8 boards have the same header pinout.
+
+ESP32-S3 pin notes:
 - GPIO35, 36 and 37 are taken by the octal PSRAM (the "R8"), and GPIO26–32 by flash/PSRAM. None of them are used.
-- The strapping pins (GPIO0, 3, 45, 46), the USB pins (19, 20), UART0 (43, 44) and the RGB LED (48) are also avoided.
+- The USB pins (19, 20), UART0 (43, 44), the RGB LED (48) and the strapping pins 0, 3 and 45 are avoided.
+- GPIO46 is also a strapping pin, but it is fine for the buzzer: the buzzer and resistor to GND keep it LOW at reset, which is its default, and the board boots normally (confirmed in simulation). Never add a pull-up to it.
 - The ECG uses an ADC1 pin (GPIO1–10) because ADC2 stops working while Wi-Fi is on. This leaves room for BLE or Wi-Fi later.
-- Every pin used is on the S3 board's left header (3V3, 4, 5, 6, 7, 8, 9, 5V, GND), so all the wiring stays on one side.
+- LO+ and LO- only feed an OR (either high = leads off), so swapping them changes nothing.
 
-Arduino IDE settings for the N8R8: Board **ESP32S3 Dev Module**, Flash Size **8MB**, PSRAM **OPI PSRAM**. For the 921600-baud stream, plug into the USB port labelled **UART/COM**. Alternatively, enable *USB CDC On Boot* and use the native USB port, where the baud setting is ignored. The 8 MB of PSRAM is enough for an on-device classifier later (see `HARDWARE.md` on ESP-DL/TFLite Micro).
+The OLED is optional. If none answers at 0x3C, the firmware runs without it: heart rate goes to serial and alarms to the buzzer. Set `BUZZER_ACTIVE 1` if your buzzer is an active type (it beeps on plain DC); the default drives a passive buzzer with a tone.
 
-Breadboard layout: two half breadboards side by side with the dev board bridging them (one board is too narrow). Cirkit Designer projects: *Smart ECG Monitoring System - Breadboard* (ESP32) and *Smart ECG Monitoring System - ESP32-S3 N8R8*.
+Arduino IDE settings: Board **ESP32S3 Dev Module**, PSRAM **OPI PSRAM**, Flash Size **16MB** for the N16R8 (**8MB** for an N8R8). For the 921600-baud stream, plug into the USB port labelled **UART/COM**. Alternatively, enable *USB CDC On Boot* and use the native USB port, where the baud setting is ignored. The 8 MB of PSRAM is enough for an on-device classifier later (see `HARDWARE.md` on ESP-DL/TFLite Micro).
+
+**Power:** the battery (through the TP4056) and USB both feed the 5V pin. Disconnect TP4056 OUT+ (or the battery) while USB is plugged in, so USB 5 V cannot push current back into the battery.
+
+Breadboard layout: two half breadboards side by side with the dev board bridging them (one board is too narrow). Cirkit Designer projects: *Smart ECG Monitoring System - Breadboard* (ESP32) and *Smart ECG Monitoring System - ESP32-S3 N16R8*.
 
 Hardware notes:
 - The TP4056 output follows the cell voltage (3.0 to 4.2 V). The ESP32 runs from the 5V pin, but can reset near empty. For a final build, add a low-dropout 3.3 V regulator (e.g. HT7333 or MCP1700) feeding the 3V3 pin.
@@ -61,14 +68,14 @@ Hardware notes:
 
 1. Arduino IDE: add the boards URL `https://espressif.github.io/arduino-esp32/package_esp32_index.json`, then install **esp32 by Espressif Systems**.
 2. Library Manager: install **Adafruit SSD1306** and **Adafruit GFX Library**.
-3. Open `firmware/smart_ecg_monitor/smart_ecg_monitor.ino`, select **ESP32 Dev Module**, or **ESP32S3 Dev Module** with the settings above for the N8R8, and upload.
+3. Open `firmware/smart_ecg_monitor/smart_ecg_monitor.ino`, select **ESP32 Dev Module**, or **ESP32S3 Dev Module** with the settings above for the ESP32-S3, and upload.
 4. On the PC, validate the stream:
 
    ```powershell
    .\.venv313\Scripts\python.exe -m ecg.serial_adapter --port COM3 --baud 921600
    ```
 
-Every change to the firmware is compiled for both the ESP32 and the ESP32-S3 N8R8 by GitHub Actions (`.github/workflows/firmware.yml`), which also runs `tests/test_firmware_contract.py`.
+Every change to the firmware is compiled for the ESP32, the ESP32-S3 N16R8 and the ESP32-S3 N8R8 by GitHub Actions (`.github/workflows/firmware.yml`), which also runs `tests/test_firmware_contract.py`.
 
 ## Simulation test results (Cirkit Designer, `SIMULATE_ECG=1`)
 
@@ -78,6 +85,8 @@ Every change to the firmware is compiled for both the ESP32 and the ESP32-S3 N8R
 - Plotter-mode run: BPM 75, then 137 after the switch to 140 BPM, with `ALERT!` on the OLED and a buzzer alarm on each beat. No resets.
 - An earlier single-loop version read 12 to 25 BPM, because the ~25 ms OLED refresh made it miss R-peaks. Moving sampling to its own timed task fixed this.
 
-ESP32-S3 N8R8 run (same sketch, plotter mode): boots with `OK (ESP32-S3): OLED found...`; BPM 75 then 74 steady; after the switch it rose 91 → 112 → 136 BPM, with the first alarm at 124 BPM and `ALERT!` plus a beep on each beat. No resets. Build size 389 KB (29% of the 1.3 MB app partition).
+ESP32-S3 run (same sketch, plotter mode, earlier GPIO7 buzzer wiring): boots with `OK (ESP32-S3): OLED found...`; BPM 75 then 74 steady; after the switch it rose 91 → 112 → 136 BPM, with the first alarm at 124 BPM and `ALERT!` plus a beep on each beat. No resets. Build size 389 KB (29% of the 1.3 MB app partition).
+
+ESP32-S3 run with the team's real pins (buzzer on GPIO46 through 220 ohm, LO+ GPIO6, LO- GPIO5): normal boot (`boot:0x8 (SPI_FAST_FLASH_BOOT)`), BPM 74–75, then 91 → 124 → 137 BPM with the first alarm at 124 BPM and 14 alarms in total; no resets. With no OLED on the bus it prints `no OLED (optional)` and keeps reading 74–75 BPM.
 
 `sim_capture_cirkit.ndjson` is a verbatim excerpt of that serial output around an R-peak. The contract test replays it through `ecg.serial_adapter.validate_packet`.
