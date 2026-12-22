@@ -1,6 +1,6 @@
 # ESP32 / ESP32-S3 acquisition firmware
 
-Firmware for the device side of the Smart ECG Monitoring and Arrhythmia Detection System: an ESP32 DevKitC **or an ESP32-S3 N16R8 / N8R8** reads an AD8232 ECG module, shows the live trace and heart rate on an OLED, sounds a buzzer on alarms, and streams samples to the PC in the JSON-lines format defined in [`../HARDWARE.md`](../HARDWARE.md), so the Python side (`ecg/serial_adapter.py`) can consume them.
+Firmware for the device side of the Smart ECG Monitoring and Arrhythmia Detection System: an ESP32 DevKitC **or an ESP32-S3 N16R8 / N8R8** reads an AD8232 ECG module, works out the heart rate, sounds a buzzer on alarms, and streams samples to the PC in the JSON-lines format defined in [`../HARDWARE.md`](../HARDWARE.md), so the Python side (`ecg/serial_adapter.py`) can consume them.
 
 Status: **compiled and tested in the Cirkit Designer ESP32 simulator with a synthetic ECG. Not yet validated on real hardware or with real electrodes.** See `HARDWARE.md` for everything that must be done before live ML inference.
 
@@ -13,8 +13,7 @@ One sketch builds for both boards; it picks the pins from the build target (`CON
 | AD8232 OUTPUT | GPIO34 (ADC1) | GPIO4 (ADC1_CH3), orange wire |
 | AD8232 LO+ / LO- | GPIO32 / GPIO33 | GPIO6 / GPIO5, black / red wires |
 | Buzzer + (through a series resistor, about 220 ohm) | GPIO18 | GPIO46, green wire |
-| 128x64 I2C OLED (SSD1306, 0x3C) SDA / SCL, **optional** | GPIO21 / GPIO22 | GPIO8 / GPIO9 (not fitted yet) |
-| AD8232 3.3V, OLED VDD | 3V3 | 3V3, blue wire |
+| AD8232 3.3V | 3V3 | 3V3, blue wire |
 | All grounds | GND | GND rail |
 | TP4056 OUT+ / OUT- (3.7 V Li-ion on B+ / B-) | 5V / GND | + rail to 5Vin / GND rail to GND |
 
@@ -27,7 +26,7 @@ ESP32-S3 pin notes:
 - The ECG uses an ADC1 pin (GPIO1–10) because ADC2 stops working while Wi-Fi is on. This leaves room for BLE or Wi-Fi later.
 - LO+ and LO- only feed an OR (either high = leads off), so swapping them changes nothing.
 
-The OLED is optional. If none answers at 0x3C, the firmware runs without it: heart rate goes to serial and alarms to the buzzer. Set `BUZZER_ACTIVE 1` if your buzzer is an active type (it beeps on plain DC); the default drives a passive buzzer with a tone.
+There is no display (removed on 22 Dec 2026 to match the team build). The heart rate goes to serial and alarms to the buzzer, and the sketch needs no extra libraries. Set `BUZZER_ACTIVE 1` if your buzzer is an active type (it beeps on plain DC); the default drives a passive buzzer with a tone.
 
 Arduino IDE settings: Board **ESP32S3 Dev Module**, PSRAM **OPI PSRAM**, Flash Size **16MB** for the N16R8 (**8MB** for an N8R8). For the 921600-baud stream, plug into the USB port labelled **UART/COM**. Alternatively, enable *USB CDC On Boot* and use the native USB port, where the baud setting is ignored. The 8 MB of PSRAM is enough for an on-device classifier later (see `HARDWARE.md` on ESP-DL/TFLite Micro).
 
@@ -50,9 +49,9 @@ Hardware notes:
   ```
 
   `timestamp_s` is acquisition time from `esp_timer`. Only packets go on the wire in JSON mode, so the parser never sees text.
-- **Leads off** (LO+ or LO- high): sends nothing. The PC sees a gap and resets its filter, detector and buffer, as the contract requires. The OLED shows `LEADS OFF` and the buzzer beeps once a second.
-- OLED: scrolling ECG trace (-1 to +2 mV), BPM, and `ALERT!` outside 50 to 120 BPM. The buzzer beeps on each beat while the rate is abnormal.
-- On-device BPM uses a simple adaptive threshold for the display only. The ML pipeline does its own detection.
+- **Leads off** (LO+ or LO- high): sends nothing. The PC sees a gap and resets its filter, detector and buffer, as the contract requires. The buzzer beeps once a second.
+- Outside 50 to 120 BPM the buzzer beeps on each beat (and, in plotter mode, an `ALARM:` line is printed).
+- On-device BPM uses a simple adaptive threshold for the alarm only. The ML pipeline does its own detection.
 
 `lead` is sent as `MLII` because the adapter requires it. Place the electrodes to approximate MLII (RA right shoulder, LA lower-left torso, RL right lower torso) and document the placement. Changing the metadata does not make the signal MLII (see `HARDWARE.md`).
 
@@ -67,9 +66,8 @@ Hardware notes:
 ## Build and flash
 
 1. Arduino IDE: add the boards URL `https://espressif.github.io/arduino-esp32/package_esp32_index.json`, then install **esp32 by Espressif Systems**.
-2. Library Manager: install **Adafruit SSD1306** and **Adafruit GFX Library**.
-3. Open `firmware/smart_ecg_monitor/smart_ecg_monitor.ino`, select **ESP32 Dev Module**, or **ESP32S3 Dev Module** with the settings above for the ESP32-S3, and upload.
-4. On the PC, validate the stream:
+2. Open `firmware/smart_ecg_monitor/smart_ecg_monitor.ino`, select **ESP32 Dev Module**, or **ESP32S3 Dev Module** with the settings above for the ESP32-S3, and upload.
+3. On the PC, validate the stream:
 
    ```powershell
    .\.venv313\Scripts\python.exe -m ecg.serial_adapter --port COM3 --baud 921600
@@ -79,7 +77,9 @@ Every change to the firmware is compiled for the ESP32, the ESP32-S3 N16R8 and t
 
 ## Simulation test results (Cirkit Designer, `SIMULATE_ECG=1`)
 
-- OLED found over I2C, trace and BPM drawn, buzzer self-test at boot.
+Earlier runs below used a version with an OLED; the display was removed later.
+
+- Buzzer self-test at boot.
 - 635 consecutive packets (1.76 s) checked against `validate_packet` rules: **0 rejected**. Sample interval 2.675 to 2.878 ms (mean 2.777 ms; the tolerance is ±0.694 ms).
 - R-peaks at 0.239 s and 1.042 s: RR 0.803 s = **74.8 BPM** for the 75 BPM synthetic signal.
 - Plotter-mode run: BPM 75, then 137 after the switch to 140 BPM, with `ALERT!` on the OLED and a buzzer alarm on each beat. No resets.

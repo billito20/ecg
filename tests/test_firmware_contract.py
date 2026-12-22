@@ -73,7 +73,7 @@ def _pin_block(source, target):
 def test_firmware_supports_esp32_and_esp32s3(source):
     for target in ('ESP32S3', 'ESP32'):
         pins = _pin_block(source, target)
-        assert set(pins) == {'ECG_PIN', 'LO_PLUS', 'LO_MINUS', 'BUZZER_PIN', 'SDA_PIN', 'SCL_PIN'}
+        assert set(pins) == {'ECG_PIN', 'LO_PLUS', 'LO_MINUS', 'BUZZER_PIN'}
         assert len(set(pins.values())) == len(pins), f'{target}: two signals share a pin'
 
 
@@ -90,7 +90,9 @@ def test_esp32s3_octal_psram_pins_are_safe(source):
     assert 1 <= pins['ECG_PIN'] <= 10, 'ECG must be on an ADC1 pin (GPIO1-10) so it still works with Wi-Fi/BLE on'
 
 
-def test_oled_is_optional(source):
-    assert 'while (true)' not in source.split('void setup()')[1].split('void loop()')[0], \
-        'setup() must not halt when the OLED is missing (the team build has no OLED yet)'
-    assert 'hasOled' in source
+def test_firmware_has_no_display_dependency(source):
+    """The team build has no display: the sketch must not need any display library or I2C bus."""
+    for token in ('Adafruit', 'SSD1306', 'Wire.h', 'display.'):
+        assert token not in source, f'display code left in the sketch: {token}'
+    setup = source.split('void setup()')[1].split('void loop()')[0]
+    assert 'while (true)' not in setup, 'setup() must never halt'
