@@ -12,7 +12,7 @@ One sketch builds for both boards; it picks the pins from the build target (`CON
 |---|---|---|
 | AD8232 OUTPUT | GPIO34 (ADC1) | GPIO4 (ADC1_CH3), orange wire |
 | AD8232 LO+ / LO- | GPIO32 / GPIO33 | GPIO6 / GPIO5, black / red wires |
-| Buzzer + (through a series resistor, about 220 ohm) | GPIO18 | GPIO46, green wire |
+| Buzzer + (through a series resistor, about 220 ohm) | GPIO18 | GPIO7, teal wire |
 | AD8232 3.3V | 3V3 | 3V3, blue wire |
 | All grounds | GND | GND rail |
 | TP4056 OUT+ / OUT- (3.7 V Li-ion on B+ / B-) | 5V / GND | + rail to 5Vin / GND rail to GND |
@@ -21,8 +21,8 @@ The ESP32-S3 column matches the team's breadboard (ESP32-S3-N16R8 board, checked
 
 ESP32-S3 pin notes:
 - GPIO35, 36 and 37 are taken by the octal PSRAM (the "R8"), and GPIO26–32 by flash/PSRAM. None of them are used.
-- The USB pins (19, 20), UART0 (43, 44), the RGB LED (48) and the strapping pins 0, 3 and 45 are avoided.
-- GPIO46 is also a strapping pin, but it is fine for the buzzer: the buzzer and resistor to GND keep it LOW at reset, which is its default, and the board boots normally (confirmed in simulation). Never add a pull-up to it.
+- The USB pins (19, 20), UART0 (43, 44), the RGB LED (48) and the strapping pins 0, 3, 45 and 46 are avoided.
+- The buzzer was moved from GPIO46 (a strapping pin) to GPIO7 on 22 Dec 2026 to match the rewired board. Never put a wire on RST: it restarts the board.
 - The ECG uses an ADC1 pin (GPIO1–10) because ADC2 stops working while Wi-Fi is on. This leaves room for BLE or Wi-Fi later.
 - LO+ and LO- only feed an OR (either high = leads off), so swapping them changes nothing.
 

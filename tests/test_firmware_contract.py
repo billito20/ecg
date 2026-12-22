@@ -82,11 +82,9 @@ def test_esp32s3_octal_psram_pins_are_safe(source):
     pins = _pin_block(source, 'ESP32S3')
     octal_psram_and_flash = set(range(26, 33)) | {35, 36, 37}
     usb, uart0, rgb_led = {19, 20}, {43, 44}, {48}
-    forbidden = octal_psram_and_flash | usb | uart0 | rgb_led | {0, 3, 45}
+    strapping = {0, 3, 45, 46}
+    forbidden = octal_psram_and_flash | usb | uart0 | rgb_led | strapping
     assert not (set(pins.values()) & forbidden), f'ESP32-S3 uses a reserved pin: {set(pins.values()) & forbidden}'
-    # GPIO46 (strapping, default LOW) is only acceptable as the buzzer output, which pulls it low via the buzzer.
-    others = {k: v for k, v in pins.items() if k != 'BUZZER_PIN'}
-    assert 46 not in others.values(), 'GPIO46 is a strapping pin: only the buzzer output may use it'
     assert 1 <= pins['ECG_PIN'] <= 10, 'ECG must be on an ADC1 pin (GPIO1-10) so it still works with Wi-Fi/BLE on'
 
 

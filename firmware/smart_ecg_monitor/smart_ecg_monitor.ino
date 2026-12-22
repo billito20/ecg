@@ -6,14 +6,14 @@
 //   AD8232 OUTPUT     GPIO34 (ADC1)                        GPIO4  (ADC1_CH3)   orange wire
 //   AD8232 LO+        GPIO32                               GPIO6               black wire
 //   AD8232 LO-        GPIO33                               GPIO5               red wire
-//   Buzzer + (via R)  GPIO18                               GPIO46              green wire
+//   Buzzer + (via R)  GPIO18                               GPIO7               teal wire
 //   AD8232 3.3V -> 3V3 (blue);  all GND -> GND rail;  TP4056 OUT+ -> 5V rail -> 5Vin
 //
 // The ESP32-S3 pins match the team's breadboard build (ESP32-S3-N16R8 board, photos of 22 Dec 2026).
 // ESP32-S3 notes: GPIO35/36/37 are used by the octal PSRAM and GPIO26-32 by flash/PSRAM, so they are not
-// used; 19/20 (USB), 43/44 (UART0) and 48 (RGB LED) are avoided. GPIO46 is a strapping pin: it is fine
-// for the buzzer because the buzzer + resistor to GND keeps it LOW at reset, which is its default. Never
-// add a pull-up to GPIO46. Only ADC1 pins (GPIO1-10) are used for the ECG so it still works with Wi-Fi/BLE on.
+// used; 19/20 (USB), 43/44 (UART0), 48 (RGB LED) and the strapping pins 0/3/45/46 are avoided. Never put a
+// wire on RST: it restarts the board. Only ADC1 pins (GPIO1-10) are used for the ECG so it still works with
+// Wi-Fi/BLE on.
 // Arduino IDE settings for N16R8: Board "ESP32S3 Dev Module", Flash Size 16MB, PSRAM "OPI PSRAM"
 // (N8R8: Flash Size 8MB, PSRAM "OPI PSRAM").
 // Connect the USB port labelled UART/COM for the 921600-baud stream (or enable "USB CDC On Boot"
@@ -57,7 +57,7 @@
   #define ECG_PIN     4      // ADC1_CH3
   #define LO_PLUS     6      // AD8232 LO+ (black wire on the team build)
   #define LO_MINUS    5      // AD8232 LO- (red wire)
-  #define BUZZER_PIN  46     // through the series resistor; strapping pin, see notes above
+  #define BUZZER_PIN  7      // through the series resistor (moved from GPIO46 on 22 Dec 2026)
 #elif defined(CONFIG_IDF_TARGET_ESP32)
   #define BOARD_NAME  "ESP32"
   #define ECG_PIN     34     // ADC1_CH6, input only
